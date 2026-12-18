@@ -1,0 +1,25 @@
+[project]
+name = "swegovpub-catalogue"
+version = "0.1.0"
+requires-python = ">=3.15"
+dependencies = [
+    "huggingface-hub>=1,<2",
+    "pyarrow>=20",
+    "swegovpub-dl",
+]
+
+[tool.uv.sources]
+swegovpub-dl = { git = "https://github.com/Statskontoretdatalabb/swegovpub-dl.git", branch = "main" }
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.12"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+extend-select = ["I", "UP", "B"]
