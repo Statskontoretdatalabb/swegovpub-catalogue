@@ -1,0 +1,56 @@
+name: Publish catalogues
+
+on:
+  schedule:
+    - cron: "37 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-catalogues
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: >-
+      github.ref == format('refs/heads/{0}', github.event.repository.default_branch) &&
+      (github.repository == 'Statskontoretdatalabb/swegovpub-catalogue' ||
+       vars.HF_DATASET_REPO_ID != '')
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+        with:
+          enable-cache: true
+      - name: Update the scraper and test the publisher
+        run: |
+          uv lock --upgrade-package swegovpub-dl
+          uv run --locked pytest -q
+      - name: Refresh JSON and publish changed Parquet files
+        id: publish
+        env:
+          HF_DATASET_REPO_ID: ${{ vars.HF_DATASET_REPO_ID || 'Statskontoretdatalabb/SweGovPub-Catalogue' }}
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          RETAIN_ON_TIMEOUT: ${{ vars.RETAIN_ON_TIMEOUT }}
+        run: |
+          : "${HF_TOKEN:?Set the HF_TOKEN repository secret}"
+          status=0
+          uv run --locked python -m scripts.publish_catalogue \
+            --repo "$HF_DATASET_REPO_ID" --git-dir . || status=$?
+          if [[ $status != 0 && $status != 3 ]]; then exit "$status"; fi
+          echo "status=$status" >> "$GITHUB_OUTPUT"
+      - name: Commit validated snapshots and report partial failures
+        env:
+          STATUS: ${{ steps.publish.outputs.status }}
+        run: |
+          git add -- publications/ uv.lock
+          if ! git diff --cached --quiet; then
+            git -c user.name='github-actions[bot]' \
+              -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+              commit -m 'Refresh publication catalogues'
+            git push origin HEAD
+          fi
+          exit "$STATUS"
