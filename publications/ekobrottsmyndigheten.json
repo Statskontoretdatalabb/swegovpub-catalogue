@@ -1,100 +1,13 @@
 [
   {
-    "id": "ekobrottsmyndigheten:reports:aa446ba229ffb41b20702ce64a6dc5c575eb74447650b2a7ba77067c6d5c4ed2",
-    "collection": "reports",
-    "title": "Årsrapport 2024 Myndighetssamverkan mot arbetslivskriminalitet",
-    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/rapporter/",
-    "resources": [
-      {
-        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/03/2023-071651-24-arsrapport-2024-myndighetssamverkan-mot-arbetslivskriminalitet-6691717-2-1.pdf"
-      }
-    ]
-  },
-  {
-    "id": "ekobrottsmyndigheten:reports:ba9788f37ed5b17b11970f3bcd3dbf3aa09a70bd68f8571bf45b3f53764b1808",
-    "collection": "reports",
-    "title": "Nitton röster om tjugo års ekobrottsbekämpning, 2016",
-    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/rapporter/",
-    "resources": [
-      {
-        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2021/06/2016-nitton-roster-om-tjugo-ars-ekobrottsbekampning.pdf"
-      }
-    ]
-  },
-  {
-    "id": "ekobrottsmyndigheten:reports:03a48d001bb4f521fc0f23c9485ffdda6375a1d8860051e242ff2f1c5531d7bf",
-    "collection": "reports",
-    "title": "Oredovisad försäljning och smuggling av hundar, 2022",
-    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/rapporter/",
-    "resources": [
-      {
-        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2022/05/oredovisad-forsaljning-och-smuggling-av-hundar-2022.pdf"
-      }
-    ]
-  },
-  {
     "id": "ekobrottsmyndigheten:reports:1ebdaaf4ebde29b5a7e201d19758dc748cf7804608ec81a5590a728955c0da68",
     "collection": "reports",
     "title": "Ekobrottsmyndighetens lägesbild 2025",
+    "issued": "2025",
     "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/rapporter/",
     "resources": [
       {
         "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/05/ebm-lagesbild-2025.pdf"
-      }
-    ]
-  },
-  {
-    "id": "ekobrottsmyndigheten:reports:0c5bc58ff6df3d580b270a8bceb9dec6294cb9ef58d3a2dda63812eb1bfdb8d8",
-    "collection": "reports",
-    "title": "Ekobrottsmyndighetens lägesbild 2020",
-    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/rapporter/",
-    "resources": [
-      {
-        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2021/10/ekobrottsmyndighetens-lagesbild-om-ekonomisk-brottslighet-i-sverige-2020-webb.pdf"
-      }
-    ]
-  },
-  {
-    "id": "ekobrottsmyndigheten:reports:25dffa907b84aec7183f71ce37c2e5714a400108aa1f1debc751fdb8e1b38db9",
-    "collection": "reports",
-    "title": "Ekobrottsmyndighetens lägesbild 2016-2018",
-    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/rapporter/",
-    "resources": [
-      {
-        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2021/06/ekobrottsmyndighetens-lagesbild-2016-2018.pdf"
-      }
-    ]
-  },
-  {
-    "id": "ekobrottsmyndigheten:reports:0d59823d2be3b2b8f817635b04e636dc8e2e791f94136fcb4d978d180a081756",
-    "collection": "reports",
-    "title": "Effekter på den ekonomiska brottsligheten efter avskaffandet av revisionsplikten för mindre aktiebolag, 2016",
-    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/rapporter/",
-    "resources": [
-      {
-        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2021/06/pm-2016-06-01-rapport-slutversion.pdf"
-      }
-    ]
-  },
-  {
-    "id": "ekobrottsmyndigheten:reports:313df867ec2b744a172aa868a64dc68f69960e6c68c86901a6adaae9c9a2c869",
-    "collection": "reports",
-    "title": "Fördjupad studie av effekter på den ekonomiska brottsligheten efter avskaffande av revisionsplikten för mindre bolag, 2020",
-    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/rapporter/",
-    "resources": [
-      {
-        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2021/06/fordjupad-studie-av-effekter-pa-den-ekonomiska-brottsligheten-efter-avskaffande-av-revisionsplikten-for-mindre-bolag.pdf"
-      }
-    ]
-  },
-  {
-    "id": "ekobrottsmyndigheten:reports:f992b03656ba61f3100aecc4305c1fd97007bc0de380e45b59304bab40d8d0a7",
-    "collection": "reports",
-    "title": "Bekämpning av EU:s sammanhållningsutgifter – särskild rapport 2019",
-    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/rapporter/",
-    "resources": [
-      {
-        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2021/04/bekampning-av-bedrageri-i-eus-sammanhallningsutgifter-sarskildrapport-2019.pdf"
       }
     ]
   },
@@ -121,6 +34,17 @@
     ]
   },
   {
+    "id": "ekobrottsmyndigheten:reports:aa446ba229ffb41b20702ce64a6dc5c575eb74447650b2a7ba77067c6d5c4ed2",
+    "collection": "reports",
+    "title": "Årsrapport 2024 Myndighetssamverkan mot arbetslivskriminalitet",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/rapporter/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/03/2023-071651-24-arsrapport-2024-myndighetssamverkan-mot-arbetslivskriminalitet-6691717-2-1.pdf"
+      }
+    ]
+  },
+  {
     "id": "ekobrottsmyndigheten:reports:4178aa6d95db80b733406344ce925341198d4937c628a8defef266921e41c733",
     "collection": "reports",
     "title": "Myndigheter i samverkan mot den organiserade brottsligheten 2024",
@@ -128,6 +52,17 @@
     "resources": [
       {
         "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/04/rapport-organiseradbrottslighet-2024.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:reports:2aefdefceef9d5abfbc75d1858d61fcb0ba04b935ce4665d612131395225906b",
+    "collection": "reports",
+    "title": "Rapport om skyddet av EU:s finansiella intressen i Sverige 2022 – 2024",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/rapporter/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/08/sefi-rapport-2022-2024.pdf"
       }
     ]
   },
@@ -143,6 +78,29 @@
     ]
   },
   {
+    "id": "ekobrottsmyndigheten:reports:d20a7cdfcd1acf03ca91750279f1e68ed0e6fc0df13c863b31787263d756a597",
+    "collection": "reports",
+    "title": "Penningtvätt i näringsverksamhet – en analys av samtliga domar 2023",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/rapporter/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/12/penningtvatt-i-naringsverksamhet-inkl-sammanfattning-1.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:reports:03a48d001bb4f521fc0f23c9485ffdda6375a1d8860051e242ff2f1c5531d7bf",
+    "collection": "reports",
+    "title": "Oredovisad försäljning och smuggling av hundar, 2022",
+    "issued": "2022",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/rapporter/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2022/05/oredovisad-forsaljning-och-smuggling-av-hundar-2022.pdf"
+      }
+    ]
+  },
+  {
     "id": "ekobrottsmyndigheten:reports:05ff2d73581a2af111880615d4d7b3aaaf15d0ed0ca44081b90847ff6e363cee",
     "collection": "reports",
     "title": "Myndighetsgemensam lägesbild organiserad brottslighet 2021",
@@ -154,6 +112,30 @@
     ]
   },
   {
+    "id": "ekobrottsmyndigheten:reports:0c5bc58ff6df3d580b270a8bceb9dec6294cb9ef58d3a2dda63812eb1bfdb8d8",
+    "collection": "reports",
+    "title": "Ekobrottsmyndighetens lägesbild 2020",
+    "issued": "2020",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/rapporter/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2021/10/ekobrottsmyndighetens-lagesbild-om-ekonomisk-brottslighet-i-sverige-2020-webb.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:reports:313df867ec2b744a172aa868a64dc68f69960e6c68c86901a6adaae9c9a2c869",
+    "collection": "reports",
+    "title": "Fördjupad studie av effekter på den ekonomiska brottsligheten efter avskaffande av revisionsplikten för mindre bolag, 2020",
+    "issued": "2020",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/rapporter/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2021/06/fordjupad-studie-av-effekter-pa-den-ekonomiska-brottsligheten-efter-avskaffande-av-revisionsplikten-for-mindre-bolag.pdf"
+      }
+    ]
+  },
+  {
     "id": "ekobrottsmyndigheten:reports:2493bc11ab9bd5ef667fe5cfb59b42f19957313eeb70179827287e0f6a931ca6",
     "collection": "reports",
     "title": "Myndigheter i samverkan mot organiserad brottslighet 2020",
@@ -161,6 +143,30 @@
     "resources": [
       {
         "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2021/04/myndigheter-i-samverkan-mot-organiserad-brottslighet-2020.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:reports:fe552a02be531804109336ab6ffeffa090dc7d5d427b73486eef630297d4d3f3",
+    "collection": "reports",
+    "title": "När svarta pengar tvättas vita, 2020",
+    "issued": "2020",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/rapporter/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2021/06/nar-svarta-pengar-tvattas-vita--hellgren-l.-malmstrom-t.-2020.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:reports:f992b03656ba61f3100aecc4305c1fd97007bc0de380e45b59304bab40d8d0a7",
+    "collection": "reports",
+    "title": "Bekämpning av EU:s sammanhållningsutgifter – särskild rapport 2019",
+    "issued": "2019",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/rapporter/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2021/04/bekampning-av-bedrageri-i-eus-sammanhallningsutgifter-sarskildrapport-2019.pdf"
       }
     ]
   },
@@ -198,64 +204,10 @@
     ]
   },
   {
-    "id": "ekobrottsmyndigheten:reports:99cdcfa88b581d1674735e43c3e6ea3af36f9c2e62d17d36a1d7d12be5ec3f4e",
-    "collection": "reports",
-    "title": "Nationell riskbedömning av penningtvätt och finansiering av terrorism 2020-2021",
-    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/rapporter/",
-    "resources": [
-      {
-        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2021/05/nationell-riskbedomning-av-penningtvatt-och-finansiering-av-terrorism-2020-2021.pdf"
-      }
-    ]
-  },
-  {
-    "id": "ekobrottsmyndigheten:reports:fe552a02be531804109336ab6ffeffa090dc7d5d427b73486eef630297d4d3f3",
-    "collection": "reports",
-    "title": "När svarta pengar tvättas vita, 2020",
-    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/rapporter/",
-    "resources": [
-      {
-        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2021/06/nar-svarta-pengar-tvattas-vita--hellgren-l.-malmstrom-t.-2020.pdf"
-      }
-    ]
-  },
-  {
-    "id": "ekobrottsmyndigheten:reports:3cf6e2e5206c98a9a05112ca5a5b2064328f467f0bba73136ad5eb58384b342e",
-    "collection": "reports",
-    "title": "Penningtvätt – upplägg med osanna fakturor, 2016",
-    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/rapporter/",
-    "resources": [
-      {
-        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2021/06/rapport-osanna-fakturor-2016.pdf"
-      }
-    ]
-  },
-  {
-    "id": "ekobrottsmyndigheten:reports:1a8393cb6443a798fd4d1b71d541fa28e158971ac878c3f0676f9b510f5b5404",
-    "collection": "reports",
-    "title": "Penningtvättspraxis – en genomgång av penningtvättsdomar 2016-2020",
-    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/rapporter/",
-    "resources": [
-      {
-        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2021/06/penningtvattspraxis-en-genomgang-av-penningtvattsdomar-2016-2020-arf-2020-1.pdf"
-      }
-    ]
-  },
-  {
-    "id": "ekobrottsmyndigheten:reports:d20a7cdfcd1acf03ca91750279f1e68ed0e6fc0df13c863b31787263d756a597",
-    "collection": "reports",
-    "title": "Penningtvätt i näringsverksamhet – en analys av samtliga domar 2023",
-    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/rapporter/",
-    "resources": [
-      {
-        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/12/penningtvatt-i-naringsverksamhet-inkl-sammanfattning-1.pdf"
-      }
-    ]
-  },
-  {
     "id": "ekobrottsmyndigheten:reports:5ace383be717cca9e2488325a9aadfceaeb15840eda470a35a0102035ccc3bc4",
     "collection": "reports",
     "title": "Rubicon slutrapport 2019",
+    "issued": "2019",
     "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/rapporter/",
     "resources": [
       {
@@ -267,6 +219,7 @@
     "id": "ekobrottsmyndigheten:reports:e4314dea1de7c7b5ac8b439fe9237a4d5b525f68f4e1eda42e771c16a79e6a3c",
     "collection": "reports",
     "title": "Rubicon slutrapport 2017",
+    "issued": "2017",
     "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/rapporter/",
     "resources": [
       {
@@ -275,13 +228,71 @@
     ]
   },
   {
-    "id": "ekobrottsmyndigheten:reports:2aefdefceef9d5abfbc75d1858d61fcb0ba04b935ce4665d612131395225906b",
+    "id": "ekobrottsmyndigheten:reports:ba9788f37ed5b17b11970f3bcd3dbf3aa09a70bd68f8571bf45b3f53764b1808",
     "collection": "reports",
-    "title": "Rapport om skyddet av EU:s finansiella intressen i Sverige 2022 – 2024",
+    "title": "Nitton röster om tjugo års ekobrottsbekämpning, 2016",
+    "issued": "2016",
     "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/rapporter/",
     "resources": [
       {
-        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/08/sefi-rapport-2022-2024.pdf"
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2021/06/2016-nitton-roster-om-tjugo-ars-ekobrottsbekampning.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:reports:0d59823d2be3b2b8f817635b04e636dc8e2e791f94136fcb4d978d180a081756",
+    "collection": "reports",
+    "title": "Effekter på den ekonomiska brottsligheten efter avskaffandet av revisionsplikten för mindre aktiebolag, 2016",
+    "issued": "2016",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/rapporter/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2021/06/pm-2016-06-01-rapport-slutversion.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:reports:3cf6e2e5206c98a9a05112ca5a5b2064328f467f0bba73136ad5eb58384b342e",
+    "collection": "reports",
+    "title": "Penningtvätt – upplägg med osanna fakturor, 2016",
+    "issued": "2016",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/rapporter/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2021/06/rapport-osanna-fakturor-2016.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:reports:25dffa907b84aec7183f71ce37c2e5714a400108aa1f1debc751fdb8e1b38db9",
+    "collection": "reports",
+    "title": "Ekobrottsmyndighetens lägesbild 2016-2018",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/rapporter/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2021/06/ekobrottsmyndighetens-lagesbild-2016-2018.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:reports:99cdcfa88b581d1674735e43c3e6ea3af36f9c2e62d17d36a1d7d12be5ec3f4e",
+    "collection": "reports",
+    "title": "Nationell riskbedömning av penningtvätt och finansiering av terrorism 2020-2021",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/rapporter/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2021/05/nationell-riskbedomning-av-penningtvatt-och-finansiering-av-terrorism-2020-2021.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:reports:1a8393cb6443a798fd4d1b71d541fa28e158971ac878c3f0676f9b510f5b5404",
+    "collection": "reports",
+    "title": "Penningtvättspraxis – en genomgång av penningtvättsdomar 2016-2020",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/rapporter/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2021/06/penningtvattspraxis-en-genomgang-av-penningtvattsdomar-2016-2020-arf-2020-1.pdf"
       }
     ]
   },
@@ -319,6 +330,66 @@
     ]
   },
   {
+    "id": "ekobrottsmyndigheten:guides:cb0537963b7163a6c9d1157ad45ffb93f0f5371a5cabaa7fa223e62f795e2120",
+    "collection": "guides",
+    "title": "Vägledning: Ekonomisk granskning för kommunala handläggare av serverings- och tobakstillstånd, 2023",
+    "issued": "2023",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/guider-och-vagledningar/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2023/04/vagledning-ekonomisk-granskning-2023.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:guides:54ffa3655b41f2a15715e4eaf8920a0a58faf9d84b20ae22f588e91cab4f690c",
+    "collection": "guides",
+    "title": "Stora branschgruppen presenterar: Riskfaktorer – en vägledning för schysst konkurrens, 2021",
+    "issued": "2021",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/guider-och-vagledningar/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2021/02/riskfaktorer-vaegledning-schysst-konkurrens-2019.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:guides:ba86cbaeec2d436beeb086207ae2282f4f4dad14b0949b11c7add9a445b2afc4",
+    "collection": "guides",
+    "title": "Eurojust Guidelines on How to Prosecute Investment Fraud, 2021",
+    "issued": "2021",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/guider-och-vagledningar/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2021/07/2021-07-investment-fraud-guidelines.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:guides:11d7811cd25962f80feea51df7fa98535025ec752ccc79eff2dd6ba07fc631bc",
+    "collection": "guides",
+    "title": "Vägledning till kontanthandlare om penningtvätt, 2020",
+    "issued": "2020",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/guider-och-vagledningar/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2021/03/vagledning-till-kontanthandlare-om-penningtvatt.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:guides:d3abd2f3ac166ab1f1695a15c42843a9bbbe0b6714671a762d72305003adb85a",
+    "collection": "guides",
+    "title": "En guide inom ekobrottsområdet riktad till redovisningskonsulter, 2020",
+    "issued": "2020",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/guider-och-vagledningar/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/12/en-guide-inom-ekobrottsomradet-riktat-till-redovisningskonsulter.pdf"
+      }
+    ]
+  },
+  {
     "id": "ekobrottsmyndigheten:guides:71f021fd276b4cb8d3c8af45ffd91cc33bde283602cd5afa25df4bcc8d4480e9",
     "collection": "guides",
     "title": "Vägledning för hantering av misstänkt brottslighet i samband med förvaltning av EU-medel",
@@ -337,17 +408,6 @@
     "resources": [
       {
         "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/03/ebm-vagledning-till-noggranna-kontroller.pdf"
-      }
-    ]
-  },
-  {
-    "id": "ekobrottsmyndigheten:guides:cb0537963b7163a6c9d1157ad45ffb93f0f5371a5cabaa7fa223e62f795e2120",
-    "collection": "guides",
-    "title": "Vägledning: Ekonomisk granskning för kommunala handläggare av serverings- och tobakstillstånd, 2023",
-    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/guider-och-vagledningar/",
-    "resources": [
-      {
-        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2023/04/vagledning-ekonomisk-granskning-2023.pdf"
       }
     ]
   },
@@ -396,28 +456,6 @@
     ]
   },
   {
-    "id": "ekobrottsmyndigheten:guides:54ffa3655b41f2a15715e4eaf8920a0a58faf9d84b20ae22f588e91cab4f690c",
-    "collection": "guides",
-    "title": "Stora branschgruppen presenterar: Riskfaktorer – en vägledning för schysst konkurrens, 2021",
-    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/guider-och-vagledningar/",
-    "resources": [
-      {
-        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2021/02/riskfaktorer-vaegledning-schysst-konkurrens-2019.pdf"
-      }
-    ]
-  },
-  {
-    "id": "ekobrottsmyndigheten:guides:ba86cbaeec2d436beeb086207ae2282f4f4dad14b0949b11c7add9a445b2afc4",
-    "collection": "guides",
-    "title": "Eurojust Guidelines on How to Prosecute Investment Fraud, 2021",
-    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/guider-och-vagledningar/",
-    "resources": [
-      {
-        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2021/07/2021-07-investment-fraud-guidelines.pdf"
-      }
-    ]
-  },
-  {
     "id": "ekobrottsmyndigheten:guides:d139effb405f88c83c8590ce623920b13a9980398584043548fc9d3bc352e052",
     "collection": "guides",
     "title": "EBM:s riktlinje för underrättelse till konkursförvaltare",
@@ -425,28 +463,6 @@
     "resources": [
       {
         "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2021/01/ebmr-2011-1-uppdaterad-version-2019-09-11.pdf"
-      }
-    ]
-  },
-  {
-    "id": "ekobrottsmyndigheten:guides:11d7811cd25962f80feea51df7fa98535025ec752ccc79eff2dd6ba07fc631bc",
-    "collection": "guides",
-    "title": "Vägledning till kontanthandlare om penningtvätt, 2020",
-    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/guider-och-vagledningar/",
-    "resources": [
-      {
-        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2021/03/vagledning-till-kontanthandlare-om-penningtvatt.pdf"
-      }
-    ]
-  },
-  {
-    "id": "ekobrottsmyndigheten:guides:d3abd2f3ac166ab1f1695a15c42843a9bbbe0b6714671a762d72305003adb85a",
-    "collection": "guides",
-    "title": "En guide inom ekobrottsområdet riktad till redovisningskonsulter, 2020",
-    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/guider-och-vagledningar/",
-    "resources": [
-      {
-        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/12/en-guide-inom-ekobrottsomradet-riktat-till-redovisningskonsulter.pdf"
       }
     ]
   },
@@ -477,6 +493,7 @@
     "collection": "memoranda",
     "title": "ARF (2023:1) Bokföringsbrott",
     "identifier": "ARF (2023:1)",
+    "issued": "2023",
     "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/arfar-promemorier/",
     "resources": [
       {
@@ -488,10 +505,89 @@
     "id": "ekobrottsmyndigheten:memoranda:34ebd4b1e1669801daa3c5b9909f14d7585341764112d909b46cce7539820a2a",
     "collection": "memoranda",
     "title": "HD-dom: Bristfälliga verifikationer, 2020",
+    "issued": "2020",
     "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/arfar-promemorier/",
     "resources": [
       {
         "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2021/01/hd-dom-bristfaelliga-verifikationer.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:memoranda:0a512f8ab074deab0d9658ef7f27957643f4296ba8dc6da3dee6b166a064b0ad",
+    "collection": "memoranda",
+    "title": "Rätts-PM 2015:2 – Penningtvätt",
+    "identifier": "Rätts-PM 2015:2",
+    "issued": "2015",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/arfar-promemorier/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2021/07/rattspm-2015-2-penningtvatt.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:memoranda:8a0fd8c0cff91e4c2b402ddd1457be9b70d1ed4925bdd51f1b02eed555f828c6",
+    "collection": "memoranda",
+    "title": "Rätts-PM 2011:1 – Offentlighet och sekretess",
+    "identifier": "Rätts-PM 2011:1",
+    "issued": "2011",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/arfar-promemorier/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2021/07/rattspm-2011-1-offentlighet-o-sekretess.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:memoranda:86125b30bd56cb7443429a01e88343297119c6d9456d45b8dc1f1f28c99c38b3",
+    "collection": "memoranda",
+    "title": "Rätts-PM 2009:2 Revisorn och ansvaret för medhjälp till bokföringsbrott",
+    "identifier": "Rätts-PM 2009:2",
+    "issued": "2009",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/arfar-promemorier/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2021/01/revisorn-medhjalp-till-bokforingsbrott-nja2009.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:memoranda:0097d528ce8c8896e8ea06a8410794533aa5422f771e7f9888ddb522a8475849",
+    "collection": "memoranda",
+    "title": "Rätts-PM 2008:9 – Redovisningskonsulters främjande av bokföringsbrott",
+    "identifier": "Rätts-PM 2008:9",
+    "issued": "2008",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/arfar-promemorier/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2019/12/redovisningskonsulter-bokforingsbrott.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:memoranda:0136db5812039decbc96780528d688d8f666a19e8312cefd2029449bde8f9829",
+    "collection": "memoranda",
+    "title": "Rätts-PM 2008:10 – EMR – reformering av processen i allmän domstol",
+    "identifier": "Rätts-PM 2008:10",
+    "issued": "2008",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/arfar-promemorier/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2021/07/rattspm-2008-10-emr.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:memoranda:9059f45459e46855a57d9209bcb25ed9f180e58f96ac9cb2aae636fbf2f80307",
+    "collection": "memoranda",
+    "title": "Åklagarväsendets rapport 1997:6 – Trolöshet mot huvudman",
+    "identifier": "Åklagarväsendets rapport 1997:6",
+    "issued": "1997",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/arfar-promemorier/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2021/07/rattspm-1997-6.pdf"
       }
     ]
   },
@@ -507,30 +603,6 @@
     ]
   },
   {
-    "id": "ekobrottsmyndigheten:memoranda:8a0fd8c0cff91e4c2b402ddd1457be9b70d1ed4925bdd51f1b02eed555f828c6",
-    "collection": "memoranda",
-    "title": "Rätts-PM 2011:1 – Offentlighet och sekretess",
-    "identifier": "Rätts-PM 2011:1",
-    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/arfar-promemorier/",
-    "resources": [
-      {
-        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2021/07/rattspm-2011-1-offentlighet-o-sekretess.pdf"
-      }
-    ]
-  },
-  {
-    "id": "ekobrottsmyndigheten:memoranda:0a512f8ab074deab0d9658ef7f27957643f4296ba8dc6da3dee6b166a064b0ad",
-    "collection": "memoranda",
-    "title": "Rätts-PM 2015:2 – Penningtvätt",
-    "identifier": "Rätts-PM 2015:2",
-    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/arfar-promemorier/",
-    "resources": [
-      {
-        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2021/07/rattspm-2015-2-penningtvatt.pdf"
-      }
-    ]
-  },
-  {
     "id": "ekobrottsmyndigheten:memoranda:8eaa4b9fe704e5743256eadc10519434acd8a85a9ab9c5dca7e6751aad1cd80f",
     "collection": "memoranda",
     "title": "Penningtvättspraxis – en genomgång av penningtvättsdomar 2016-2020",
@@ -542,50 +614,3356 @@
     ]
   },
   {
-    "id": "ekobrottsmyndigheten:memoranda:0097d528ce8c8896e8ea06a8410794533aa5422f771e7f9888ddb522a8475849",
-    "collection": "memoranda",
-    "title": "Rätts-PM 2008:9 – Redovisningskonsulters främjande av bokföringsbrott",
-    "identifier": "Rätts-PM 2008:9",
-    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/arfar-promemorier/",
+    "id": "ekobrottsmyndigheten:accounts:3667128011323bbd71e4a78afc95d3d4b62b3cfb91491c1a89eb796dcdeede49",
+    "collection": "accounts",
+    "title": "Årsredovisning 2025",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/vart-uppdrag/",
     "resources": [
       {
-        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2019/12/redovisningskonsulter-bokforingsbrott.pdf"
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2026/02/ebm-arsredovisning-2025.pdf"
       }
     ]
   },
   {
-    "id": "ekobrottsmyndigheten:memoranda:86125b30bd56cb7443429a01e88343297119c6d9456d45b8dc1f1f28c99c38b3",
-    "collection": "memoranda",
-    "title": "Rätts-PM 2009:2 Revisorn och ansvaret för medhjälp till bokföringsbrott",
-    "identifier": "Rätts-PM 2009:2",
-    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/arfar-promemorier/",
+    "id": "ekobrottsmyndigheten:accounts:81d0ab3e0ad16f475b6f1392cc1e94713e4b48d269d44bfbc974664107b29f03",
+    "collection": "accounts",
+    "title": "Årsredovisning 2024",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/vart-uppdrag/",
     "resources": [
       {
-        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2021/01/revisorn-medhjalp-till-bokforingsbrott-nja2009.pdf"
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/02/ebm-arsredovisning-2024.pdf"
       }
     ]
   },
   {
-    "id": "ekobrottsmyndigheten:memoranda:0136db5812039decbc96780528d688d8f666a19e8312cefd2029449bde8f9829",
-    "collection": "memoranda",
-    "title": "Rätts-PM 2008:10 – EMR – reformering av processen i allmän domstol",
-    "identifier": "Rätts-PM 2008:10",
-    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/arfar-promemorier/",
+    "id": "ekobrottsmyndigheten:accounts:d660551a7638cf5d61230460e227f191b9b05b1fbc0f618f4501deee0c4c843d",
+    "collection": "accounts",
+    "title": "Årsredovisning 2023",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/vart-uppdrag/",
     "resources": [
       {
-        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2021/07/rattspm-2008-10-emr.pdf"
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2023/04/ebm-arsredovisning-2023.pdf"
       }
     ]
   },
   {
-    "id": "ekobrottsmyndigheten:memoranda:9059f45459e46855a57d9209bcb25ed9f180e58f96ac9cb2aae636fbf2f80307",
-    "collection": "memoranda",
-    "title": "Åklagarväsendets rapport 1997:6 – Trolöshet mot huvudman",
-    "identifier": "Åklagarväsendets rapport 1997:6",
-    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/arfar-promemorier/",
+    "id": "ekobrottsmyndigheten:accounts:e25b8280bd4178be026d8b23f6c992a1145118b4e4527f5df061f5949e82fcd6",
+    "collection": "accounts",
+    "title": "Budgetunderlag 2027–2029",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/vart-uppdrag/",
     "resources": [
       {
-        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2021/07/rattspm-1997-6.pdf"
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2026/02/ebm-budgetunderlag-2027-2029.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:accounts:5d359bb2d5d314ce2d863905ffb2925bb939bc6476976eb47cfbc40867dfc442",
+    "collection": "accounts",
+    "title": "Budgetunderlag 2026–2028",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/vart-uppdrag/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/02/budgetunderlag-2026-2028.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:accounts:0786d89b18ebfd50d1e364421b696c96ace58abeef19bec48d9dfd671d2c4e9b",
+    "collection": "accounts",
+    "title": "Budgetunderlag 2025–2027",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/vart-uppdrag/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/03/budgetunderlag-2025-2027.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:a7016b71fe0db1a7cbbcd9bab9aac6b1f4de073f0c9e915f7dc982391eafe613",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Säkrare verifiering av identitet, SOU 2026:55",
+    "issued": "2026-12-02",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2026/12/ekobrottsmyndighetens-yttrande-fi2026-01830.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:dfc5734dd5b807909559e06df2f773608bc5a85f68856d6ed9bbcb7cf6a4a515",
+    "collection": "consultations",
+    "title": "Yttrande angående Europeiska kommissionens förslag till förordning om offentliga kontrakt och koncessioner (rättsakten om offentlig upphandling) COM (2026) 590",
+    "issued": "2026-12-02",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2026/12/ekobrottsmyndighetens-yttrande-fi2026-01885.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:f90e7d09c91bec4e77ac3b7f3b3369949de1e3cb70fb5de4c9600e023a397886",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Effektiva ingripanden mot brott i cybermiljö (SOU 2026:45)",
+    "issued": "2026-11-05",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2026/11/ekobrottsmyndighetens-yttrande-ju2026-01670.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:05e734c2342b63ac83ff9de4ec77716334683f9dfc46bd596aed7be32c3b8da9",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Ett nytt regelverk för granskning av utländsk finansiering av trossamfund och andra verksamheter (SOU 2026:42)",
+    "issued": "2026-11-03",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2026/11/ekobrottsmyndighetens-yttrande-ju2026-01599.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:b4b824d457e9d034ce4c52b06a6f08c8527bf0b8b55ae99f51e21ddc9771f6c1",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian Sjukpenninggrundande inkomst för personer med inkomst av näringsverksamhet",
+    "issued": "2026-10-28",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2026/10/ekobrottsmyndighetens-yttrande-s2026_01524.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:9d90c0f62e623435ab1b92cb82dd22545bfe101ec86b7763a58d8618bc0a0140",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian Ett statligt identitetskort",
+    "issued": "2026-10-23",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2026/10/ekobrottsmyndighetens-yttrande-ju2026-01595.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:8a3eed9edfec0ec3eb9605448624f3e05617e8070999a13c90223a3ffaa6302a",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian EU:s penningtvättspaket",
+    "issued": "2026-10-22",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2026/10/ekobrottsmyndighetens-yttrande-fi2026-01654.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:d8eeec2d58c58b3d9fee675e39bb72183820f688d0888d5b4781177d558b1914",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Nya nätbrott och andra åtgärder för genomförandet av direktivet om bekämpning av våld mot kvinnor och våld i nära relationer (SOU 2026:34)",
+    "issued": "2026-10-20",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2026/10/ekobrottsmyndighetens-yttrande-ju2026_01507.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:124f7bcaf4ebf5f5034531ade06b8a38af8953f006f7b3cc4dfbceec5630c5a9",
+    "collection": "consultations",
+    "title": "Yttrande angående mervärdesskatt vid uthyrning och överlåtelse av fastighet (SOU 2026:24)",
+    "issued": "2026-10-16",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2026/10/ekobrottsmyndighetens-yttrande-fi2026_00876.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:a50e94ef5e4fb1c93172794bab634038a31d68d6d2791fd4596f8fc463ebacf5",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian Gäldenärens avtal i konkurs (Ds 2026:15)",
+    "issued": "2026-10-12",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2026/10/ekobrottsmyndighetens-yttrande-ju2026-01693.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:4ca1f13c6a7d7370613b5995c70592f3762efd1ffa4ad4396bc026ab9a0b1a6f",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian Ett första steg i genomförandet av en digital infrastruktur på hälsodataområdet",
+    "issued": "2026-10-06",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2026/10/ekobrottsmyndighetens-yttrande-s2026-01360.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:815ad641cb2b5d84cba8796fe2a2f7a08d6ef5dc11df12a267f538a0379cb0d8",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian En skyldighet för kommuner och regioner att anmäla anställda som är misstänkta för brott",
+    "issued": "2026-10-05",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2026/10/ekobrottsmyndighetens-yttrande-fi2026_01426.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:8218f72b1169ff4aaff188bb5832f43ae2d8c956b73ff7e9cca1af7d120687ba",
+    "collection": "consultations",
+    "title": "Yttrande angående delbetänkandet Att säga ja! Kommunernas förutsättningar att ta emot stora företagsetableringar och företagsexpansioner (SOU 2026:32)",
+    "issued": "2026-10-05",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2026/10/ekobrottsmyndighetens-yttrande-kn2026_01343.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:6c09795895e5e6abb5516f9fae494a9188dfcd63f1743aad07736f5995a8c6e5",
+    "collection": "consultations",
+    "title": "Yttrande angående Europeiska kommissionens förslag till rådets direktiv om ändring av direktiv 2003/49/EG, 2009/133/EG, 2011/96/EU, (EU) 2016/1164, (EU) 2017/1852, (EU) 2025/50 gällande förenkling av unionens ramverk för direkt skatt och stödjande av EU:s tillväxt och konkurrenskraft",
+    "issued": "2026-10-05",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2026/10/ekobrottsmyndighetens-yttrande-fi2026_01655.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:c0a1dc7017e44f8aeb3f6a296ecefedfa887283eec0ac5030c6e67085ec9e8f1",
+    "collection": "consultations",
+    "title": "Yttrande angående Europeiska kommissionens förslag till rådets direktiv om administrativt samarbete i fråga om beskattning (omarbetning)",
+    "issued": "2026-10-05",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2026/10/ekobrottsmyndighetens-yttrande-fi2026_01665.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:16576543e7e1f3831ab433b748d4d65aceb2afc663cff8036dabf251216a8d57",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Tillgång till passageraruppgifter i brottsbekämpningen (SOU 2026:28)",
+    "issued": "2026-09-24",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2026/09/ekobrottsmyndighetens-yttrande-ju2026-01011.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:ad4f760d3a599194522509f0caf37eac04c0fc84d41a60fc71d7d87b40df5ba6",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Stärkt tillsyn och uppföljning – förslag för att motverka oegentlig läkemedelsförskrivning (SOU 2026:19)",
+    "issued": "2026-09-15",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2026/09/ekobrottsmyndighetens-yttrande-s2026_00499-.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:66b7061f5fba481d7ed2adaedf44b69755bc429531db8239ffc16e9b09793efc",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Tolkavgift och förbud mot barntolkning (SOU 2026:23)",
+    "issued": "2026-08-31",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2026/09/ekobrottsmyndighetens-yttrande-a2026_00510.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:19067ee50bd07e45d00afb77712ab78f89e57e17d2b08e1765326186edf4c337",
+    "collection": "consultations",
+    "title": "Yttrande angående remiss av EU-kommissionens förslag till The European Commission proposed a recast of the European Investigation Order (EIO) Directive and European Remote Participation Order (ERPO)",
+    "issued": "2026-08-31",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2026/08/ekobrottsmyndighetens-yttrande-ebm2026-927.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:cd3757efead1527d0d5a4628d03c3ddcbc209b1aa02c6a45fcfe913e25e07681",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Lättnader i kraven på hållbarhetsrapportering (SOU 2026:27)",
+    "issued": "2026-08-21",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2026/09/ekobrottsmyndighetens-yttrande-ju2026_00921.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:b0b07a283ae5ef066d71fba6dd6b41bde1a1d027c304c97b947a5120e65b5fda",
+    "collection": "consultations",
+    "title": "Yttrande angående slutredovisning av regeringsuppdrag om att utveckla den myndighetsgemensamma satsningen",
+    "issued": "2026-08-19",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2026/08/ekobrottsmyndighetens-yttrande-kn2026-00788.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:715b2cb984cc7b84b758356fe67cdf9ca55c1b0c4b3fc14699833a9c8b2a9f1c",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian En skärpt syn på involvering av underåriga i brottslighet (Ds 2026:14)",
+    "issued": "2026-08-18",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2026/08/ekobrottsmyndighetens-yttrande-ju2026-01665.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:f7054ad52dbc4762a272a551c0b5e216afe8fc711654abdee5bc6f9421b63cda",
+    "collection": "consultations",
+    "title": "Yttrande angående Förenklingsrådets rapport (FR 2026–2) om sänkta krav på finansiell säkerhet för yrkesmässiga godstransporter under 3,5 ton",
+    "issued": "2026-06-23",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2026/06/ekobrottsmyndighetens-yttrande-li2026-00438.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:20dd24f75dd7652bd67771fb38f39ac0a4f3feba5d83b303f8f06bd60e681542",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian En effektivare ärendefördelning inom ekobrottsbekämpningen",
+    "issued": "2026-06-18",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2026/06/ekobrottsmyndighetens-yttrande-ju2026-01272-.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:cfcb73175a5ed52f68c807b6cc1264dd75d3caa47932a3743fda148f06779cfe",
+    "collection": "consultations",
+    "title": "Yttrande angående Naturvårdsverkets skrivelser: Framställan med förenklingar och förbättringar i spårbarhetssystemet för farligt avfall och Framställan om att införa spårbarhet för långlivade organiska föroreningar i avfall",
+    "issued": "2026-06-11",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2026/06/ekobrottsmyndighetens-yttrande-kn2026-00593.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:cc608bccad46f84a302293d92773eae9228b7eb09e6bc3041e3f16b4dec9f5a2",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian En brottsbekämpande verksamhet hos Försäkringskassan (Ds 2026:4)",
+    "issued": "2026-06-09",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2026/06/ekobrottsmyndighetens-yttrande-s2026-00444.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:d2a89cb5ecead06c044b33b7a4ffe5cb3453be746c72cfa6c00e474a6bf0a2f3",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkadet Ökade möjligheter till tillgångsinriktad brottsbekämpning (SOU 2026:10)",
+    "issued": "2026-06-03",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2026/06/ekobrottsmyndighetens-yttrande-ju2026-00351.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:80bae82127af7fdb84bdbf650a938d6e49074b6855c5c60322c7cc682112f022",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian Särskilda bestämmelser i systemet för tonnagebeskattning för företag som är föremål för återkrav av statligt stöd",
+    "issued": "2026-06-01",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2026/06/ekobrottsmyndighetens-yttrande-fi2026-01133.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:f535bc1daf09ef7548a9a7c7f681405a763a1a9ec8320b072659d29720353d3c",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Återkallelse av svenskt medborgarskap (SOU 2026:21)",
+    "issued": "2026-06-01",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2026/06/ekobrottsmyndighetens-yttrande-ju2026-00665.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:1e60b93df3d86eb907ff37a1569ecb6f9bf76281695251b7f24726d8d764898d",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Rättssäker samhällsvård för barn och unga (SOU 2026:8)",
+    "issued": "2026-05-11",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2026/06/ekobrottsmyndighetens-yttrande-s2026-00236.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:91bbf4d97a659515cf10387375f3958f42c16c21102c052f1f04b86d4822e65c",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Straffansvar för deltagande i och samröre med kriminella sammanslutningar (SOU 2026:13)",
+    "issued": "2026-05-05",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2026/05/ekobrottsmyndighetens-yttrande-u2026-00023-2.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:89dd2b054ccc00ab082985751b8f4e49062a2b5bd7c418c986e3a9bf82b98a72",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Skärpta villkor för friskolesektorn – ytterligare förslag (SOU 2025:123)",
+    "issued": "2026-05-05",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2026/05/ekobrottsmyndighetens-yttrande-u2026-00023-1.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:40175d000e026c535ee7decf18dbf7c57932aea15ff7fe0cca0b378ee8256d34",
+    "collection": "consultations",
+    "title": "Yttrande angående Konkurrensverkets rapport Nya grindvaktsfunktioner i LOV (2025:8)",
+    "issued": "2026-05-05",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2026/05/ekobrottsmyndighetens-yttrande-fi2025-02401.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:bb4b59fc451f49fdd664a3b3ed99f90ce894ac98ff23bcb47109005e40cc685b",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Verktyg för skydd av EU-medel. Rättsliga förutsättningar för svenska myndigheter att använda Arachne och Edes (SOU 2025:112)",
+    "issued": "2026-04-24",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2026/04/ekobrottsmyndighetens-yttrande-fi2025-02098-pdf.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:cb26740e09eb6379582d14aafca14a7e73c84dac27d59a69b713d12e928aabdb",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Skatteincitament för forskning och utveckling – Ett nytt incitament baserat på utgifter för FoU-personal (SOU 2026:1) och promemorian Kompletteringar till slutbetänkandet Skatteincitament för forskning och utveckling – Ett nytt incitament baserat på utgifter för FoU-personal (SOU 2026:1) med anledning av nya internationella regler",
+    "issued": "2026-04-23",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2026/04/ekobrottsmyndighetens-yttrande.-fi2026-00105-pdf.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:ad27f97f6c31080890dfb2d23b60136299aaba2cdd499633ecdb32c4b407de47",
+    "collection": "consultations",
+    "title": "Yttrande angående Europeiska kommissionens förslag till förordning om digitala nät KOM (2026) 16",
+    "issued": "2026-04-20",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2026/04/ekobrottsmyndigehtens-yttrande-fi2026-00350-1.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:355e8cd85ffdd50ca2cc468d4708480363cadde8c8373ff34dc997dcb40e681b",
+    "collection": "consultations",
+    "title": "Yttrande angående slutbetänkandet Fondandelsbolag – för en mer konkurrenskraftig fondmarknad (SOU 2025:117)",
+    "issued": "2026-04-16",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2026/04/ekobrottsmyndighetens-yttrande-fi2025-02285-3.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:4009f3b3a2d7adc7fd06d2d318b76d8d60d49f924d45d02ad3264be3a3223bef",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian Teknisk översyn av mervärdesskattereglerna vid gränsöverskridande handel",
+    "issued": "2026-04-08",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2026/04/ekobrottsmyndighetens-yttrande-fi2026-00342.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:53b47b70b0953c4dd5542a1676b67980bdd8ed968297b8f18ed09d24fc7a7e26",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian Tredjelandsleverantörers tillträde till upphandlingsförfaranden, Ds 2025:29",
+    "issued": "2026-04-07",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2026/04/ekobrottsmyndighetens-yttrande-fi2025-02153-pdf.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:75ed3e52f635fb264513348ebc1a3d43b589f00ff64c870a38484965042ee330",
+    "collection": "consultations",
+    "title": "Yttrande angående Europeiska kommissionens förslag om ny förordning om en 28:e regim för bolagsrätt (Proposal for a Regulation of the European Parliament and of the Council on the 28th Regime Corporate Legal Framework – ”EU INC.”)",
+    "issued": "2026-03-31",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2026/03/ekobrottsmyndighetens-yttrande-ju2026-00666.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:c3bd79fde3e7fa52eaafcc75368d737a9acbc89b2d6a782c9159ce8089079231",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian Polisens och Tullverkets användning av AI för biometrisk fjärridentifiering i efterhand (Ds 2025:32)",
+    "issued": "2026-03-19",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2026/03/ekobrottsmyndighetens-yttrande-ju2025-02805.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:741e31a82ca1948eef37e2777e0982ff128362bcc9e6c68678c404d76d442c72",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Ett nytt brott och andra åtgärder mot människohandel (SOU 2025:119)",
+    "issued": "2026-03-17",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2026/03/ekobrottsmyndighetens-yttrande-ju2025-02760.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:fd6fd92d179c2fcdeae357689882082fccf847a8d62659f55972fc9e2945beb2",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian Nya möjligheter att bekämpa onlinerekrytering (Ds 2026:1)",
+    "issued": "2026-03-03",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2026/03/ekobrottsmyndighetens-yttrande-ju2026-00046.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:d008e1300bbfdfd87ff9ef61176f44e129abb203374f7be215353cdc2d919e6e",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian Handläggningen av en arresteringsorder i fråga om hörande eller tillfälligt överförande före ett beslut om överlämnande och om privilegier och immunitet",
+    "issued": "2026-02-26",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2026/02/ekobrottsmyndighetens-yttrande-ju2025-02528.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:0037de477c811690a8437f3ccbfb7df5f6c4114fa8b1896fd3bcd661c3777fcb",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Skärpningar i lagen om särskild kontroll av vissa utlänningar och utlänningslagen (SOU 2025:114)",
+    "issued": "2026-02-26",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2026/02/ekobrottsmyndighetens-yttrande-ju202502614.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:07ca3c52a1f890d08d08df499ac54b09c15357acdcadfe8d4b59b43f62044cb1",
+    "collection": "consultations",
+    "title": "Yttrande angående Europeiska kommissionens förslag till Europaparlamentets och rådets förordning om övervakning och kontroll av narkotikaprekursorer",
+    "issued": "2026-02-25",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2026/03/ekobrottsmyndighetens-yttrande-ud2026-01217.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:4737176a757f19ea2e475d822846d8721ee3f7ec195d1e7d6370e2c54fd4f510",
+    "collection": "consultations",
+    "title": "Yttrande angående Europeiska kommissionens förslag till Europaparlamentets och rådets förordning om övervakning och kontroll av narkotikaprekursorer",
+    "issued": "2026-02-25",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2026/02/ekobrottsmyndighetens-yttrande-ud2026-01217.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:9bc2106f5629a2b69332286ab0016980c463f9417e76990b346a5722359cd1da",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Ett datalyft mot fel, fusk och frånvaro (SOU 2025:108)",
+    "issued": "2026-02-24",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2026/02/ekobrottsmyndighetens-yttrande-s2025-0228.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:868149e98a4fd586ffa24ec83c1422e4e5fe0edfc616051724b67e2732752bcb",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian En effektivare och mer ändamålsenlig anskaffning och användning av lokaler",
+    "issued": "2026-02-23",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2026/02/ekobrottsmyndighetens-yttrande-fi2025-02168.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:a8ec69122426fc5759117c4b548d17c3d4a0a3b2e1a2fd148c0b789b07f0065f",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Särskilda provokativa åtgärder (SOU 2025:109)",
+    "issued": "2026-02-16",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2026/02/ekobrottsmyndighetens-yttrande-ju2025-02310.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:ce303c36b61c99bcb6c63e94315c1e6ac9696db5dcf69952d481dab015fc84bb",
+    "collection": "consultations",
+    "title": "Yttrande angående hemställan från Skatteverket om elektronisk inlämning av uppgifter om kupongskatt och möjlighet att förelägga",
+    "issued": "2026-02-16",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2026/02/ekobrottsmyndighetens-yttrande-fi2025-01850.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:ef692f1ba8c85987b296613e11139ec5861049bb31d191735fe892bb3ec91899",
+    "collection": "consultations",
+    "title": "Yttrande angående Konkurrensverkets rapport Förslag för att underlätta hanteringen av onormalt låga anbud som inte är seriöst menade",
+    "issued": "2026-02-09",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2026/02/ekobrottsmyndighetens-yttrande-fi2025-01806-pdf.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:f8e769a143d940415bc11cd70daf9ae2ffb425b7aaa2c4728d5e2405c6ff77cc",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian Administriva sanktioner i den arbetsmarknadspolitiska verksamheten och i arbetslöshetsförsäkringen",
+    "issued": "2026-02-09",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2026/02/ekobrottsmyndighetens-yttrande-a2025-01088-pdf.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:5480be2ac8d956cd42e15fc07e911852a9008bfbe88693dfe22b19ae3768033b",
+    "collection": "consultations",
+    "title": "Yttrande angående Produktivitetskommissionens betänkande Goda möjligheter till ökat välstånd (SOU 2024:29) och Fler möjligheter till ökat välstånd (SOU 2025:96)",
+    "issued": "2026-02-05",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2026/02/ekobrottsmyndighetens-yttrande-fi2025-01857-.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:a1aa18b38c3056e509cb34cc6a2b1a5a7fa5879d561b802886a3da6693410579",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian Stärkt trygghet i bostadsrätter",
+    "issued": "2026-02-05",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2026/02/ekobrottsmyndighetens-yttrande-ju2025-02569.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:5de9bd0c1e88b8ffffdf107b5bc81a47f4dcceb71bd3f03acc0eba0d9e4e0ea8",
+    "collection": "consultations",
+    "title": "Yttrande angående Europeiska kommissionens förslag till ändringar av Europaparlamentets och rådets förordning (EU) 2023/956 om inrättande av en mekanism för koldioxidjustering vid gränsen och inrättandet av en tillfällig fond för utfasning av fossila bränslen",
+    "issued": "2026-01-28",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2026/01/ekobrottsmyndighetens-remissyttrande-fi2025-0240-2.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:de7225c36c776d838ba382a869fee1b1f4ca6dc0278b5afb7ddb8a8a2fe7f46b",
+    "collection": "consultations",
+    "title": "Yttrande angående förslag till Europaparlamentets och rådets förordning om fastställande av en utgiftsspårnings- och prestationsram för budgeten samt andra övergripande regler för unionens program och verksamheter",
+    "issued": "2026-01-23",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2026/01/ekobrottsmyndighetens-yttrande-fi2025-01913.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:3735dea30fe3320fcd1ab6021375e681d5d034730691a88b38270953393f173e",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Ny reglering för den arbetsmarknadspolitiska verksamheten (SOU 2025:74)",
+    "issued": "2026-01-20",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2026/01/ekobrottsmyndighetens-yttrande-dnr-ebm2025-1377.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:43f61a24f8bc0da9a939cee8f09b3fc694ec235d3cca440c7b5dcffaea87cf1a",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet En översyn av den statliga lönegarantin (SOU 2025:77)",
+    "issued": "2026-01-19",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2026/01/ekobrottsmyndighetens-yttrande-dnr-ebm2025-1184.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:c2dde2a8b64f423daece7ae415b6f94b9f0525cd442d199f94ce62893cebb4fe",
+    "collection": "consultations",
+    "title": "Yttrande angående Avveckling av Utbetalningsmyndighetens system med transaktionskonto",
+    "issued": "2026-01-08",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2026/01/ekobrottsmyndighetens-yttrande-ekobrottsmyndigheten-fi2025-02152.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:6940187a16d126e6e4c8413e8fe6763381a1bcbb09d2afacaca9bf3b61556ecf",
+    "collection": "consultations",
+    "title": "Yttrande angående Europeiska kommissionens förslag om Europeiska åklagarmyndighetens (Eppo) och Europeiska byrån för bedrägeribekämpnings (Olaf) åtkomst till information om mervärdesskatt på unionsnivå, COM(2025) 685 final",
+    "issued": "2026-01-05",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2026/01/ekobrottsmyndighetens-yttrande-fi2025-02097.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:4011ec52d0911a11688372b06e55e218ac9abdbd809c4c659770033772c8961b",
+    "collection": "consultations",
+    "title": "Yttrande angående remiss av EU-kommissionens förslag till Europaparlamentets och rådets förordningar för diverse fonder och program under perioden 2028–2034",
+    "issued": "2025-12-23",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2026/01/ekobrottsmyndighetens-yttrande-li2025-01620.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:bcd9334c8a2ae8d2f222e728635d1992d15682af4c91bbd4e2eec407ef4a10b7",
+    "collection": "consultations",
+    "title": "Yttrande angående Nya bestämmelser för att öka förutsägbarheten i beskattningen för multinationella koncerner",
+    "issued": "2025-12-15",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2026/01/ekobrottsmyndighetens-yttrande-fi2022-02138.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:fd0320ad074956d4d88badeb0df7f2b9981ca823556a8a0bab60165320844b7b",
+    "collection": "consultations",
+    "title": "Yttrande angående Skatteverkets promemoria om utökade möjligheter att begära hjälp av Polismyndigheten för att kunna genomföra vissa besök",
+    "issued": "2025-12-02",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/12/ekobrottsmyndighetens-yttrande-fi2024-00819.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:95ae8576ecdb6ae8c29fbdb46e10c97ff5eaa599852cec0d2b945149f8afa4e9",
+    "collection": "consultations",
+    "title": "Yttrande angående utkast till lagrådsremiss, Sänkt straffbarhetsålder för allvarliga brott",
+    "issued": "2025-11-14",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/11/ekobrottsmyndighetens-yttrande-ju2025-01945.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:533e8d07bbdfc0818d01e4f331c7d8b507f7b4801fa929b9264dee259a20c676",
+    "collection": "consultations",
+    "title": "Yttrande angående Betänkandet Krishantering och ändrade rörelseregler för försäkringsföretag (SOU 2025:97)",
+    "issued": "2025-11-11",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/11/ekobrottsmyndighetens-yttrande-fi2025-01786.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:a188b14c156360e04c69a71013c077b128a12372a8baea2d82c9020f9c059f10",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian En betald polisutbildning (Ds 2025-25)",
+    "issued": "2025-11-10",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/11/ekobrottsmyndighetens-yttrande-ju2025-02164.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:724b53da00108debc136b2eafdb73bd5a024f5684ca5aaeadf6f5fddb18b34ee",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Straffrättsliga åtgärder mot korruption och tjänstefel (SOU 2025:87)",
+    "issued": "2025-11-07",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/11/ekobrottsmyndighetens-yttrande-ju2025-01606.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:90bf7bd31728066da69109e8da263785ade3d346eab14da2e076011a1df0baac",
+    "collection": "consultations",
+    "title": "Yttrande angående Tullverkets hemställan om ändringar i lagen (1964:167) med särskilda bestämmelser om unga lagöverträdare och tullbefogenhetslagen (2024:710)",
+    "issued": "2025-11-03",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/11/ekobrottsmyndighetens-yttrande-fi2025-01567.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:8a686e44f54d9635a5e8b2d5b47b82fb2cabe6397e6e10baf08e0a121497d2e0",
+    "collection": "consultations",
+    "title": "Yttrande angående Betänkandet En arbetsmiljöstrategi för ett förändrat arbetsliv (SOU 2025:73)",
+    "issued": "2025-10-20",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/10/ekobrottsmyndighetens-yttrande-a2025-00628.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:bcd4fa12004938569c3899d3161c27005f244f33b091b680363d1f49a178553a",
+    "collection": "consultations",
+    "title": "Yttrande angående Slutbetänkandet Ökat informationsutbyte mellan myndigheter – några anslutande frågor (SOU 2025:45)",
+    "issued": "2025-10-20",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/10/ekobrottsmyndighetens-yttrande-ju2025-01012.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:c31e58abdc5a446f64358b882f0d38fa4fe0e1e7611c6c33095fe5fa90a90c2c",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet En straffreform (SOU 2025:66)",
+    "issued": "2025-10-10",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/10/ekobrottsmyndighetens-yttrande-ju2025-01317.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:e5a029a12675d93745c7445e091744a9806d53b057bc3c0f242b8b7b1da72de0",
+    "collection": "consultations",
+    "title": "Yttrande angående departementspromemorian Utökade befogenheter för civilanställda vid Polismyndigheten att utreda brott (Ds 2025:20)",
+    "issued": "2025-10-08",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/10/ekobrottsmyndighetens-yttrande-ju2025-01540.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:f6e2b4697e14baab4e88e63eae585c011e122974ca4a3589696a70ef20ad097e",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian Utbyte av uppgifter i tilläggsskatterapport och kompletteringar av förfarandet av tilläggsskatt för företag i stora koncerner",
+    "issued": "2025-10-06",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/10/ekobrottsmyndighetes-yttrande-fi2025-01507.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:ee5c457957fe83dfc8b078de6948ca59e90587f90f9edc61e99befcc8dadb2b4",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Folkbokföringsverksamhet, biometri och brottsbekämpning (SOU 2025:75)",
+    "issued": "2025-10-01",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/10/ekobrottsmyndighetens-yttrande-fi2025-01382.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:4574c5f26cb003ec11bc3c809b470dcf06b0fe175b45772bc4b852e7f48c8a27",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet En ny organisation av ekobrottsbekämpningen (SOU 2025:81)",
+    "issued": "2025-10-01",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/10/ekobrottsmyndighetens-yttrande-ju2025-01396.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:5158a9a7241ff0a92e68e8b18d6e8f3550a7636d6e9589f319f5c1e3d45ed6db",
+    "collection": "consultations",
+    "title": "Yttrande angående delbetänkandet En starkare fondmarknad (SOU 2025:60)",
+    "issued": "2025-09-30",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/09/ekobrottsmyndighetens-yttrande-fi2025-01055.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:aa4693c1b97e3e1bf6d8b371bd82f894a67a3c4bbf56712a5c33c981931be22a",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian Nya regler för att underlätta noteringar av värdepapper",
+    "issued": "2025-09-30",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/09/ekobrottsmyndighetens-yttrande-fi2025-01023.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:1fa96481a2a45125ee1de436cd35eb5d0058abbd7779891aa6cb12216fce4d1d",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Stärkt skydd för domstolarnas och domarnas oberoende (SOU 2025:56)",
+    "issued": "2025-09-23",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/09/ekobrottsmyndighetens-yttrande-ju2025-01097.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:a6d0739387296fb38aa4f543a1076042d139de3b52b04b1aa0955d9cb758b402",
+    "collection": "consultations",
+    "title": "Yttrande angående departementspromemorian Förbättrade förutsättningar för IVO – förslag för att motverka oseriösa och kriminella aktörer inom hälso- och sjukvården (Ds 2025:17)",
+    "issued": "2025-09-23",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/09/ekobrottsmyndighetens-yttrande-s2025-01157.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:ae5273f9d82fb3ea8b12ce8628ec43b35f823c512e70864f6376d747a7ce26b7",
+    "collection": "consultations",
+    "title": "Yttrande angående Pensionsmyndighetens rapport Regeländringar – Svar på regeringsuppdrag, med förslag om ändringar i socialförsäkringsbalken",
+    "issued": "2025-09-23",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/09/ekobrottsmyndighetens-yttrande-s2025-00422.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:e958ae1bdf665a1c631953871d151ccaede94708e8fd32a9716125420637ee93",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Arbetslivskriminalitet (SOU 2025:25)",
+    "issued": "2025-09-22",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/09/ekobrottsmyndighetens-yttrande-a2025-00273.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:dd49059b1b1cffd30da762294d8c42ec53cd6cede81a2605dbbbb0dda2f14582",
+    "collection": "consultations",
+    "title": "Yttrande angående Promemorian Skatteverket undantas från systemet med transaktionskonto",
+    "issued": "2025-09-22",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/09/ekobrottsmyndighetens-yttrande-fi2025-00773.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:3021b36c9f5a84a0f2a3c5cece250abf623cf64a12f5d869c19d534142cbb63b",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian Kompletterande bestämmelser till EU:s förordning om överföring av straffrättsliga förfaranden (Ds 2025:14)",
+    "issued": "2025-09-15",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/09/ekobrottsmyndighetens-yttrande-ju2025-01130.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:5ea35ca6c4290f89e416e27d914d0e53b6b84f338c7ed08665a496d813a8cc19",
+    "collection": "consultations",
+    "title": "Yttrande angående Energimarknadsinspektionens rapport En effektiv bekämpning av marknadsmissbruk på grossistmarknaderna för energi, Ei R2025:02",
+    "issued": "2025-09-15",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/09/ekobrottsmyndighetens-yttrande-kn2025-00134.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:63c81b1ad848e70378c4705098816829e5cd48804065c2407063b4543e49cf55",
+    "collection": "consultations",
+    "title": "Yttrande angående Rapporten Förbättrad kontroll och uppföljning av privata utförare i kommuner och regioner (Statskontoret 2025:7)",
+    "issued": "2025-09-15",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/09/ekobrottsmyndighetens-yttrande-fi2025-00822.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:3a20def80f280dc191ef530e5bbcbf22fe22a59e9590a3bf81a91f5c52432e62",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet En skärpt miljöstraffrätt och ett effektivt sanktionssystem (SOU 2025:14)",
+    "issued": "2025-09-10",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/09/ekobrottsmyndighetens-yttrande-kn2025-01042.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:bfa4a03d9121df72848d707800e989668179bf0608b941e7e010364f604eb900",
+    "collection": "consultations",
+    "title": "Yttrande angående Delbetänkandet Rättsliga förutsättningar för en nationell vårdförmedling",
+    "issued": "2025-09-09",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/09/ekobrottsmyndighetens-yttrande-s2025-01022.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:e39d466b27f6f1099738e21b38dc793f67af490d54809e6303db7c5855e1b114",
+    "collection": "consultations",
+    "title": "Yttrande angående Promemorian Nya regler om aktier på multilaterala handelsplattformar (Ds 2005:15)",
+    "issued": "2025-09-08",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/09/ekobrottsmyndighetens-yttrande-ju2025-01385.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:4b00bc52b7c6185a4161e08eda546c4a8972c1570deb7debd0dc67ad06717a61",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Enklare mervärdesskatteregler vid försäljning av begagnade varor och donation av livsmedel (SOU 2025:30)",
+    "issued": "2025-09-03",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/09/ekobrottsmyndighetens-yttrande-fi2025-00744-pdf.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:b068f43252b6cfab65eae2c36274045f6493673661c336cb91dfdd6fa913159a",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian Nordisk verkställighet i brottmål, Ds 2025:12",
+    "issued": "2025-08-27",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/09/ekobrottsmyndighetens-yttrande-ju2025-00995.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:01c86da8654dc24a63c48659d4225bf6ab26f514c029d3b26df9429bedefde03",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian Nya uppgifter för Utbetalningsmyndigheten och avveckling av rådet för korrekta utbetalningar från välfärdssystemen",
+    "issued": "2025-08-22",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/09/ekobrottsmyndighetens-yttrande-fi2025-01473.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:0eaace3b3d9a67e60ae46a056f442d5fe02d14b1cf94b09092e305f68f822d97",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Säkerhetspolisens behandling av personuppgifter (SOU 2025:49)",
+    "issued": "2025-08-21",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/09/ekobrottsmyndighetens-yttrande-ju2025-00954.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:7f181695d83f8ea3760e5b119082343811da1cb0c971bf69f370766ee721253b",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian ett undantag i kupongskattelagen för utländska stater",
+    "issued": "2025-08-12",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/09/ekobrottsmyndighetens-yttrande-fi2025-01319.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:fbb36c9198f761bcf8164bafba27f6fb8834164d5c452e613e348e63feda0551",
+    "collection": "consultations",
+    "title": "Yttrande angående promemoria Ändring av kravet på befordringstid i den samhällsomfattande posttjänsten",
+    "issued": "2025-07-03",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/07/ekobrottsmyndighetens-yttrande-fi2025-01485.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:4145a2744470972748c3e443fb62cb8e89436d5f806937fc8d2cbfb233020c77",
+    "collection": "consultations",
+    "title": "Yttrande angående remiss av Energimyndighetens Hemställan angående ändring i förordning (2020:1180) om vissa utsläpp av växthusgaser",
+    "issued": "2025-07-02",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/07/ekobrottsmyndighetens-yttrande-kn2025-01352.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:3a673672893be9c56db54084aa962607c312586585f47f7a0a56ab949d2cc0fc",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Ett skärpt regelverk om utvisning på grund av brott (SOU 2025:54)",
+    "issued": "2025-07-02",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/07/ekobrottsmyndighetens-yttrande-ju2025-01090.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:dccf4df9b3c2ab2abe5dcea008c259a8d619464a05fdece917815d25a4e232ae",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian En ändamålsenlig hantering av tillstånd och tillsyn av explosiva varor – slutredovisning, Ds 2025:10",
+    "issued": "2025-07-02",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/07/ekobrottsmyndighetens-yttrande-fo2025-00256.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:7c3e5aadd2950610d8eea8e7e1fa22f52d984e5a99919cab049b9f3dbe400c15",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian Förbättrade regler för svensk tonnagebeskattning",
+    "issued": "2025-07-02",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/07/ekobrottsmyndighetens-yttrande-fi2025-01444.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:f4b803ff68a572064e28d2af5b80208261888cbf83eef9e283083f6bbc0a8d34",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Kvalificering till socialförsäkring och ekonomiskt bistånd för vissa grupper (SOU 2025:53)",
+    "issued": "2025-07-01",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/07/ekobrottsmyndighetens-yttrande-s2025-00911.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:186757bf97840a6ce6df4f0c693afafc64077e61d76d5dee1fd4e061732980f7",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian Uppgiftsskyldighet för vissa e-legitimationsföretag",
+    "issued": "2025-07-01",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/07/ekobrottsmyndighetens-yttrande-fi2025-00837.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:8bc1a9bbf5c4a99f1d9a9137cb607ee2eb5d73aa78be29b2f9da1a19aa9051ca",
+    "collection": "consultations",
+    "title": "Yttrande angående Utkast till lagrådsremiss Skärpta regler för villkorlig frigivning",
+    "issued": "2025-06-30",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/07/ekobrottsmyndighetens-yttrande-ju2025-01048.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:b73eecd726a0faab2fee56bf0fda587737159c0238aa799fc53119b89a7fdf58",
+    "collection": "consultations",
+    "title": "Yttrande angående delbetänkandet Skärpta villkor för friskolesektorn (SOU 2025:37)",
+    "issued": "2025-06-27",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/06/ekobrottsmyndighetens-yttrande-u2025-01015.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:f1deba896704fc5782e9266774eeab9113c8411559211dea6195b35d398f0aae",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian Utlämnande av uppgifter ur registret över verkliga huvudmän",
+    "issued": "2025-06-27",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/06/ekobrottsmyndighetens-yttrande-fi2025-00707.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:2d62464444cadd557eb848eed556d65e09182866facb03af6d890aac8ddba0a6",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian Administrativa sanktioner i socialförsäkringen (Ds 2025:8)",
+    "issued": "2025-06-18",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/06/ekobrottsmyndighetens-yttrande-s2025-00568.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:874cd74f2c352fe30d677c131216ec7fb0b92d70d2e730b9dc077d88e0060b8c",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian Moderna kontrollverktyg",
+    "issued": "2025-06-18",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/06/ekobrottsmyndighetens-yttrande-fi2025-00363.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:4e50b29b05a8836a2df9caa358fc97aecb72d29efbec4cfac4129ba66bcf20a4",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian Polisens användning av AI för ansiktsigenkänning i realtid (Ds 2025:7)",
+    "issued": "2025-06-09",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/06/ekobrottsmyndighetens-yttrande-ju2025-00676.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:35e944f785dbcb53ca25421fbb4b8cd5d7cb320cd3daf1f213b4adefd4e6ef35",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian Anpassning av vissa skatte- och avgiftsnedsättningar till EU:s regler om statsstöd",
+    "issued": "2025-06-09",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/06/ekobrottsmyndighetens-yttrande-fi2025-00889.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:1d865f18ee3dc5b6c56262771ddbc086dc2747d4a5e3fd94255ccde99a3271a5",
+    "collection": "consultations",
+    "title": "Yttrande angående Transportstyrelsens rapport Ett ökat hamnskydd – Redovisning av regeringens uppdrag att genomföra en analys av hamnskyddsdirektivets bestämmelser om hamnskyddsgränser och hamnskyddsmyndighet",
+    "issued": "2025-06-05",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/06/ekobrottsmyndighetens-yttrande-li2025-00726.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:a711cbd513992c7b875dd1436bbd030e7394fd254903bccc122527446df05219",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Modernt dataskydd vid CSN (SOU 2024:95)",
+    "issued": "2025-06-02",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/06/ekobrottsmyndighetens-yttrande-u2025-000326.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:dac90287ec3b56d550503596d741bc1247001ecc0a541260cf76857cbd86d24a",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet AI-kommissionens Färdplan för Sverige (SOU 2025:12)",
+    "issued": "2025-06-02",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/06/ekobrottsmyndighetens-yttrande-fi2025-00457.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:f97850f446fda0a7ef194c4c6289cb94b8e0d50bd02afbfd5ff3e8dc2303a1c4",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian Utvidgade möjligheter att meddela näringsförbud på grund av brott",
+    "issued": "2025-05-27",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/06/ekobrottsmyndighetens-yttrande-kn2025-00327.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:69488280e24cc809bc021875579a016ae0cc6056cd7be6abca983bb463154b82",
+    "collection": "consultations",
+    "title": "Yttrande angående utkast till lagrådsremiss Ett register för alla bostadsrätter",
+    "issued": "2025-05-26",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/05/ekobrottsmyndighetens-yttrande-ju2023-00948.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:c59170fbf301c61e17e7d867d1e37c853536c0ae89ce4e1f73301ab0e88d5ca8",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Kommunal anslutning till Utbetalningsmyndighetens verksamhet (SOU 2025:20)",
+    "issued": "2025-05-20",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/05/ekobrottsmyndighetens-yttrande-fi2025-00415.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:4bf2646793e3d4a7af085f743f1cd656008282529a37faa84b28d5da4671cb1f",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian Kontantutredningen",
+    "issued": "2025-05-19",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/05/ekobrottsmyndighetens-yttrande-fi2024-02595.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:0f9fc69c575d2ac25fb92ce97755c0a850046116c30676fe7af345cd9c0128a7",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian Utökade möjligheter till registerkontroller för Försäkringskassan och Pensionsmyndigheten",
+    "issued": "2025-05-16",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/05/ekobrottsmyndighetens-yttrande-s2024-01317.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:5e7d5e0e07ceb520403e873dce58c406f66d4a0be730491e0a29faf3269f9542",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Straffbarhetsåldern (SOU 2025:11)",
+    "issued": "2025-05-12",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/05/ekobrottsmyndighetens-yttrande-ju2025-00206.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:7d7edc9c1fa69db25a475916039148332da805ce08521352c1693db767cd594d",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Stärkta drivkrafter och möjligheter för biståndsmottagare (SOU 2025:15)",
+    "issued": "2025-05-07",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/05/ekobrottsmyndighetens-yttrande-s2025-00416.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:dc01574eb69ddf493345ee7df16ddd0c95586e746c4e346dfd62bf1d2d670258",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Avgift för områdessamverkan – och andra åtgärder för trygghet i byggd miljö (SOU 2025:5)",
+    "issued": "2025-05-05",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/05/ekobrottsmyndighetens-yttrande-li2025-00306.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:3c5e8fb9fad6c4e456ac3722f2cf630dae81cf29215aedbf63beede7f44eccff",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian En skyldighet att informera anställda vid myndigheter under regeringen om arbetsgivaravgifter och allmän löneavgift",
+    "issued": "2025-04-17",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/04/ekobrottsmyndighetens-yttrande-fi2025-00388.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:5c00f7a1e0088fec25c2bd84452c61c29f5ec354fe842bf8947a69d33d5e6f97",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Några frågor om grundläggande fri- och rättigheter (SOU 2025:2)",
+    "issued": "2025-04-15",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/04/ekobrottsmyndighetens-yttrande-ju2025-00072.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:03645766af96e87edac8e28d4c53476eb036caf917c80f5e7e1addc683d24d11",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Fler vägar till att äga sitt boende (SOU 2024:83)",
+    "issued": "2025-04-10",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/04/ekobrottsmyndighetens-yttrande-ju2024-02566.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:b4663a70304b5ed948e75b93c2b9b5d6369c4a291868f9192dd8ee8536d276e9",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Effektivare gränsöverskridande inhämtning av elektroniska bevis (SOU 2024:85)",
+    "issued": "2025-03-31",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/04/ekobrottsmyndighetens-yttrande-ju2024-02660.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:4e1d9d0f482597a5d7f008b0b6689436a9d3c30d8e487d31d0fb410acf1545e9",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian Tillfälligt höjd subventionsgrad för rotavdraget",
+    "issued": "2025-03-31",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/04/ekobrottsmyndighetens-yttrande-fi2025-00708.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:5813697d1cb7e9d404cb8979907bd8fd754ee7aa593dec6e79796c6110000877",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Effektivare verktyg för att bekämpa brott av unga lagöverträdare (SOU 2024:93)",
+    "issued": "2025-03-26",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/03/ekobrottsmyndighetens-yttrande-ju2024-02655.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:c5ab9662d538d66266c3ce0ff8b74e191771a3a2dfeb76ab318c18300ca30037",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian Beskattning av viss avkastning från riskkapitalfonder",
+    "issued": "2025-03-26",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/03/ekobrottsmyndighetens-yttrande-fi2025-00173.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:222bf4b48bb3ab36ec698fb80a43e3bc72ec4db5c8390f458fd43e652549d802",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian Rapportering och utbyte av information om kryptotillgångar och vissa andra ändringar avseende det administrativa området på skatteområdet",
+    "issued": "2025-03-24",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/03/ekobrottsmyndighetens-yttrande-fi2024-02600.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:f05efd96712318902243027b2c45093bc0be00be85bfc8550692c1f464fcc0c5",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Handlingsoffentlighet och handlingar som inhämtas genom straffprocessuella tvångsmedel (SOU 2024:79)",
+    "issued": "2025-03-12",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/03/ekobrottsmyndighetens-yttrande-ju2024-02509.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:bfbffb130dfe92610f8c779775077dbca04e982834de93957d86a07ee3ae7f2b",
+    "collection": "consultations",
+    "title": "Yttrande över betänkandet Vissa åtgärder för stärkt återvändandeverksamhet och utlänningskontroll (SOU 2024:80)",
+    "issued": "2025-03-12",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/03/ekobrottsmyndighetens-yttrande-ju2024-02572.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:3fbf46bd75a6e06de4ad90a3e899add14dc477dace6ef9b7cecfbf48084597fe",
+    "collection": "consultations",
+    "title": "Yttrande angående Hemställan om ändring av bestämmelserna om gemensamt tillgängliga uppgifter i lagen (2018:1693) om polisens behandling av personuppgifter inom brottsdatalagens område",
+    "issued": "2025-03-06",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/03/ekobrottsmyndighetens-yttrande-ju2024-01720.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:9670259dfe543c10d3357ffbb85d07e1fc5696a9cf15ba94e7d03afa5641b359",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian En ändamålsenlig hantering av tillstånd och tillsyn av explosiva varor (Ds 2025:6)",
+    "issued": "2025-03-05",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/03/ekobrottsmyndighetens-yttrande-fo2025-00256.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:f7708dd692a35f9507e9d4537ca4426fa5bc4e8f5a69ed978f9bd5d6eafeab5e",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Personuppgifter och mediegrundlagarna (SOU 2024:75)",
+    "issued": "2025-03-04",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/03/ekobrottsmyndighetens-yttrande-ju2024-02386.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:c28226451cd49a302d75d44d630efde14c4fe58cafce8ec0ecaadc3bcca82515",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian Ett utvidgat näringsförbud på grund av brott (Ds 2024:35)",
+    "issued": "2025-03-04",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/03/ekobrottsmyndighetens-yttrande-kn2025-00327.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:0340591f5d6a5004ef644373fdb09edb51f8009c41aa5a79b2e741f908a00a39",
+    "collection": "consultations",
+    "title": "Yttrande angående Kustbevakningens hemställan om lag- och förordningsändringar för en mer effektiv samordning av civila behov av sjöövervakning och förmedling av civil sjöinformation samt insamling, bearbetning och analys av sjörelaterad information i syfte att skapa sjölägesbilder och analyser av dessa för eget och andra myndigheters behov",
+    "issued": "2025-02-26",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/03/ekobrottsmyndighetens-yttrande-fo2024-01744.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:186a869a631d27fc9f10a6345cc222981a1106b61129a884b0e72f0eb67a0636",
+    "collection": "consultations",
+    "title": "Yttrande angående promemoria med hemställan från Arbetsmiljöverket gällande ändring i trafikförordningen för att underlätta parkering för all yrkesutövande personal vid myndigheten samt promemoria med hemställan gällande ändring i trafikförordningen för underlättande av parkering för Skatteverkets personal",
+    "issued": "2025-02-20",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/02/ekobrottsmyndighetens-yttrande-li2024-01285.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:aec466947367055198700a062db2b4b292df471de88c2677f818f4768021c16c",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian Utökade registerkontroller vid anställning i kommun (Ds 2024:24)",
+    "issued": "2025-02-13",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/02/ekobrottsmyndighetens-yttrande-ju2024-02233.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:de688d63e629b88f5f614acdded7116632b656138d7875b9588ce0a4ce2b9044",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Tiotandvård – ett förstärkt högkostnadsskydd för tandvård (SOU 2024:70)",
+    "issued": "2025-02-10",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/02/ekobrottsmyndighetens-yttrande-s2024-01892.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:6f0a517b4091b412282e9f9be344e0cd2570ab682d8f34433eb9053b8f89b190",
+    "collection": "consultations",
+    "title": "Yttrande angående Domstolsverkets promemoria Nya bestämmelser för att möjliggöra domstolarnas rapportering om hemliga tvångsmedel till Domstolsverket",
+    "issued": "2025-02-05",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/02/ekobrottsmyndighetens-yttrande-ju2024-01302.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:a7036fec97ad26815e7ac84e66b5bef743c2ce33ed5f3feeb00dc1390c7c1e69",
+    "collection": "consultations",
+    "title": "Yttrande angående Kommissionens förslag till direktiv om ändring av direktiv 2011/16/EU om administrativt samarbete i fråga om beskattning (DAC 9)",
+    "issued": "2025-01-20",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/02/ekobrottsmyndighetens-yttrande-fi2024-02168.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:a22d6cfb77be252132cfa9e5542cd03970cb348dbd94a352f9814a391db7959b",
+    "collection": "consultations",
+    "title": "Yttrande angående utkast till lagrådsremiss, Datalagring och tillgång till elektronisk information",
+    "issued": "2025-01-16",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/01/ekobrottsmyndighetens-yttrande-ju2024-02286.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:0f41dd0625ebf84cbab930494258086e63a28208156bf411762cd05d6a62fc24",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian En snabbare utbyggnad av häkten och anstalter (Ds 2024:25)",
+    "issued": "2025-01-16",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/01/ekobrottsmyndighetens-yttrande-li2024-00880.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:4df5b5886e65bf4b52c0b74f00e686cf9ccbec0c5ce9aaa8b7a7e8d94ed28522",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian Straffansvar för den som bedriver finansiell verksamhet utan tillstånd eller registrering m.m.",
+    "issued": "2025-01-10",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/01/ekobrottsmyndighetens-yttrande-fi2024-01905-fi2024-02076.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:2658c08f3cd9e52633b04ac9baf46df5e6858e25645c4b12e3718b55c7e03939",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet En översyn av 23 kap. brottsbalken (SOU 2024:55)",
+    "issued": "2025-01-07",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2025/01/ekobrottsmyndighetens-yttrande-ju2024-01907.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:badd9f8bdbe250b0a669fd6a4bee2a38c73d59b708ff38c809888bb6c7588ea2",
+    "collection": "consultations",
+    "title": "Yttrande angående delbetänkandet Ökat informationsutbyte mellan myndigheter – Behov och föreslagna förändringar (SOU 2024:63)",
+    "issued": "2024-12-16",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/12/ekobrottsmyndighetens-yttrande-ju2024-01778.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:17a0c64a43efd993691f46c06f1ad15c17643e9dfac7ff8fb22d281b6e3a8ed1",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Effektivare kontrollmöjligheter i systemen för rot, rut, grön teknik och personalliggare (SOU 2024:61)",
+    "issued": "2024-12-16",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/12/ekobrottsmyndighetens-yttrande-fi2024-01702.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:e92b0f7765ec3957d8dbb6178c4ab3a050cf523432150e699ce111dc07a33237",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Digital myndighetspost (SOU 2024:47)",
+    "issued": "2024-12-09",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/12/ekobrottsmyndighetens-yttrande-fi2024-01470.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:9531cdb2d94f0d1db28965712362abd97466b5a4237e0075f846ba99ec3486c3",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Stärkt kontroll av fusk i livsmedelskedjan (SOU 2024:44)",
+    "issued": "2024-12-09",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/12/ekobrottsmyndighetens-yttrande-li2024-01678.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:cdcd73f7ae6362978f28ec39a7ac8b6102aeb5324f2243cf38bfbfb7ef81ab97",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Bildning, utbildning och delaktighet – folkbildningspolitik i en ny tid (SOU 2024:42)",
+    "issued": "2024-12-09",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/12/ekobrottsmyndighetens-yttrande-u2024-01680.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:a7bda641863ce5686db278b51fad6260a0ec624ee0baca23436589243bacb5ff",
+    "collection": "consultations",
+    "title": "Yttrande angående Skatteverkets promemoria Redovisning av mervärdesskatt för varor med återtagandeförbehåll",
+    "issued": "2024-11-25",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/11/ekobrottsmyndighetens-yttrande-fi2024-01412.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:cd112cf44a65581763b737b1139e140f747d33e5b516df099a0abc6500464bb9",
+    "collection": "consultations",
+    "title": "Yttrande angående Skärpta regler om ungdomsövervakning och straffreduktion för unga (SOU 2024:39)",
+    "issued": "2024-11-20",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/11/ekobrottsmyndighetens-yttrande-ju2024-01476.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:bf6d01f1847cf840352ab28fd0659c01c52cf2d18a866e93c648b2b7e265424c",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Ett ändamålsenligt samhällsskydd. Vissa reformer av straff- och straffverkställighetslagstiftningen (SOU 2024:48)",
+    "issued": "2024-11-12",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/11/ekobrottsmyndigheten-ju2024-01558.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:21cd2e937b1d22d848ec31855ac41f02cbb5a2b8a1be67b881410fb3e367077d",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Åtgärder mot mervärdesskattebedrägerier (SOU 2024:32)",
+    "issued": "2024-11-11",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/11/ekobrottsmyndighetens-yttrande-fi2024-01073.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:0c09f593dbe052cafa746cc0f8f9921557dda562c673010963c75aa63b57d476",
+    "collection": "consultations",
+    "title": "Yttrande angående slutbetänkandet Kompletterande bestämmelser till EU:s reviderade förordning om elektronisk identifiering (SOU 2024:45)",
+    "issued": "2024-11-01",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/11/ekobrottsmyndighetens-yttrande-fi2024-01413.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:a3726a0eb3dc21efe1100746351c5bf11c5f8703460e892310e1ba42a081996f",
+    "collection": "consultations",
+    "title": "Yttrande angående förordning om en samordningsfunktion för åtgärder mot penningtvätt och finansiering av terrorism",
+    "issued": "2024-10-31",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/11/ekobrottsmyndighetens-yttrande-fi2024-02022.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:ea65d5a418eeb9ae41d9978924830dbc3962daf96e0c57025c824b40b86b6027",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian Utökade möjligheter till registerkontroller för Kriminalvården, Åklagarmyndigheten, Ekobrottsmyndigheten och myndigheterna inom Sveriges Domstolar",
+    "issued": "2024-10-28",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/10/ekobrottsmyndighetens-yttrande-ju2024-01511.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:714971daa7e61d24db3dc04d1ac757245bbc828cbfbd386c56848f09f9385dc6",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian Övervaknings- och rapporteringsskyldighet för clearingbolag",
+    "issued": "2024-10-21",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/10/ekobrottsmyndighetens-yttrande-fi20240-1527.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:5b1f73a33453e3daf972df8011c3e342e6bd760c9695132e0c0efd1f48f36dd6",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian Bättre verktyg för Finansinspektionen att motverka att det finansiella systemet missbrukas av kriminella (Fi2024/01526)",
+    "issued": "2024-10-18",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/10/ekobrottsmyndighetens-yttrande-fi2024-01526.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:7e2a39c7980fd1031b683b7f7c3e44a7920aaf86031eae7eb81b039df245c40e",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Vägar till ett tryggare samhälle – Åtgärder för att motverka återfall i brott (SOU 2024:54)",
+    "issued": "2024-10-16",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/10/ekobrottsmyndighetens-yttrande-ju2024-01770.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:b3759a7aa7bd72f3bcc0db6d4aea9254841ea5ba8828e9cd9ed5f35013d1d813",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Digitala fastighetsköp & Förköpsrätt vid fastighetstransaktioner (SOU 2024:38)",
+    "issued": "2024-10-16",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/10/ekobrottsmyndighetens-yttrande-li2024-01326.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:a3dcde46744fdae4d7afff6d9e7c36da559bdc70a6c94bb8463a89d6e48d2ee5",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian Ett fritidskort för barn och unga – en aktiv och meningsfull fritid i gemenskap med andra (Ds 2024:16)",
+    "issued": "2024-10-15",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/10/ekobrottsmyndighetens-yttrande-s2024-01352.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:afeda9cafd024652a3dbb98541da1b143004ebd9ba34fa9769f1d0c6ce8ad55f",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Förenkla och förbättra! (SOU 2024:36)",
+    "issued": "2024-10-15",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/10/ekobrottsmyndighetens-yttrande-fi2024-01273.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:a444726fe340bb868d4e64f530b2217414721861339b2291226a61055bdac9ba",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Förbättrade ränteavdragsregler för företag (SOU 2024:37)",
+    "issued": "2024-10-15",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/10/ekobrottsmyndighetens-yttrande-fi2024-01268.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:9b891e14821b6fa65e0040733599721d23412321bb48e0a01d4729c9690b8a3e",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet En mer rättssäker och effektiv domstolsprocess (SOU 2024:51)",
+    "issued": "2024-10-10",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/10/ekobrottsmyndighetens-yttrande-ju2024-01521.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:2c3ec243c3c80c983713110674319560a515146c7c0261321c65352d5a9cdb5e",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian Indragna eller minskade socialförsäkringsförmåner för den som undanhåller sig häktning eller verkställighet av frihetsberövande straff",
+    "issued": "2024-10-01",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/10/ekobrottsmyndighetens-yttrande-s2024-01410.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:3aae0c69507566d2d49116c1c7f2f97dbde4e5d1bf84d9a22cf85fa44f01e3fc",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Ny lag om internationella sanktioner Genomförandet av EU:s sanktionsdirektiv (SOU 2024:46)",
+    "issued": "2024-09-25",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/09/ekobrottsmyndighetens-yttrande-ud2024-09099.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:133ce61a97135510408f3f97212a16621d26f5e1edcf17a972a05b897c83a694",
+    "collection": "consultations",
+    "title": "Yttrande angående Domstolsverkets hemställan Särskild forumregel för vissa säkerhetsmål",
+    "issued": "2024-09-17",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/09/ekobrottsmyndighetens-yttrande-ju2024-01383.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:63b456d759252cc447e8f91c6458ea3ad11ba3999124802ec7d4802228746547",
+    "collection": "consultations",
+    "title": "Remissyttrande rörande En mer effektiv tillsyn över socialtjänsten (SOU 2024:25)",
+    "issued": "2024-09-16",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/09/ekobrottsmyndighetens-yttrande-s2024-00953.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:b22e4fa97598d26f6b655dc26a2635f4516c80239fe233844f67128293557773",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian Förbättrade möjligheter för polisen att använda kamerabevakning (Ds 2024:11)",
+    "issued": "2024-09-12",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/09/ekobrottsmyndighetens-yttrande-ju2024-01351.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:11fbb154b2834f09a29bf8b07da65a8b4e95c366ef1a962d283193a7a1a2a87b",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian Ett effektivare informationsutbyte mellan de brottsbekämpande myndigheterna inom EU",
+    "issued": "2024-09-12",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/09/ekobrottsmyndighetens-yttrande-ju2024-01139.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:78ab2d5dc558400a6b6fedebd59afd98c854fad0d7bbfa421ad29e3dd0367100",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian Ds 2024:10 stärkt skydd för vissa förtroendevalda och en tydligare intern kontroll i kommuner och regioner",
+    "issued": "2024-09-11",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/09/ekobrottsmyndighetens-yttrande-fi2024-01177.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:de156be0d004edb8f47bd4a7772f848ef615da1a812fdccf1dc35206f93bb493",
+    "collection": "consultations",
+    "title": "Yttrande angående Utkast till lagrådsremiss Internationell verkställighet i brottmål",
+    "issued": "2024-09-06",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/09/ekobrottsmyndighetens-yttrande-ju2024-01257.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:a87dc864ed3c9a87a2eee382a9ab61d4679d80dfae09e1299628ba53372a7cdf",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian Kompletterande förslag med anledning av en ny förverkandelagstiftning",
+    "issued": "2024-08-26",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/08/ekobrottsmyndighetens-yttrande-ju2024-01517.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:593a88ba40ff5d1252e5fc446f02143bb731af4258e834ed5ebced1fe5d15d73",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Ett säkrare och mer tillgängligt fastighetsregister (SOU 2024:7)",
+    "issued": "2024-08-19",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/08/ekobrottsmyndighetens-yttrande-ju2024-00175.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:cb427f9489d56ba4ee478b5d41d326fb5275613874efd89816832f2dfb1247fc",
+    "collection": "consultations",
+    "title": "Yttrande angående remissen Förslag på ändringar i Bokföringsnämndens allmänna råd och vägledning om bokföring",
+    "issued": "2024-08-19",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/08/ekobrottsmyndighetens-yttrande-2024-54.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:7f64fbe7f94298f252fbd04d7e217dc11a9af14aa1237535d310ac2c19f612f9",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Ett effektivt straffrättsligt skydd för statliga stöd till företag (SOU 2024:24)",
+    "issued": "2024-08-13",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/08/ekobrottsmyndighetens-yttrande-fi2024-00826.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:a9d6339545f3cbeb8935431d2951e52de476cd0efc009260dbf02eefccf59bc9",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Kamerabevakning i offentlig verksamhet – lättnader och utökade möjligheter (SOU 2024:27)",
+    "issued": "2024-08-13",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/08/ekobrottsmyndighetens-yttrande-ju2024-00910.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:b3e0feee14e01e18018eb1bc3c059f8977e97eb67cac46d566e30d8afcb4564b",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet En trygg uppväxt utan nikotin, alkohol och lustgas (SOU2024:23)",
+    "issued": "2024-07-11",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/08/ekobrottsmyndighetens-yttrande-s2024--00726.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:4281db45db25052e46fb73a39db40d3ce7c8088ce8de96179f15956fff53056d",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian Avvecklande av statliga kasinon och en effektivare penningtvättstillsyn",
+    "issued": "2024-07-03",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/07/ekobrottsmyndighetens-yttrande-fi2024-01087.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:a4c74b6a34d6c2d4d5647e14b7d06e7113a804d4531612433b59b2da20459295",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet En ny organisation för förvaltning av EU-medel (SOU 2024:22)",
+    "issued": "2024-07-01",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/07/ekobrottsmyndighetens-yttrande-fi2024-00894.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:35c7c9bb2feffcd55ffb0c3fbcc4d969f098566120802d32e3073f0f628e53c8",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian Konsumentverkets och Fastighetsmäklarinspektionens redovisning av uppdraget att lämna förslag om organisationsförändring",
+    "issued": "2024-06-28",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/07/ekobrottsmyndighetens-yttrande-fi2024-00586.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:dbaeb339757d4b2c2422f9195e730902d2fe63c9ba6279a22d1aa12b2df999f7",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian Förslag om utvidgat växa-stöd – nedsättning av arbetsgivaravgifter för upp till två anställda",
+    "issued": "2024-06-27",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/06/ekobrottsmyndighetens-yttrande-fi2024-01004.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:e79204e61ff73f77484195d21f4c5eb6bac24add907b5e7cf6dce25d81929210",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian Godkännanden och medgivanden inom punktskatteområdet vid konkurs",
+    "issued": "2024-06-26",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/06/ekobrottsmyndighetens-yttrande-fi2024-00680.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:ea70a820ba17cb12d8ffeb802bc920d5f45a9699d5cb30650bfdf85f81f92d99",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian Förslag om fortsatt separata tak för rot- och rutavdragen",
+    "issued": "2024-06-12",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/06/ekobrottsmyndighetens-yttrande-fi2024-01007.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:44a64fad1b5a9a9a92f36da5ab26944f4793f9acc0aa1b0b73f63b98d689d568",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian Regler om avstängning av statligt anställda",
+    "issued": "2024-06-03",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/06/ekobrottsmyndighetens-yttrande-fi2024-00814.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:3cdb5af499650fe2d2af8b4177849ac67f3ede9de53fa7326c2fd46ea7a975a8",
+    "collection": "consultations",
+    "title": "Remissyttrande rörande Arbetslivskriminalitet – myndighetssamverkan, en gemensam tipsfunktion, lärdomar från Belgien och gränsöverskridande arbete (SOU 2024:14)",
+    "issued": "2024-06-03",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/06/ekobrottsmyndighetens-yttrande-a2024-00424.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:f2a82246437409a8388d3695be1b2265f35dfa87226a937ec19e73f0415e1f41",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian En tillfällig skrotningspremie införs för att påskynda omställningen av den svenska fordonsflottan",
+    "issued": "2024-05-24",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/05/ekobrottsmyndighetens-yttrande-kn2024-00983.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:179093fe73e0130462719b4d5c16218f2db519b0c15ec192b2e09a6e20f0bd26",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Nya regler om cybersäkerhet (SOU 2024:18)",
+    "issued": "2024-05-16",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/05/ekobrottsmyndighetens-yttrande-fo2024-00496.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:5a2970fa60b8ec58c02cb5482d855619f2196951e2472e2601f4546dcd7145db",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian En ny EU-reglering om marknader för kryptotillgångar",
+    "issued": "2024-05-14",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/05/ekobrottsmyndighetens-yttrande-fi2024-00366.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:5b1dfe0303c34abb24efee0962713ff9859810eeb00c07714a81e89a9af253d9",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian Åtgärder mot missbruk av alternativa betalningssystem",
+    "issued": "2024-05-14",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/05/ekobrottsmyndighetens-yttrande-fi2024-00365.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:38d60f0267b33ed69ec4dc11d63dc5b2c85809359d0c308173a113ee198df7c0",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian Kompletteringar till bestämmelserna om tilläggsskatt för företag i stora koncerner",
+    "issued": "2024-05-13",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/05/ekobrottsmyndighetens-yttrande-fi2024-00750.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:5c6b13f3e154da2585e46fbaadb9fb8ea54455557748ec4e67c2b766781d551f",
+    "collection": "consultations",
+    "title": "Yttrande angående Skatteverkets promemoria – Slopat krav på uppgift om beslutsfattare i underrättelser om beslut",
+    "issued": "2024-05-07",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/05/ekobrottsmyndighetens-yttrande-fi2021-03871.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:206d964efedfa3a8f460af28b527337bc2d131acdc94d5e71229a97054fa1a6e",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Nya regler för arbetskraftsinvandring m.m. (SOU 2024:15)",
+    "issued": "2024-05-03",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/05/ekobrottsmyndighetens-yttrande-ju2024-00372.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:344114f5211b17190291000163554a2926a792ec8a6daf53de4c3f97a63bfb80",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkadet En reform för datadelning (SOU 2023:96)",
+    "issued": "2024-04-29",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/04/ekobrottsmyndighetens-yttrande-fi2024-00259.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:5a22700630ae28b466490938bac0159c8bf6b0a8b4e78d51e5a9773a7b5556f2",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Finansiella instrument i distribuerade liggare och vissa frågor om värdepappersavveckling (SOU 2023:102)",
+    "issued": "2024-04-26",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/04/ekobrottsmyndighetens-yttrande-fi2024-00123.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:8e0c71056546a43973a6261fc4a78e4617df0bd60b7445e982d54558fe4b5a32",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian Justeringar vad gäller det automatiska utbytet av upplysningar om finansiella konton",
+    "issued": "2024-04-18",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/04/ekobrottsmyndighetens-yttrande-fi2024-00117.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:1a1588cb0e7ebd2c200e98382a9f064ca5dfb12a5d4793924e40aa69c9982f89",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Framtidens dataskydd – Vid Skatteverket, Tullverket och Kronofogden (SOU 2023:100)",
+    "issued": "2024-04-17",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/04/ekobrottsmyndighetens-yttrande-fi2023-03321.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:2f077e5c78b0eb65b6d2bf04dc7dab12e367603dc2a76977978af283cc31f974",
+    "collection": "consultations",
+    "title": "Yttrande angående utkast till lagrådsremiss Ökad kontroll vid utbetalning från den statliga lönegarantin",
+    "issued": "2024-04-15",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/04/ekobrottsmyndighetens-yttrande-a2024-00379.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:74affba73d3b771dde391c183d8f855c2d00e8d9992bfc71e9424e35336e2a42",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian Förbättrade och förenklade regler om avdrag för tidigare års underskott",
+    "issued": "2024-04-15",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/04/ekobrottsmyndighetens-yttrande-fi2024-00136.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:4f34de7f541147d999dfecd9c97869b2449904848284111075b17d3b3a11847d",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian Enklare skatteregler för enskilda näringsidkare som upprättar förenklat årsbokslut",
+    "issued": "2024-04-15",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/04/ekobrottsmyndighetens-yttrande-fi2024-00135.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:0dae074d5c2b05dd74147bf67dad2fd57fc5f2218ea477d2e831441fb15376db",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Förändring genom försök – Försöksverksamhet i den kommunala sektorn (SOU 2023:94)",
+    "issued": "2024-04-15",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/04/ekobrottsmyndighetens-yttrande-fi2023-03211.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:6cc09f0bc2eb5a9ad2af78c65b563eeb71dbe0b3af58a44d482bd8deb8a986f3",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Ett enklare bilstöd (SOU 2023:81)",
+    "issued": "2024-04-15",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/04/ekobrottsmyndighetens-yttrande-s2024-00024.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:01b53c0b0368803b682d6cae4345bc8e5c1456a97db67858564032bdd9002fa9",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Ett starkare skydd för offentliganställda mot våld, hot och trakasserier (SOU 2024:1)",
+    "issued": "2024-04-09",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/04/ekobrottsmyndighetens-yttrande-ju2024-00057.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:e491bf45286f3c1cbb866b1081aef123199f116f49973907975d7b1cc520fc3b",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian Avtrappat ränteavdrag för vissa lån",
+    "issued": "2024-04-09",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/04/ekobrottsmyndighetens-yttrande-fi2024-00174.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:a39b7368c71c14daa6f0a272fb973e0332e8ccd7c2a0bd92f5875310e8976099",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Ökad kontroll över tandvårdssektorn (SOU 2023:82)",
+    "issued": "2024-04-09",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/04/ekobrottsmyndighetens-yttrande-s2023-03193.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:56b02531818810756f787fd95a4725acf77255f5ee397af88808c5ff0198252f",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Hemlig dataavläsning – utvärdering och permanent lagstiftning (SOU 2023:78)",
+    "issued": "2024-03-25",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/03/ekobrottsmyndighetens-yttrande-ju2023-02690.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:d382f59b53d456aff81c56cd1ebeb208f42efe0491658f0fadbdd1aba41a5812",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Nya tullrättsliga sanktioner och skärpta åtgärder mot utförsel av stöldgods (SOU 2023:99)",
+    "issued": "2024-03-25",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/03/ekobrottsmyndighetens-yttrande-fi2023-03236.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:a675bc2dd9afd5dfc092ec481f9b08618eb987b5e3effd768061a13c54f089ec",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Bättre information om hyresbostäder – kartläggning av andrahandsmarknaden och ett förbättrat lägenhetsregister (SOU 2023:65)",
+    "issued": "2024-03-20",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/03/ekobrottsmyndighetens-yttrande-li2024-03518.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:43b8f56f6550003ac4648047cd8cf78452cd55b8eff21e672202c1a42cec29e5",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian Vågade skatter – Navigering i sjöfartens förutsättningar",
+    "issued": "2024-03-20",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/03/ekobrottsmyndighetens-yttrande-li2024-00068.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:963affd9beced8a2aa2326c33e264b81c0e96e926055dc36215d6f3501ead57e",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian Avtal om försvarssamarbete med Amerikas förenta stater (Ds 2024:2)",
+    "issued": "2024-03-07",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/03/ekobrottsmyndighetens-yttrande-fo2024-00152.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:1df3ef9071f47cf81f13ebf3148b82fd404d81f59bbbdfe46d70cf1b54b33eb0",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Ett starkare straffrättsligt skydd – mot sexuella kränkningar, bedrägerier i vissa fall och brott med hatmotiv avseende kön (SOU 2023:80)",
+    "issued": "2024-03-07",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/03/ekobrottsmyndighetens-yttrande-ju2023-02590.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:ab0426804e1415909912a17d42faa71abd19ec198418b54676f8f1adbcabb836",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian En skattefri grundnivå för sparande på investeringssparkonto och i kapitalförsäkring",
+    "issued": "2024-03-07",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/03/ekobrottsmyndighetens-yttrande-fi2023-03235.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:6195c3fceee1298b4909e55b1e82c948dd69ca8bf65cc2b8ba58f4354d7b266e",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian Explosiva varor – ett nationellt tillståndsregister och kriminalisering av förstadier till brott mot tillståndsplikten",
+    "issued": "2024-02-23",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/02/ekobrottsmyndighetens-yttrande-fo2023-01534.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:574b0569cb8c9e323535a78a206b7f375641d296ec0edc557d6d45fa9b79890c",
+    "collection": "consultations",
+    "title": "Yttrande angående Naturvårdsverkets skrivelse Minska risken att systemet med anmälningsplikt utnyttjas för avfallsbrottslighet",
+    "issued": "2024-02-12",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/02/ekobrottsmyndighetens-yttrande-kn2023-04348.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:0a69aa1c087e026c6b1c5c0da24becc49583f39413fdacd6da3bb1fba5f7f486",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian Kompletterande författningsförslag avseende Utbetalningsmyndigheten från Utredningen om inrättande av Utbetalningsmyndigheten (Fi 2022:01)",
+    "issued": "2024-02-12",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/02/ekobrottsmyndighetens-yttrande-fi2023-00880.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:30c9cb0a2c4c6b1b8bd6a64a6d4e1d76231c131ac6c29fef10f6880e2d59229b",
+    "collection": "consultations",
+    "title": "Yttrande angående Domstolsverkets promemoria Några processrättsliga reformer i allmän domstol",
+    "issued": "2024-02-06",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/02/ekobrottsmyndighetens-yttrande-ju2023-01245.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:52e30f035a9b8b00936a3296326c96fe81e6f2d3ce5f192bc62fa619d6e23a0e",
+    "collection": "consultations",
+    "title": "Yttrande angående delbetänkandet En säker och tillgänglig statlig e-legitimation (SOU 2023:61)",
+    "issued": "2024-01-31",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/01/ekobrottsmyndighetens-yttrande-fi2023-02704.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:af671e149a70913fe9fcbcd9143db7110eb4d802e5392a162611142ac1f1a5b7",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian Stärkt skydd för vissa polisanställda",
+    "issued": "2024-01-30",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/02/ekobrottsmyndighetens-yttrande-ju2023-02861.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:60a7631e2367ad6099820cf31b91a7ed8f92316d7ea1212915dd03e4521c71bb",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Översyn av entreprenörsansvaret (SOU 2023:26)",
+    "issued": "2024-01-29",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/01/ekobrottsmyndighetens-yttrande-a2023-00837.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:61b534ad0562d232b7775247e0725aa20e1c47dd192ab247279762287241022a",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Vem äger fastigheten (SOU 2023:55)",
+    "issued": "2024-01-22",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/01/ekobrottsmyndighetens-yttrande-ju2023-02078.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:64b98bf00a4012829e1ca9642cffa5c40b3f007c21a40f9c82917b6f1925ab37",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Övergångsrestriktioner – ökat förtroende för offentlig verksamhet (SOU 2023:45)",
+    "issued": "2024-01-22",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/01/ekobrottsmyndighetens-yttrande-fi2023-02375.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:7371ea1c984ee6959d28d230bf65834b5b6b2153aad7cbc8bde81b3be3a5b8a2",
+    "collection": "consultations",
+    "title": "Yttrande angående Nya mervärdesskatteregler för små företag samt ändrade mervärdesskatteregler för vissa tjänster och konstverk",
+    "issued": "2024-01-15",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/01/ekobrottsmyndighetens-yttrande-fi2023-02694.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:7e2014edd7721d93aadc79cb41118aa3015b18f77f1b023e7ddd4fda6287daac",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Ökat informationsflöde till brottsbekämpningen – En ny huvudregel (SOU 2023:69)",
+    "issued": "2024-01-08",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/01/ekobrottsmyndighetens-yttrande-ju2023-02434.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:773ffd79708db34533fb6e958f6bd74f714ec79d3169fe6fa87c0402b4ea125b",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Anonyma vittnen (SOU 2023:67)",
+    "issued": "2024-01-08",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/01/ekobrottsmyndighetens-yttrande-ju2023-02432.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:9b6699cbab79259a1d7515c4b05e92453ab72f8b1e6e9eecc3f6043d7093c53d",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian Anpassning av svensk rätt till den reviderade VIS-förordningen (Ds 2023:30)",
+    "issued": "2023-12-27",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/01/ekobrottsmyndighetens-yttrande-ju2023-02300.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:8a7201a4d92b941d2d41d6eb3bad071a241f75fd42bb13139f2d79b802488c3f",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Ett trygghetssystem för alla – nytt regelverk för sjukpenninggrundande inkomst (SOU 2023:30)",
+    "issued": "2023-12-20",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/01/ekobrottsmyndighetens-yttrande-s2023-02066.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:1f80f3af9bdda2d8c75089a2c113cf01f6e8107a500c6601591b69724ebbbfff",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian Prövning av ärenden enligt EU:s förordning om marknader för kryptotillgångar",
+    "issued": "2023-12-20",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2023/12/ekobrottsmyndighetens-yttrande-fi2023-02846.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:88bd3119c130eb0c409433bebb61b75d50bde23d7a45f1380151d186b01e245d",
+    "collection": "consultations",
+    "title": "Yttrande angående Europeiska kommissionens förslag till förordning om bekämpande av sena betalningar vid handelstransaktioner, COM(2023) 533",
+    "issued": "2023-12-19",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2024/01/ekobrottsmyndighetens-yttrande-ju2023-02232.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:774c101382b18f9dceaf80c093d0799a05f950c3d56387eaf6637c600167b919",
+    "collection": "consultations",
+    "title": "Yttrande angående delbetänkandet Skyddet för EU:s finansiella intressen. Ändringar och kompletteringar i svensk rätt (SOU 2023:49)",
+    "issued": "2023-12-18",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2023/12/ekobrottsmyndighetens-yttrande-fi2023-02386.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:e8418b092aef53c0097924218405418e219f3a18111a2ab93f0c4fdeeed7af01",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Åtgärder för tryggare bostadsområden (SOU 2023:57) och promemorian Stärkt hyresrättsligt skydd för våldsutsatta kvinnor (Ds 2023:18)",
+    "issued": "2023-12-18",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2023/12/ekobrottsmyndighetens-yttrande-ju2023-02200-ju2023-01549.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:16fb4fc76184a0e62e7ceb5bb98a903f2f70f39d560be9265ea93b1a4e7da310",
+    "collection": "consultations",
+    "title": "Yttrande angående Europeiska kommissionens förslag till rådets direktiv om internprissättning",
+    "issued": "2023-12-18",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2023/12/ekobrottsmyndighetens-yttrande-fi2023-02566.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:935f572075f5ed7226d4d8244bd309798dee4958cc435113dbc8cc2c6fbd9981",
+    "collection": "consultations",
+    "title": "Yttrande angående Europeiska kommissionens förslag till rådets direktiv om att inrätta ett system där hemviststatens skatteregler tillämpas för mikro-, små och medelstora företag, och ändring av Direktiv 2011/16/EU",
+    "issued": "2023-12-18",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2023/12/ekobrottsmyndighetens-yttrande-fi2023-02570.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:96f16efd6899b2102d2158f30694b1428286ae8156583e47482a9e964f1443d4",
+    "collection": "consultations",
+    "title": "Yttrande angående Europeiska kommissionens förslag till rådets direktiv om ett gemensamt ramverk för företagsbeskattning i Europa (Business in Europe: Framework for income taxation, BEFIT)",
+    "issued": "2023-12-18",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2023/12/ekobrottsmyndighetens-yttrande-fi2023-02573.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:9a4668be5a1410b5d04f4f6912e2f2ed6314c19f40ca217f6ce04680d7de1d9f",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Utökade möjligheter att använda preventiva tvångsmedel 2 (SOU 2023:60)",
+    "issued": "2023-12-13",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2023/12/ekobrottsmyndighetens-yttrande-ju2023-02265.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:d865930256c9215c5f115e0c3f0ba47fdc1c395d93ca7818fc59148224fe946c",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Ett stärkt och samlat skydd av välfärdssystemen (SOU 2023:52)",
+    "issued": "2023-12-13",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2023/12/ekobrottsmyndighetens-yttrande-s2023-02576.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:d6670fd352b2d6c9de2d335dbd0092ed5588aa9cb9a595bbddd122af071cfbfd",
+    "collection": "consultations",
+    "title": "Yttrande angående delbetänkandet En utvecklad arbetsgivardeklaration – åtgärder mot missbruk av välfärdssystemen (SOU 2023:47)",
+    "issued": "2023-12-12",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2023/12/ekobrottsmyndighetens-yttrande-fi2023-02374.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:853e73256514bf17a5346080d1d7ab4ea35e9b0c69bc0a2e446d39f3660d4f7b",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian Tillfälligt höjt tak för rotavdraget",
+    "issued": "2023-12-12",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2023/12/ekobrottsmyndighetens-yttrande-fi2023-02695.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:498496b6fdf887aef966c8e0ba46fbcaf9fd82bf8db52d77fe1d5840a09f6595",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet En samordnad registerkontroll för upphandlande myndigheter och enheter (SOU 2023:43)",
+    "issued": "2023-12-05",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2023/12/ekobrottsmyndighetens-yttrande-fi2023-02414.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:9c015b67cd606028512594d6b736de99c3c1ce3e0d4aa4b96398db19d84535e8",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Bolag och brott – några åtgärder mot oseriösa företag (SOU 2023:34)",
+    "issued": "2023-12-05",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2023/12/ekobrottsmyndighetens-yttrande-ju2023-01611.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:a71d212358065bc8f1ce96ec98fa8006a84b9f5f03a5ec54c65c2e5f37dd03a4",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian Tydligare regler om information till den misstänkte under förundersökningen",
+    "issued": "2023-11-16",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2023/11/ekobrottsmyndighetens-yttrande-ju2023-02324.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:a952123998f310dc73ffac829ad4b6afe91cf3945f26d49a8c09b4baa3efcda5",
+    "collection": "consultations",
+    "title": "Yttrande angående utkast till lagrådsremiss Bättre möjligheter att verkställa frihetsberövanden",
+    "issued": "2023-11-15",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2023/11/ekobrottsmyndighetens-yttrande-ju2023-02364.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:ff7c06433cd8c591715fe790c6fd33862e488dae3af82b3e18317ccd3ea9439e",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Datalagring och åtkomst till elektronisk information (SOU 2023:22)",
+    "issued": "2023-10-30",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2023/10/ekobrottsmyndighetens-yttrande-ju2023-01326.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:4e01a4c48c181f53f90678ba1ce7bda6e30155e1c2471e2f1e55600c3e102283",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian Fler verktyg i socialtjänsternas arbete för att förebygga brott och stärka skyddet för barn (Ds 2023:15)",
+    "issued": "2023-10-30",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2023/10/ekobrottsmyndighetens-yttrande-s2023-02226.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:5dc8d75dcd4cd55abc6d419ffaab0bc8565b617a6407399bd1474b7502a7239a",
+    "collection": "consultations",
+    "title": "Yttrande angående kommissionens förslag till rådets direktiv om snabbare och säkrare nedsättning av överskjutande källskatt",
+    "issued": "2023-10-30",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2023/10/ekobrottsmyndighetens-yttrande-fi2023-02121.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:90bf5160f59103ec4e5a3d9799a139453dc881a81e780a5c2821c6bd95b95db0",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Staten och betalningarna (SOU 2023:16)",
+    "issued": "2023-10-25",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2023/10/ekobrottsmyndighetens-yttrande-fi2023-01259.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:451bc45680189042c91afa58e1da7169ef0a3a0270736822b0cbd78da57393dd",
+    "collection": "consultations",
+    "title": "Yttrande angående EU-kommissionens förslag till direktiv om ändring av brottsofferdirektivet",
+    "issued": "2023-10-02",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2023/10/ekobrottsmyndighetens-yttrande-ju2023-01957.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:4b9e3ea9d7fb5441ceaa1efb3af8db435e781c040bfa3fbe578b432ada41b7b9",
+    "collection": "consultations",
+    "title": "Yttrande angående slutbetänkandet Nya regler om hållbarhetsredovisning (SOU 2023:35)",
+    "issued": "2023-10-02",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2023/10/ekobrottsmyndighetens-yttrande-ju2023-01485.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:93bd757e204482a463a408cdd5fe7b7a4ae7d3fc8497dcdbbc4a1e24316627b3",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian En justerad sanktionsavgift vid överträdelser av penningtvättslagen och ett skriftlighetskrav vid telefonförsäljning av speltjänster",
+    "issued": "2023-10-02",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2023/10/ekobrottsmyndighetens-yttrande-ju2023-01494.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:53a9771c84f37baadf30f95b307ef577d26fdc3170f41794f101a1e5cf8d6725",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Biometri – för en effektivare brottsbekämpning (SOU 2023:32)",
+    "issued": "2023-10-02",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2023/10/ekobrottsmyndighetens-yttrande-ju2023-01494.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:5f2133a779b2d9a6b053dc1633aa5d40cca4a147fe73a43f340dd4d55a8f6a8d",
+    "collection": "consultations",
+    "title": "Yttrande angående Förslag till Europaparlamentets och rådets förordning om ändring av rådets beslut 2009/917/RIF vad gäller dess anpassning till unionens bestämmelser om skydd av personuppgifter",
+    "issued": "2023-09-19",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2023/09/ekobrottsmyndighetens-yttrande-fi2023-02059.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:d6c415b9af8f84eab8f734dd4bc421300f1f63edf662a294097925900e0a2504",
+    "collection": "consultations",
+    "title": "Yttrande angående delbetänkandet Tandvårdens stöd till våldsutsatta patienter (SOU 2023:10)",
+    "issued": "2023-09-18",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2023/09/ekobrottsmyndighetens-yttrande-s2023-00827.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:90545d85ce5d9877dc8bef0952d6367fb466f8a6acc5f6db636a216b3118d43a",
+    "collection": "consultations",
+    "title": "Yttrande angående remiss av EU-kommissionens förslag om en reform av tullunionen",
+    "issued": "2023-09-18",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2023/09/ekobrottsmyndighetens-yttrande-fi2023-02053.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:d7d080685c820aeedd02605769c06b462ef86a8535253f1be94fe2c1b5e2cf40",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian Sekretess vid självständigt förverkande av brottsvinster",
+    "issued": "2023-09-11",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2023/09/ekobrottsmyndighetens-yttrande-ju2023-01598.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:f839eea97c69763788156f6fb7758f555386110f13aae35e06c9db497099cc8a",
+    "collection": "consultations",
+    "title": "Yttrande gällande departementspromemorian Ett höjt försörjningskrav för arbetskraftsinvandrare",
+    "issued": "2023-06-12",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2023/06/ekobrottsmyndighetens-yttrande-ju2023-00106.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:bc47ef1acc66b8a5b9bee21e156fa8d5c1ff9b702c790c2704f9a39835892db6",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Skärpta straff för flerfaldig brottslighet (SOU 2023:1)",
+    "issued": "2023-05-29",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2023/06/ekobrottsmyndighetens-yttrande-ju2023-00373.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:7b227f9b8adade8865d8317afe72ee1852adf12b66f57d43bf0be8b4ead7d602",
+    "collection": "consultations",
+    "title": "Yttrande angående slutbetänkandet Ett statligt huvudmannaskap för personlig assistans (SOU 2023:9)",
+    "issued": "2023-05-29",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2023/06/ekobrottsmyndighetens-yttrande-s2023-00990.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:4bef8b4ebabfbd7114422fffa740fb2b2dc54a80c4a0a213fed9b4ef6313c52e",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian Vissa skattefrågor med anledning av nya aktiebolagsrättsliga regler om bolags rörlighet över gränserna inom EU",
+    "issued": "2023-05-10",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2023/05/ekobrottsmyndighetens-yttrande-fi2023-01049.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:600e6a3332f04c4eb77c13f77dc60941c5ae1a62462b4634f774b5b782dd8d36",
+    "collection": "consultations",
+    "title": "Yttrande angående delbetänkandet En lag om tilläggsskatt för företag i stora koncerner (SOU 2023:6) och promemorian Kompletteringar till delbetänkandet En lag om tilläggsskatt för företag i stora koncerner (SOU 2023:6)",
+    "issued": "2023-05-10",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2023/05/ekobrottsmyndighetens-yttrande-fi2023-00559-fi2023-01114.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:0b8e912d62877996ce32286923a6af12ccfdf06e34df83d79bed18412f59d3f8",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian Digital ingivning av årsredovisningar",
+    "issued": "2023-05-10",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2023/05/ekobrottsmyndighetens-yttrande-ju2022-03798.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:40eb5744eba2014956aa827af0c5d7a558403818a18a22e8b6ce09b06f6e6207",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian Näringsförbud till följd av förbud att bedriva näringsverksamhet som har meddelats i en annan stat (Ds 2023:2)",
+    "issued": "2023-04-21",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2023/04/ekobrottsmyndighetens-yttrande-kn2023-02037-1.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:4e83bc19548e5a0ee7dc72e1455e035ec4accbaa310c219524c6369c351fc9e6",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian Genomförande av det ändrade direktivet om användning av fordon hyrda utan förare",
+    "issued": "2023-04-14",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2023/04/ekobrottsmyndighetens-yttrande-li2023-01821.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:736f73b7c6d2bc94b05ee8e5b39e9b67c2de55f6073b261e5c0d02597916af83",
+    "collection": "consultations",
+    "title": "Yttrande angående delbetänkandet Vägar till ett tryggare samhälle, Kraftsamling för barn och unga (SOU 2022:67)",
+    "issued": "2023-04-14",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2023/04/ekobrottsmyndighetens-yttrande-ju2022-03613.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:e52cd4f998978c22c250ccaed232b76cde54acc8fad324be1dc37b5ea9760441",
+    "collection": "consultations",
+    "title": "Yttrande angående Europeiska kommissionens förslag om ett ändringsdirektiv om att ytterligare utöka och uppgradera användningen av digitala verktyg och förfaranden inom bolagsrätten",
+    "issued": "2023-04-11",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2023/04/ekobrottsmyndighetens-yttrande-ju2023-00820.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:2fec273d2fbcc29e20a49eba169c06c81f0b6ef71b34f59958c763818f5da175",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian Ändringar i regelverket om överlämnande enligt en europeisk och nordisk arresteringsorder (Ds 2023:1)",
+    "issued": "2023-04-03",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2023/04/ekobrottsmyndighetens-yttrande-ju2023-00005.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:51284a70d65d4ac9bd55fd19b918b982d1d29e48425583690e44b2126f3f12ae",
+    "collection": "consultations",
+    "title": "Yttrande angående promemorian Skärpt återbetalningsskyldighet i brottmål",
+    "issued": "2023-03-20",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2023/03/ekobrottsmyndighetens-yttrande-ju2023-00144.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:43a851dd65d3990d44bd7a71f90d87619a9881c7aecae1b628c9673ea6e5428a",
+    "collection": "consultations",
+    "title": "Yttrande gällande utkast till lagrådsremiss: En modern dataskyddsreglering på socialförsäkringsområdet",
+    "issued": "2023-03-20",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2023/03/ekobrottsmyndighetens-yttrande-s2022-04816.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:6ca6bfa0e5204b6a4603373615e9685e35b736a4b70cd4deb684462ea77de138",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet En ny lag om stöd vid korttidsarbete – ett mer förutsägbart, förenklat och stärkt regelverk (SOU 2022:65)",
+    "issued": "2023-03-13",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2023/03/ekobrottsmyndighetens-yttrande-fi2022-03407.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:6d3de566a7ca1a1275508f8a0942dd95b741a49fe9ede3b5eb00666382cfd62d",
+    "collection": "consultations",
+    "title": "Yttrande angående Europeiska kommissionens förslag till direktiv om harmonisering av vissa delar av insolvensrätten",
+    "issued": "2023-03-13",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2023/03/ekobrottsmyndighetens-yttrande-ju2022-03740.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:94645c21ddb604081064cb3a132cbb7f4894fe8d5baf5481c254df21910fe8ab",
+    "collection": "consultations",
+    "title": "Yttrande angående utkast till lagrådsremiss Förstärkt reglering av valutaväxlare och andra finansiella institut",
+    "issued": "2023-03-06",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2023/03/ekobrottsmyndighetens-yttrande-fi2022-02140.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:2dda789471a14fa3da6f0fa360efa1ad4caa10911e0dd42eb91b9bcda8a24208",
+    "collection": "consultations",
+    "title": "Yttrande angående Domstolsverkets promemoria Nya bestämmelser för att avgöra brottmål i den tilltalades utevaro",
+    "issued": "2023-03-01",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2023/02/ekobrottsmyndighetens-yttrande-ju2022-01931.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:c01ed87cf4a82f539f781697e1fa0402160440fd575d2923f3b4ed244a1fcf5c",
+    "collection": "consultations",
+    "title": "Yttrande angående kommissionens förslag till direktiv om ändring av direktiv 2011/16/EU om administrativt samarbete i fråga om beskattning (DAC 8)",
+    "issued": "2023-02-13",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2023/02/ekobrottsmyndighetens-yttrande-fi2022-03329.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:e5f7f0a7a9d5d1dc228ba5b9c989652a8ca9e65021562598e26b3dc23ea43bfa",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Bättre möjligheter att verkställa frihetsberövanden (SOU 2022:50)",
+    "issued": "2023-02-06",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2023/02/ekobrottsmyndighetens-yttrande-ju2022-03032.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:7b0350de280bb2366e250c9f3ba1a35ad68d5653a2c8373a1d6d1dfd46a38496",
+    "collection": "consultations",
+    "title": "Yttrande angående betänkandet Utökade möjligheter att använda preventiva tvångsmedel (SOU 2022:52)",
+    "issued": "2023-01-30",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2023/01/ekobrottsmyndighetens-yttrande-ju2022-03121.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:eb1c4894f282fc86029258a589268490b743c8a2866c5b1c2acc67fd5893e285",
+    "collection": "consultations",
+    "title": "Yttrande angående Kommissionens förslag om mervärdesskatt i den digitala tidsåldern (COM (2022) 701, 703, 704 final)",
+    "issued": "2023-01-23",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2023/01/ekobrottsmyndighetens-yttrande-fi2022-03365.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ekobrottsmyndigheten:consultations:95cfe42605e2e4b9dfbdc08f77c676ca567081382354dfd10947c8cdbc4ee9ae",
+    "collection": "consultations",
+    "title": "Yttrande angående departementsremissen Utökade möjligheter till tillfälliga anstånd med inbetalning av skatt",
+    "issued": "2023-01-16",
+    "context_url": "https://www.ekobrottsmyndigheten.se/om-oss/publikationer/remisser-och-yttranden/",
+    "resources": [
+      {
+        "url": "https://www.ekobrottsmyndigheten.se/wp-content/uploads/se/2023/01/ekobrottsmyndighetens-yttrande-fi2022-03553.pdf"
       }
     ]
   }

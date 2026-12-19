@@ -201,5 +201,1007 @@
         "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/arsredovisningar-budgetunderlag-och-regleringsbrev/arsredovisning-2013.pdf"
       }
     ]
+  },
+  {
+    "id": "revisorsinspektionen:plans:57c9696c19ad1f730b663f6d7c290d70680ca9fc6846c72e24a1d3fd90347b60",
+    "collection": "plans",
+    "title": "Strategisk plan 2022-2026",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/strategisk-plan/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/strategisk-plan/strategisk-plan-2022-2026.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:plans:55638f0feac62b51d0d68f686f24f61f0a9d8033862409c00015b9f53d43881a",
+    "collection": "plans",
+    "title": "Strategisk plan 2017-2021",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/strategisk-plan/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/strategisk-plan/strategisk-plan-2017-2021-revisorsnamnden.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:supervision:f02828fd2e3178148e72f6816bc28d5c57621a170e8da209e2bf9690b7dc1e65",
+    "collection": "supervision",
+    "title": "Tematillsyn - revision av franchiseverksamhet",
+    "issued": "2026-01-30",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/tematillsyn/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/rapporter-fran-tematillsyn/tematillsyn---revision-av-franchiseverksamhet.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:supervision:f6e32398b03f93d8d6d67f4e7cc25510e7c2875d1cb937bbd751077f090323e1",
+    "collection": "supervision",
+    "title": "Tematillsyn – revisorsyttranden avseende statliga bidrag",
+    "issued": "2025-04-28",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/tematillsyn/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/rapporter-fran-tematillsyn/rapport-fran-tematillsyn-revisorsyttranden-avseende-statliga-bidrag.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:supervision:1b75d3a9fa9d3c8cf655c8a40010ad782054e0e7c2605c448f25a95d9079c42b",
+    "collection": "supervision",
+    "title": "Tematillsyn – revisionsföretagens ägande och struktur",
+    "issued": "2022-09-30",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/tematillsyn/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/rapporter-fran-tematillsyn/tematillsyn---revisionsforetagens-agande-och-struktur.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:supervision:1a90a5d64341e028984bf7f8df39e7025a949891b4bcdb127cb17981c370c6bd",
+    "collection": "supervision",
+    "title": "Tematillsyn – digitalisering och användning av automatiserade verktyg och tekniker",
+    "issued": "2021-10-19",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/tematillsyn/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/rapporter-fran-tematillsyn/tematillsyn--digitalisering-och-anvandning-av-automatiserade-verktyg-och-tekniker.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:supervision:d3f4662a665b5bca5ebe35a44a63499429b1590b5a052a1b253b577fab5a49c4",
+    "collection": "supervision",
+    "title": "Tematillsyn – revisionsföretags och revisorers tillämpning av penningtvättslagen",
+    "issued": "2020-11-25",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/tematillsyn/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/nyheter/tidigare-ar/2020/rapport-tematillsyn-penningtvattslagen.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:supervision:5dac64a6bce8da25b1d702271ba50cf3c8a968cc31013a20db75bb77e1c44f43",
+    "collection": "supervision",
+    "title": "Tematillsyn – revisionsbolagens medverkan i den kommunala revisionen",
+    "issued": "2020-01-10",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/tematillsyn/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/rapport-tematillsyn-kommunal-revision_2020-01-10.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:quality-reviews:b45b3994838867bc8ec322b631a9063b200ed09f37f3a64be90abdc56df84b76",
+    "collection": "quality-reviews",
+    "title": "Kvalitetskontroll – BDO 2026",
+    "issued": "2026",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/rapporter-fran-kvalitetskontroller/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/rapporter-fran-kvalitetskontroller/2026/kvalitetskontrollrapport-bdo.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:quality-reviews:70ebcd540bb0835bc94935d66dc5f2d342268e6337c01545dc7ed3fd5c81348a",
+    "collection": "quality-reviews",
+    "title": "Kvalitetskontroll – PwC 2026",
+    "issued": "2026",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/rapporter-fran-kvalitetskontroller/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/rapporter-fran-kvalitetskontroller/2026/kvalitetskontrollrapport-pwc-2026.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:quality-reviews:8fa93c8a0571ad9874cac739d978ded284553a2286424099bab1b8e657994765",
+    "collection": "quality-reviews",
+    "title": "Kvalitetskontroll – GT 2026",
+    "issued": "2026",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/rapporter-fran-kvalitetskontroller/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/rapporter-fran-kvalitetskontroller/2026/kvalitetskontrollrapport-gt-2026.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:quality-reviews:08d32216e389109908808c2a0bd49abe815ee6234482468709a59e737a14fbd7",
+    "collection": "quality-reviews",
+    "title": "Kvalitetskontroll – Deloitte 2025",
+    "issued": "2025",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/rapporter-fran-kvalitetskontroller/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/rapporter-fran-kvalitetskontroller/2025/kvalitetskontrollrapport-deloitte-2024.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:quality-reviews:2069a79398504fc42d1652bd8ce61a372b005be60f853578cb5ac08510e4339a",
+    "collection": "quality-reviews",
+    "title": "Kvalitetskontroll – Ingemar Rindstig, auktoriserad revisor, 2025",
+    "issued": "2025",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/rapporter-fran-kvalitetskontroller/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/rapporter-fran-kvalitetskontroller/2025/kvalitetskontrollrapport-global-fastighetsanalys-ab-2025---uppdaterad-med-referens-till-beslut-inom-riskbaserad-tillsyn.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:quality-reviews:63558c8755f5ab143e586c75a4e86e85c416a6f89363c302da5ab681e6730157",
+    "collection": "quality-reviews",
+    "title": "Kvalitetskontroll – Baker Tilly Stint 2025",
+    "issued": "2025",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/rapporter-fran-kvalitetskontroller/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/rapporter-fran-kvalitetskontroller/2025/kvalitetskontrollrapport-baker-tilly-stint-2024.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:quality-reviews:2cf3863e126fe8b2f361dd8e971bb13d811b780ef54f68efdbefeb941c53e096",
+    "collection": "quality-reviews",
+    "title": "Kvalitetskontroll – EY 2025",
+    "issued": "2025",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/rapporter-fran-kvalitetskontroller/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/rapporter-fran-kvalitetskontroller/2025/kvalitetskontrollrapport-ey-2025.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:quality-reviews:2970d992a50115d765e79848a888f3cbe9fab4b6a77bf54e4a827daa10b08070",
+    "collection": "quality-reviews",
+    "title": "Kvalitetskontroll – Mazars 2024",
+    "issued": "2024",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/rapporter-fran-kvalitetskontroller/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/rapporter-fran-kvalitetskontroller/2024/kvalitetskontrollrapport-mazars-2024.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:quality-reviews:7692ced79d52202f0045e3c50f7ccc9d5bb7f372bc49cdf23133621ce2d15bd0",
+    "collection": "quality-reviews",
+    "title": "Kvalitetskontroll – KPMG 2024",
+    "issued": "2024",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/rapporter-fran-kvalitetskontroller/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/rapporter-fran-kvalitetskontroller/2024/kvalitetskontrollrapport-kpmg-2024.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:quality-reviews:f6f530c44d2636ac4ed6e4c4d49ab31bc3582c40ddd1b0ad7831f286fe7b2479",
+    "collection": "quality-reviews",
+    "title": "Kvalitetskontroll – EY 2023",
+    "issued": "2023",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/rapporter-fran-kvalitetskontroller/tidigare-ar/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/rapporter-fran-kvalitetskontroller/tidigare-ar/2023/kvalitetskontrollrapport-ey-2022.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:quality-reviews:5be97baa85637bdeeb32c673a50bc3adfd7663ed5df5ecdf35a6651bc1e0f19a",
+    "collection": "quality-reviews",
+    "title": "Kvalitetskontroll – Kalle Wrane, auktoriserad revisor, 2023",
+    "issued": "2023",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/rapporter-fran-kvalitetskontroller/tidigare-ar/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/rapporter-fran-kvalitetskontroller/tidigare-ar/2023/rapport-kw-230125-slutlig-003.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:quality-reviews:4db9da70f9adf508421a3544269d17adc7263cea6a307997e52c058cc536a9e3",
+    "collection": "quality-reviews",
+    "title": "Kvalitetskontroll – Rikard Johelid, auktoriserad revisor, 2023",
+    "issued": "2023",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/rapporter-fran-kvalitetskontroller/tidigare-ar/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/rapporter-fran-kvalitetskontroller/tidigare-ar/2023/rapport-rj-230125-slutlig-003.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:quality-reviews:f0c3962748a8c5df2cc4d5a37aaf2bd40ded4d055d2ae77f553a22f0331faf8b",
+    "collection": "quality-reviews",
+    "title": "Kvalitetskontroll – BDO 2023",
+    "issued": "2023",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/rapporter-fran-kvalitetskontroller/tidigare-ar/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/rapporter-fran-kvalitetskontroller/tidigare-ar/2023/kvalitetskontrollrapport-bdo-2022-final-23-02-15.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:quality-reviews:509f7b5fb0c6240d95927eebeab504432afb48a2576fabc0d9930a404e4bc3a3",
+    "collection": "quality-reviews",
+    "title": "Kvalitetskontroll – PwC 2023",
+    "issued": "2023",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/rapporter-fran-kvalitetskontroller/tidigare-ar/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/rapporter-fran-kvalitetskontroller/tidigare-ar/2023/kvalitetskontrollrapport-pwc-2023.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:quality-reviews:b8910b4d630c461f7f3ff30dec81e1d0255f0f5ab8b44b0add421d00539f308b",
+    "collection": "quality-reviews",
+    "title": "Kvalitetskontroll – GT 2023",
+    "issued": "2023",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/rapporter-fran-kvalitetskontroller/tidigare-ar/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/rapporter-fran-kvalitetskontroller/tidigare-ar/2023/kvalitetskontrollrapport-gt-2023.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:quality-reviews:1247ab90e2ccc590a57f8aef01365fc4d989fcb1c4d936ac26216fc387fd8f10",
+    "collection": "quality-reviews",
+    "title": "Kvalitetskontroll – E&Y 1 2022 Personvald revisor",
+    "issued": "2022",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/rapporter-fran-kvalitetskontroller/tidigare-ar/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/rapporter-fran-kvalitetskontroller/tidigare-ar/2022/2021-1593-kvalitetskontroll-rapport.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:quality-reviews:0214cf1cad0fddaf78982f574aab43ce0e61653609be753b5c7d108a2fc3bd48",
+    "collection": "quality-reviews",
+    "title": "Kvalitetskontroll – E&Y 2 2022 Personvald revisor",
+    "issued": "2022",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/rapporter-fran-kvalitetskontroller/tidigare-ar/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/rapporter-fran-kvalitetskontroller/tidigare-ar/2022/2021-1594-kvalitetskontroll-rapport.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:quality-reviews:7b8ee6f1d835a702c3d3a63e538a69b80b8111a4b8383f3bb37d161295229805",
+    "collection": "quality-reviews",
+    "title": "Kvalitetskontroll – RSM Stockholm 2022",
+    "issued": "2022",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/rapporter-fran-kvalitetskontroller/tidigare-ar/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/rapporter-fran-kvalitetskontroller/tidigare-ar/2022/kvalitetskontrollrapport-rsm-stockholm-ab-2021---slutlig.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:quality-reviews:527face9e4b624c3c97938c68931702b837b99ae3061515bf5ae2856f00ecc0b",
+    "collection": "quality-reviews",
+    "title": "Kvalitetskontroll – Deloitte 2022",
+    "issued": "2022",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/rapporter-fran-kvalitetskontroller/tidigare-ar/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/rapporter-fran-kvalitetskontroller/tidigare-ar/2022/rapport---dt-slutlig-220331.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:quality-reviews:bc2ad368b6cf48f3598ef058c221a811d8c555eb4d54dc4a0608fdf9074414d9",
+    "collection": "quality-reviews",
+    "title": "Kvalitetskontroll – Rödl 2022",
+    "issued": "2022",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/rapporter-fran-kvalitetskontroller/tidigare-ar/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/rapporter-fran-kvalitetskontroller/tidigare-ar/2022/rapport-rodl---inspektion-2022.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:quality-reviews:c32707c9b653710d430a34fa07134cefcab59a49299a880691dcc273e2c97dff",
+    "collection": "quality-reviews",
+    "title": "Kvalitetskontroll – Mazars 2021",
+    "issued": "2021",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/rapporter-fran-kvalitetskontroller/tidigare-ar/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/rapporter-fran-kvalitetskontroller/tidigare-ar/2021/kvalitetskontrollrapport-mazars-2020-uppdaterad-210520.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:quality-reviews:bb34df53629d8e0b1730e122cf2df6564fbbdf30aa8ec808f8580d3f7c5e65aa",
+    "collection": "quality-reviews",
+    "title": "Kvalitetskontroll – GT 2021",
+    "issued": "2021",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/rapporter-fran-kvalitetskontroller/tidigare-ar/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/rapporter-fran-kvalitetskontroller/tidigare-ar/2021/gt-2021-uppdaterad-16-juni-2021.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:quality-reviews:10ea4bd902c820f324b226f54404ea462e108636ef2610ace04cc090a2ac18ac",
+    "collection": "quality-reviews",
+    "title": "Kvalitetskontroll – KPMG 2021",
+    "issued": "2021",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/rapporter-fran-kvalitetskontroller/tidigare-ar/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/rapporter-fran-kvalitetskontroller/tidigare-ar/2021/kvalitetskontrollrapport-kpmg-2021.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:quality-reviews:95687dec53ce70653646b78428b60003d24ab6e775b95695ff4fc486b6de070c",
+    "collection": "quality-reviews",
+    "title": "Kvalitetskontroll – Mats-Åke Andersson, auktoriserad revisor, 2021",
+    "issued": "2021",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/rapporter-fran-kvalitetskontroller/tidigare-ar/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/rapporter-fran-kvalitetskontroller/tidigare-ar/2021/mats-ake-andersson-2021.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:quality-reviews:94e109503b396546d81d86c07b547077ec60ad06cfbdff40b1168a2753ecdfb3",
+    "collection": "quality-reviews",
+    "title": "Kvalitetskontroll – BDO 2020",
+    "issued": "2020",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/rapporter-fran-kvalitetskontroller/tidigare-ar/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/rapporter-fran-kvalitetskontroller/tidigare-ar/2020/rapport-bdo-19-928.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:quality-reviews:7ee0fa1829934a261e2bf757da3cbcef9ce132b8fd6c7b29554a4d635df0ec69",
+    "collection": "quality-reviews",
+    "title": "Kvalitetskontroll – Moore KLN 2020",
+    "issued": "2020",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/rapporter-fran-kvalitetskontroller/tidigare-ar/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/rapporter-fran-kvalitetskontroller/tidigare-ar/2020/moore-kln-ab-2020.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:quality-reviews:5b57a3fccd4ff6563bf6bddb477c526af27a088da93e1e5ea26992c49af0fb1a",
+    "collection": "quality-reviews",
+    "title": "Kvalitetskontroll – KPMG 1 2020 Personvald revisor",
+    "issued": "2020",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/rapporter-fran-kvalitetskontroller/tidigare-ar/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/rapporter-fran-kvalitetskontroller/tidigare-ar/2020/kvalitetskontroll---kpmg-personvald-1-2020.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:quality-reviews:51a87d0aeba3e2ca291ee9059d4c8991c968ae6c0ae4a4011b94eb90e0d221f5",
+    "collection": "quality-reviews",
+    "title": "Kvalitetskontroll – KPMG 2 2020 Personvald revisor",
+    "issued": "2020",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/rapporter-fran-kvalitetskontroller/tidigare-ar/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/rapporter-fran-kvalitetskontroller/tidigare-ar/2020/kvalitetskontroll---kpmg-personvald-2-2020.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:quality-reviews:00f409c10d4e5ac8aca45e8826b61339fbb0d7e2d5d6d11b2d245bc4af4c3e3c",
+    "collection": "quality-reviews",
+    "title": "Kvalitetskontroll – KPMG 3 2020 Personvald revisor",
+    "issued": "2020",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/rapporter-fran-kvalitetskontroller/tidigare-ar/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/rapporter-fran-kvalitetskontroller/tidigare-ar/2020/kvalitetskontroll---kpmg-personvald-3-2020.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:quality-reviews:3f21570ad097c6e58d475c541fe257bfc78d427a82087f15d0e18f5cc9a73403",
+    "collection": "quality-reviews",
+    "title": "Kvalitetskontroll – Mazars 2020",
+    "issued": "2020",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/rapporter-fran-kvalitetskontroller/tidigare-ar/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/rapporter-fran-kvalitetskontroller/tidigare-ar/2020/kvalitetskontrollrapport-mazars-2019-7-med-tillagg.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:quality-reviews:11095b5640c3d2bd6977120d58b11807de896e2b761e9bd0136f67745e8731fc",
+    "collection": "quality-reviews",
+    "title": "Kvalitetskontroll – PwC 2020",
+    "issued": "2020",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/rapporter-fran-kvalitetskontroller/tidigare-ar/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/rapporter-fran-kvalitetskontroller/tidigare-ar/2020/rapport---pwc-2020-18-feb-2021.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:quality-reviews:9f18079418e4a2697dd87a26db14797d8b84110b2730f812714c1fb0bf23a34e",
+    "collection": "quality-reviews",
+    "title": "Kvalitetskontroll – Deloitte 2019",
+    "issued": "2019",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/rapporter-fran-kvalitetskontroller/tidigare-ar/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/rapporter-fran-kvalitetskontroller/tidigare-ar/2019/deloitte-2019.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:quality-reviews:db198cbc4f14a6f4708d4e2335718b4afa1a8e515b5670c9222af4a72aeb99c8",
+    "collection": "quality-reviews",
+    "title": "Kvalitetskontroll – EY 2019",
+    "issued": "2019",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/rapporter-fran-kvalitetskontroller/tidigare-ar/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/rapporter-fran-kvalitetskontroller/tidigare-ar/2019/kvalitetskontrollrapport-ey-2019.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:quality-reviews:fb529e8ffa13d071904061e39804d52524d77e8c437eba37f7fc8c805f5bbd80",
+    "collection": "quality-reviews",
+    "title": "Kvalitetskontroll – Kalle Wrane, auktoriserad revisor 2018",
+    "issued": "2018",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/rapporter-fran-kvalitetskontroller/tidigare-ar/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/rapporter-fran-kvalitetskontroller/tidigare-ar/2018/kalle-wrane-auktoriserad-revisor.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:quality-reviews:1c8630dbd3aa8c99a52bcf0b214d6609e20396cf888acddcf79cf8d13849f830",
+    "collection": "quality-reviews",
+    "title": "Kvalitetskontroll – GT 2018",
+    "issued": "2018",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/rapporter-fran-kvalitetskontroller/tidigare-ar/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/rapporter-fran-kvalitetskontroller/tidigare-ar/2018/gt-2018.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:quality-reviews:d6f16d4531f0433449db8e7766929d2c38a772af50ed8fcd1b513c5c7ec72c57",
+    "collection": "quality-reviews",
+    "title": "Kvalitetskontroll – Personvald revisor EY 2018",
+    "issued": "2018",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/rapporter-fran-kvalitetskontroller/tidigare-ar/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/rapporter-fran-kvalitetskontroller/tidigare-ar/2018/kvalitetskontroll-av-personvald-auktoriserad-revisor-ey.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:quality-reviews:1c9ab8a516985e71e4a38fa51ed0ddcbf91842630b35d69a94a9edebe2ee149a",
+    "collection": "quality-reviews",
+    "title": "Kvalitetskontroll – Personvald revisor KPMG 1 2018",
+    "issued": "2018",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/rapporter-fran-kvalitetskontroller/tidigare-ar/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/rapporter-fran-kvalitetskontroller/tidigare-ar/2018/kvalitetskontroll-av-personvald-auktoriserad-revisor-kpmg-1.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:quality-reviews:eaa3e29df783f48b6fa34ce0709e77c71ebd9bcc497ba5266b04a783100472e8",
+    "collection": "quality-reviews",
+    "title": "Kvalitetskontroll – Personvald revisor KPMG 2 2018",
+    "issued": "2018",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/rapporter-fran-kvalitetskontroller/tidigare-ar/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/rapporter-fran-kvalitetskontroller/tidigare-ar/2018/kvalitetskontroll-av-personvald-auktoriserad-revisor-kpmg-2.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:quality-reviews:74a4c62d5d2f2b3b62836e79d9a88628828af8b054f8f30fecbeacb6e452ec7f",
+    "collection": "quality-reviews",
+    "title": "Kvalitetskontroll – Personvald revisor KPMG 3 2018",
+    "issued": "2018",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/rapporter-fran-kvalitetskontroller/tidigare-ar/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/rapporter-fran-kvalitetskontroller/tidigare-ar/2018/kvalitetskontroll-av-personvald-auktoriserad-revisor-kpmg-3.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:quality-reviews:952b975bdff5a41967e5637ad7d2779936d1543169595059e75ea2fca1c4cf24",
+    "collection": "quality-reviews",
+    "title": "Kvalitetskontroll – KPMG 2018",
+    "issued": "2018",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/rapporter-fran-kvalitetskontroller/tidigare-ar/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/rapporter-fran-kvalitetskontroller/tidigare-ar/2018/kpmg-2018.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:quality-reviews:301ac2404910d8dc608cd76dcd0b1eb1ef3bd6dfbca419de5779f8ee5a628c5f",
+    "collection": "quality-reviews",
+    "title": "Kvalitetskontroll – Rödl 2018",
+    "issued": "2018",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/rapporter-fran-kvalitetskontroller/tidigare-ar/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/rapporter-fran-kvalitetskontroller/tidigare-ar/2018/rodl-2018.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:quality-reviews:429d9a3d422be3375f87dc91379ea251fe8659954ca63476c1d54687eccf7740",
+    "collection": "quality-reviews",
+    "title": "Kvalitetskontroll – BDO 2017",
+    "issued": "2017",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/rapporter-fran-kvalitetskontroller/tidigare-ar/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/rapporter-fran-kvalitetskontroller/tidigare-ar/2017/bdo-ab.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:quality-reviews:8046f4636d2a84ec408e2f176d2fd37549333bd82bfb4917b8ac0d1235bce354",
+    "collection": "quality-reviews",
+    "title": "Kvalitetskontroll – EY 2017",
+    "issued": "2017",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/rapporter-fran-kvalitetskontroller/tidigare-ar/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/rapporter-fran-kvalitetskontroller/tidigare-ar/2017/ernst--youg-ab.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:quality-reviews:eefee66d2d80d0f40cee6e365d46205c4bcc702f6c2b43cd317b5e481bca2fb3",
+    "collection": "quality-reviews",
+    "title": "Kvalitetskontroll – Kalle Wrane, auktoriserad revisor 2017",
+    "issued": "2017",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/rapporter-fran-kvalitetskontroller/tidigare-ar/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/rapporter-fran-kvalitetskontroller/tidigare-ar/2017/kalle-wrane-auktoriserad-revisor.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:quality-reviews:21c64160f21a71153f64af3cc32317f6785e889fd4923a7a837e562ed3bc6695",
+    "collection": "quality-reviews",
+    "title": "Kvalitetskontroll – Mazars 2017",
+    "issued": "2017",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/rapporter-fran-kvalitetskontroller/tidigare-ar/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/rapporter-fran-kvalitetskontroller/tidigare-ar/2017/mazars-2017.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:quality-reviews:796d29011e13fc78157e75ff834c67dd7412b4eb8f0788c39780bd4181949e02",
+    "collection": "quality-reviews",
+    "title": "Kvalitetskontroll – PWC januari 2017",
+    "issued": "2017",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/rapporter-fran-kvalitetskontroller/tidigare-ar/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/rapporter-fran-kvalitetskontroller/tidigare-ar/2017/pricewaterhousecoopers-ab.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:quality-reviews:bc5e3c515d123e1a5b2a1051e958841b575f3e6d91647ee63d96cc647abcfb55",
+    "collection": "quality-reviews",
+    "title": "Kvalitetskontroll – PWC oktober 2017",
+    "issued": "2017",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/rapporter-fran-kvalitetskontroller/tidigare-ar/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/rapporter-fran-kvalitetskontroller/tidigare-ar/2017/kvalitetskontroll-pwc-2017-0084.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:quality-reviews:5d212bb2c34a56853cd144046a7e8a1690ec65ce95066551606afca93f9ddb0a",
+    "collection": "quality-reviews",
+    "title": "Kvalitetskontroll – Deloitte 2016",
+    "issued": "2016",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/rapporter-fran-kvalitetskontroller/tidigare-ar/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/rapporter-fran-kvalitetskontroller/tidigare-ar/2016/deloitte-ab.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:quality-reviews:e40a3317cf17e4470a62ddae65d8e83d559d2ef9066fe457830de5d648c86048",
+    "collection": "quality-reviews",
+    "title": "Kvalitetskontroll – GT 2016",
+    "issued": "2016",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/rapporter-fran-kvalitetskontroller/tidigare-ar/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/rapporter-fran-kvalitetskontroller/tidigare-ar/2016/grant-thornton-sweden-ab.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:quality-reviews:deb13cae10de8afdd6f8129a239541648365e8979b979bf8a27b1dfc53b2632d",
+    "collection": "quality-reviews",
+    "title": "Kvalitetskontroll – Mazars 2016",
+    "issued": "2016",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/rapporter-fran-kvalitetskontroller/tidigare-ar/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/rapporter-fran-kvalitetskontroller/tidigare-ar/2016/mazars-set-revisionsbyra-ab.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:quality-reviews:f3b4791cfbba606ba68f7af492aa28277dfc4a4dd2af8206fe55d1dd366a8ada",
+    "collection": "quality-reviews",
+    "title": "Kvalitetskontroll – KPMG 2015",
+    "issued": "2015",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/rapporter-fran-kvalitetskontroller/tidigare-ar/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/rapporter-fran-kvalitetskontroller/tidigare-ar/2015/kpmg-ab-kvalitetskontroll-2015.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:quality-reviews:11690a3f5f47cb65e7cbf7b31f7e6edc86f8a701d300b180400308ea8755d19a",
+    "collection": "quality-reviews",
+    "title": "Kvalitetskontroll – PWC 2015",
+    "issued": "2015",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/rapporter-fran-kvalitetskontroller/tidigare-ar/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/rapporter-fran-kvalitetskontroller/tidigare-ar/2015/pricewaterhousecoopers-ab.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:quality-reviews:49d2eeee3bc4641ce055492d937a3d885d371eeb0c7da26018f870375fbd0846",
+    "collection": "quality-reviews",
+    "title": "Kvalitetskontroll – BDO 2014",
+    "issued": "2014",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/rapporter-fran-kvalitetskontroller/tidigare-ar/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/rapporter-fran-kvalitetskontroller/tidigare-ar/2014/bdo-ab.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:quality-reviews:05857db26e36a48705257275d75ab3c16ca2213baeeb1c336b78be6cbe48d313",
+    "collection": "quality-reviews",
+    "title": "Kvalitetskontroll – Deloitte 2014",
+    "issued": "2014",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/rapporter-fran-kvalitetskontroller/tidigare-ar/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/rapporter-fran-kvalitetskontroller/tidigare-ar/2014/deloitte-ab.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:quality-reviews:13597efe1666522783bb05af41938eb997b0e059d2718859cd00a48dee590738",
+    "collection": "quality-reviews",
+    "title": "Kvalitetskontroll – EY 2014",
+    "issued": "2014",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/rapporter-fran-kvalitetskontroller/tidigare-ar/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/rapporter-fran-kvalitetskontroller/tidigare-ar/2014/ernst--young-ab.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:quality-reviews:25750e0371ee67259158364d5896f9789f6611898e36c6a55e6898123a2181dd",
+    "collection": "quality-reviews",
+    "title": "Kvalitetskontroll – Deloitte 2013",
+    "issued": "2013",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/rapporter-fran-kvalitetskontroller/tidigare-ar/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/rapporter-fran-kvalitetskontroller/tidigare-ar/2013/deloitte-ab.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:quality-reviews:62706c0b4c5b74e5279eae6e24ec7a79377e65c819407b5d0ee0721eb208dc3e",
+    "collection": "quality-reviews",
+    "title": "Kvalitetskontroll – KPMG 2013",
+    "issued": "2013",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/rapporter-fran-kvalitetskontroller/tidigare-ar/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/rapporter-fran-kvalitetskontroller/tidigare-ar/2013/kpmg-ab.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:quality-reviews:cebdb5b51bc4ce11b091406869c3e31df569f416281c9285958a8be31b79f3e4",
+    "collection": "quality-reviews",
+    "title": "Kvalitetskontroll – Mazars 2013",
+    "issued": "2013",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/rapporter-fran-kvalitetskontroller/tidigare-ar/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/rapporter-fran-kvalitetskontroller/tidigare-ar/2013/mazars-set-revisionsbyra-ab.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:quality-reviews:fefee1aed6d2b58b8bc6daed0f3e919a04777319f0de4faf5892e8ae5642186d",
+    "collection": "quality-reviews",
+    "title": "Kvalitetskontroll – PWC 2013",
+    "issued": "2013",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/rapporter-fran-kvalitetskontroller/tidigare-ar/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/rapporter-fran-kvalitetskontroller/tidigare-ar/2013/pricewaterhousecoopers-ab.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:quality-reviews:c3a4034c901bb5a9b583d30eee6a873302457681b9e74e5f5cab631b7d55376e",
+    "collection": "quality-reviews",
+    "title": "Kvalitetskontroll – GT 2012",
+    "issued": "2012",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/rapporter-fran-kvalitetskontroller/tidigare-ar/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/rapporter-fran-kvalitetskontroller/tidigare-ar/2012/grant-thornton-sweden-ab.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:quality-reviews:62dcab052e921ffa437f86d2047c1a4b400548f902240340fabc3a9cc0525dbe",
+    "collection": "quality-reviews",
+    "title": "Kvalitetskontroll – PWC 2012",
+    "issued": "2012",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/rapporter-fran-kvalitetskontroller/tidigare-ar/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/rapporter-fran-kvalitetskontroller/tidigare-ar/2012/pricewaterhousecoopers-ab.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:quality-reviews:e92f3ba370aa4eef18f6afbfa22677cfb4948cc96d8996b7ecdc6881f5b281df",
+    "collection": "quality-reviews",
+    "title": "Kvalitetskontroll – BDO 2011",
+    "issued": "2011",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/rapporter-fran-kvalitetskontroller/tidigare-ar/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/rapporter-fran-kvalitetskontroller/tidigare-ar/2011/bdo-ab.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:quality-reviews:b574086a5c160a00c1c6ce311b70757b1fdaf0d7128596ecdfc6a16a1554f40e",
+    "collection": "quality-reviews",
+    "title": "Kvalitetskontroll – PWC 2011",
+    "issued": "2011",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/rapporter-fran-kvalitetskontroller/tidigare-ar/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/rapporter-fran-kvalitetskontroller/tidigare-ar/2011/ohrlings-pricewaterhousecoopers-ab.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:quality-reviews:2954cb28fc27908b798ae7eb9bf8dcc43bde26b88b5754f3afdb6f17b8109080",
+    "collection": "quality-reviews",
+    "title": "Kvalitetskontroll – Deloitte 2010",
+    "issued": "2010",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/rapporter-fran-kvalitetskontroller/tidigare-ar/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/rapporter-fran-kvalitetskontroller/tidigare-ar/2010/deloitte-ab.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:quality-reviews:16a4389d8334a71a01e2e2c80d377b3ecb33d50e6168fac17d1a95c0271fb052",
+    "collection": "quality-reviews",
+    "title": "Kvalitetskontroll – EY 2010",
+    "issued": "2010",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/rapporter-fran-kvalitetskontroller/tidigare-ar/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/rapporter-fran-kvalitetskontroller/tidigare-ar/2010/ernst--young-ab.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:quality-reviews:ec40ab46a18927a5939bfd53fbdf79999ed9b25267777a33cf41babbe9de6e77",
+    "collection": "quality-reviews",
+    "title": "Kvalitetskontroll – KPMG 2010",
+    "issued": "2010",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/rapporter-fran-kvalitetskontroller/tidigare-ar/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/rapporter-fran-kvalitetskontroller/tidigare-ar/2010/kpmg-ab.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:quality-reviews:c3670ff3a0ecb6574949572bf007112dec945c85f7aad778a2d65f38f223db3f",
+    "collection": "quality-reviews",
+    "title": "Kvalitetskontroll – SET 2010",
+    "issued": "2010",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/rapporter-fran-kvalitetskontroller/tidigare-ar/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/rapporter-fran-kvalitetskontroller/tidigare-ar/2010/set-revisionsbyra-ab.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:responsibilities:52bce054e6072a121d5cc6f08099812d0119d2130b330267e17e2c99f56eef3b",
+    "collection": "responsibilities",
+    "title": "20210101 - Redogörelse för det ansvar revisorn har för lagstadgad revision i aktiebolag",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/revisornsansvar/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/revisionsberattelsens-text-om-revisorns-ansvar/revisorns--ansvar-for-revision-av-rakenskapsar-som-paborjas-den-1-januari-2021.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:responsibilities:4491d3c950d9021b43c0f0124b3ddc8560aadf6123892f63647fdbf9a33fa2ef",
+    "collection": "responsibilities",
+    "title": "20190101 Redogörelse för det ansvar den valde revisorn har för den lagstadgade revisionen i aktiebolag",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/revisornsansvar/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/revisionsberattelsens-text-om-revisorns-ansvar/revisorns-ansvar-for-revision-av-rakenskapsar-som-paborjas-den-1-januari-2019-eller-senare..pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:responsibilities:eab64fc86c272e8bb9fab210c070b416bb4ab345c4fb3e808daa7101d6df3dfa",
+    "collection": "responsibilities",
+    "title": "20180101 Redogörelse för det ansvar som den valde revisorn har för den lagstadgade revisionen i aktiebolag",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/revisornsansvar/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/revisionsberattelsens-text-om-revisorns-ansvar/20180101-revisornsansvar.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:responsibilities:dff2ed975089bf2485304d6b8b1c9db9985d85b9d31acd9f7e918ea4681c7772",
+    "collection": "responsibilities",
+    "title": "20170101 Redogörelse för det ansvar som den valde revisron har för den lagstadgade revisionen i aktiebolag",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/revisornsansvar/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/revisionsberattelsens-text-om-revisorns-ansvar/20170101-revisornsansvar.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:statements:e2fc90aaa3ea5eeda75a6f61a8da82fff4bea5a63c931cc73dff466b28ee22af",
+    "collection": "statements",
+    "title": "Tillämpningen av ISA för minde komplexa företag i Sverige",
+    "issued": "2024",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/allmanna-uttalanden/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/allmanna-uttalanden-och-yttranden/allmant-uttalande-om-isa-for-lce.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:statements:b9710cd69dc46d5dab036ac33115274f88aec2f7a8f07aa0402bfc925b0cac91",
+    "collection": "statements",
+    "title": "God revisionssed i fråga om granskning av omställningsstöd",
+    "issued": "2023",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/allmanna-uttalanden/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/allmanna-uttalanden-och-yttranden/god-revisionssed-i-fraga-om-granskning-av-omstallningsstod.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:statements:272352f16cc3a996d14e4d3f61bdc302e67186dfcfea177491c32fe3341320ca",
+    "collection": "statements",
+    "title": "Etikkodens betydelse för tillämpningen av 21 a § revisorslagen",
+    "issued": "2020",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/allmanna-uttalanden/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/allmanna-uttalanden-och-yttranden/allmant-uttalande-om-etikkodens-betydelse-vid-revisors-oberoendeprovning.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:statements:454e84b9941e030976bb6d258fafd4f0a26a20d8e4ea264e27997e72780a91cd",
+    "collection": "statements",
+    "title": "K2 och fortsatt drift",
+    "issued": "2016",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/allmanna-uttalanden/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/allmanna-uttalanden-och-yttranden/k2-och-fortsatt-drift-2016.pdf"
+      }
+    ]
+  },
+  {
+    "id": "revisorsinspektionen:statements:1913978060622825f17578517b0d666216aab102919a040bbd45d81cbcf97b75",
+    "collection": "statements",
+    "title": "Efterutdelning",
+    "issued": "2015",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/allmanna-uttalanden/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/allmanna-uttalanden-och-yttranden/efterutdelning-2015.pdf"
+      }
+    ]
   }
 ]

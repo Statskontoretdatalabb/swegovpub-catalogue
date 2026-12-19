@@ -1,7 +1,55 @@
 [
   {
+    "id": "barnombudsmannen:publications:barns-delaktighet-i-sverige-20252026",
+    "collection": "publications",
+    "title": "Barns delaktighet i Sverige 2025–2026",
+    "issued": "2026",
+    "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/barns-delaktighet-i-sverige-20252026/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/publikationer/svensk-version-eu-rapport-rapport-om-barns-delaktighet-slutversionen.pdf"
+      }
+    ]
+  },
+  {
+    "id": "barnombudsmannen:publications:undersokning-bland-barnunga-samt-vardnadshavare",
+    "collection": "publications",
+    "title": "Undersökning bland barn/unga samt vårdnadshavare",
+    "issued": "2026",
+    "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/undersokning-bland-barnunga-samt-vardnadshavare/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/publikationer/novusmatning-1_260508.pdf"
+      }
+    ]
+  },
+  {
+    "id": "barnombudsmannen:publications:tro-pa-oss-nar-vi-val-vagar-beratta",
+    "collection": "publications",
+    "title": "\"Tro på oss när vi väl vågar berätta\"",
+    "issued": "2026",
+    "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/tro-pa-oss-nar-vi-val-vagar-beratta/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/publikationer/tro-pa-oss-nar-vi-val-vagar-beratta_barnombudsmannen-2026.pdf"
+      }
+    ]
+  },
+  {
+    "id": "barnombudsmannen:publications:men-det-ar-inget-som-jag-har-berattat-for-nagon",
+    "collection": "publications",
+    "title": "”Men det är inget som jag har berättat för någon”",
+    "issued": "2026",
+    "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/men-det-ar-inget-som-jag-har-berattat-for-nagon/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/publikationer/men-det-ar-inget-som-jag-har-berattat-for-nagon.-barnombudsmannen---ny-version.pdf"
+      }
+    ]
+  },
+  {
     "id": "barnombudsmannen:annual-reports:2026",
-    "collection": "annual-reports",
+    "collection": "publications",
     "title": "\"Det var som att leva i ett fängelse. Jag kunde knappt andas\"",
     "issued": "2026",
     "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/det-var-som-att-leva-i-ett-fangelse.-jag-kunde-knappt-andas/",
@@ -12,8 +60,32 @@
     ]
   },
   {
+    "id": "barnombudsmannen:publications:i-alla-fall-det-var-normalt-i-min-varld",
+    "collection": "publications",
+    "title": "\"I alla fall, det var normalt i min värld\"",
+    "issued": "2026",
+    "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/i-alla-fall-det-var-normalt-i-min-varld/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/publikationer/i-alla-fall-det-var-normalt-i-min-varld_barnombudsmannen-2026.pdf"
+      }
+    ]
+  },
+  {
+    "id": "barnombudsmannen:publications:barnkonventionen-i-rattspraxis",
+    "collection": "publications",
+    "title": "Barnkonventionen i rättspraxis",
+    "issued": "2025",
+    "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/barnkonventionen-i-rattspraxis/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/publikationer/rapport---barnkonventionen-i-rattspraxis.pdf"
+      }
+    ]
+  },
+  {
     "id": "barnombudsmannen:annual-reports:2025",
-    "collection": "annual-reports",
+    "collection": "publications",
     "title": "”Ni måste hinna före” – Barns och ungas berättelser om att vara frihetsberövad",
     "issued": "2025",
     "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/arsrapport-2025/",
@@ -24,8 +96,62 @@
     ]
   },
   {
+    "id": "barnombudsmannen:publications:for-varje-minut-som-gar-och-ingen-gor-nagot-for-att-hjalpa-barn-sa-blir-det-bara-varre",
+    "collection": "publications",
+    "title": "”För varje minut som går och ingen gör något för att hjälpa barn, så blir det bara värre.”",
+    "issued": "2025",
+    "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/for-varje-minut-som-gar-och-ingen-gor-nagot-for-att-hjalpa-barn-sa-blir-det-bara-varre/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/publikationer/for-varje-minut-som-gar-och-ingen-gor-nagot-for-att-hjalpa-barn-sa-blir-det-bara-varre.pdf"
+      },
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/publikationer/enkatfragor-till-barn-och-unga-som-befinner-sig-pa-lasta-institutioner--ar25.pdf"
+      }
+    ]
+  },
+  {
+    "id": "barnombudsmannen:publications:det-har-alltid-funnits-vald-alltsa-nar-det-har-funnits-problem",
+    "collection": "publications",
+    "title": "”Det har alltid funnits våld, alltså när det har funnits problem.”",
+    "issued": "2025",
+    "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/det-har-alltid-funnits-vald-alltsa-nar-det-har-funnits-problem/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/publikationer/det-har-alltid-funnits-vald-alltsa-nar-det-har-funnits-problem-barnombudsmannen-rapporterar.pdf"
+      },
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/publikationer/enkatfragor-till-barn-och-unga-som-befinner-sig-pa-lasta-institutioner--ar25.pdf"
+      }
+    ]
+  },
+  {
+    "id": "barnombudsmannen:publications:forskningsoversikt-flickor-och-unga-kvinnor-i-kriminella-gang",
+    "collection": "publications",
+    "title": "Forskningsöversikt: Flickor och unga kvinnor i kriminella gäng",
+    "issued": "2024",
+    "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/forskningsoversikt-flickor-och-unga-kvinnor-i-kriminella-gang/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/publikationer/forskningsoversikt-flickor-och-unga-kvinnor-i-kriminella-gang.pdf"
+      }
+    ]
+  },
+  {
+    "id": "barnombudsmannen:publications:for-det-ar-det-enda-man-har",
+    "collection": "publications",
+    "title": "”För det är det enda man har”",
+    "issued": "2024",
+    "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/for-det-ar-det-enda-man-har/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/publikationer/for-det-ar-det-enda-man-har-flickors-roster-om-brott-och-brottsliga-miljoer.pdf"
+      }
+    ]
+  },
+  {
     "id": "barnombudsmannen:annual-reports:2024",
-    "collection": "annual-reports",
+    "collection": "publications",
     "title": "Hur dåligt måste man må egentligen? - samhällets insatser för att främja barns psykiska hälsa",
     "issued": "2024",
     "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/arsrapport-2024/",
@@ -37,7 +163,7 @@
   },
   {
     "id": "barnombudsmannen:annual-reports:2023",
-    "collection": "annual-reports",
+    "collection": "publications",
     "title": "Jag hade vitt hjärta - Tidiga samhällsinsatser för att stärka barn och förebygga kriminalitet",
     "issued": "2023",
     "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/arsrapport-2023/",
@@ -48,8 +174,32 @@
     ]
   },
   {
+    "id": "barnombudsmannen:publications:barns-och-ungas-erfarenheter-av-delaktighet-och-inflytande-i-genomforandet-av-minoritetspolitiken",
+    "collection": "publications",
+    "title": "Barns och ungas erfarenheter av delaktighet och inflytande i genomförandet av minoritetspolitiken",
+    "issued": "2023",
+    "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/barns-och-ungas-erfarenheter-av-delaktighet-och-inflytande-i-genomforandet-av-minoritetspolitiken/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/publikationer/dnr-bo-20220122_barns-erfarenheter-av-delaktighet-i-minoritetspolitiken.docx.pdf"
+      }
+    ]
+  },
+  {
+    "id": "barnombudsmannen:publications:for-en-mer-trygg-och-inkluderande-skola-for-alla",
+    "collection": "publications",
+    "title": "För en mer trygg och inkluderande skola för unga transpersoner och icke-binära",
+    "issued": "2022",
+    "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/for-en-mer-trygg-och-inkluderande-skola-for-alla/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/publikationer/for-en-mer-trygg-och-inkluderande-skola-for-unga-transpersoner-och-icke-binara.pdf"
+      }
+    ]
+  },
+  {
     "id": "barnombudsmannen:annual-reports:2022",
-    "collection": "annual-reports",
+    "collection": "publications",
     "title": "Blir det nån skillnad - eller säger vi det här helt i onödan?",
     "issued": "2022",
     "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/blir-det-nan-skillnad---eller-sager-vi-det-har-helt-i-onodan/",
@@ -60,8 +210,47 @@
     ]
   },
   {
+    "id": "barnombudsmannen:publications:om-barns-och-ungas-utsatthet--for-rasism",
+    "collection": "publications",
+    "title": "Om barns och ungas utsatthet för rasism",
+    "issued": "2021",
+    "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/om-barns-och-ungas-utsatthet--for-rasism/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/publikationer/om-barns-och-ungas-utsatthet-for-rasism_2021.pdf"
+      },
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/publikationer/rasismer_fortydligande.pdf"
+      }
+    ]
+  },
+  {
+    "id": "barnombudsmannen:publications:landrapport-2021-sveriges-arbete-for-att-minska-vald-mot-barn",
+    "collection": "publications",
+    "title": "Sveriges arbete för att minska våld mot barn",
+    "issued": "2021",
+    "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/landrapport-2021-sveriges-arbete-for-att-minska-vald-mot-barn/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/publikationer/bo_landrapport_211201_final.pdf"
+      }
+    ]
+  },
+  {
+    "id": "barnombudsmannen:publications:erfarenheter-fran-barn-och-unga-med-transerfarenhet-samt-fran-barn-och-unga-med-intersexvariationer",
+    "collection": "publications",
+    "title": "Erfarenheter från barn och unga med transerfarenhet",
+    "issued": "2021",
+    "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/erfarenheter-fran-barn-och-unga-med-transerfarenhet-samt-fran-barn-och-unga-med-intersexvariationer/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/publikationer/2106trans_intersex_sammanstallning.pdf"
+      }
+    ]
+  },
+  {
     "id": "barnombudsmannen:annual-reports:2021",
-    "collection": "annual-reports",
+    "collection": "publications",
     "title": "Alla tar ju inte ansvar",
     "issued": "2021",
     "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/alla-tar-ju-inte-ansvar/",
@@ -72,8 +261,20 @@
     ]
   },
   {
+    "id": "barnombudsmannen:publications:barn-och-unga-som-utsatts-for-brott",
+    "collection": "publications",
+    "title": "Barn och unga som utsatts för brott",
+    "issued": "2021",
+    "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/barn-och-unga-som-utsatts-for-brott/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/publikationer/barn-och-unga-som-utsatts-for-brott.pdf"
+      }
+    ]
+  },
+  {
     "id": "barnombudsmannen:annual-reports:2020",
-    "collection": "annual-reports",
+    "collection": "publications",
     "title": "Dom tror att dom vet bättre",
     "issued": "2020",
     "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/dom-tror-att-dom-vet-battre/",
@@ -88,7 +289,7 @@
   },
   {
     "id": "barnombudsmannen:annual-reports:2019",
-    "collection": "annual-reports",
+    "collection": "publications",
     "title": "Vem bryr sig - när samhället blir förälder",
     "issued": "2019",
     "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/vem-bryr-sig---nar-samhallet-blir-foralder/",
@@ -99,8 +300,32 @@
     ]
   },
   {
+    "id": "barnombudsmannen:publications:en-barnrattslig-analys-av-barn-och-unga-som-involveras-i-valdsbejakande-extremism",
+    "collection": "publications",
+    "title": "En barnrättslig analys av \"Barn och unga som involveras i våldsbejakande extremism.\"",
+    "issued": "2018",
+    "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/en-barnrattslig-analys-av-barn-och-unga-som-involveras-i-valdsbejakande-extremism/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/publikationer/barnrattslig-analys.pdf"
+      }
+    ]
+  },
+  {
+    "id": "barnombudsmannen:publications:barn-och-unga-som-involveras-i-valdsbejakande-extremism",
+    "collection": "publications",
+    "title": "Barn och unga som involveras i våldsbejakande extremism",
+    "issued": "2018",
+    "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/barn-och-unga-som-involveras-i-valdsbejakande-extremism/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/publikationer/kunskapsoversikt18maj-involv-valdsbej-extremism.pdf"
+      }
+    ]
+  },
+  {
     "id": "barnombudsmannen:annual-reports:2018",
-    "collection": "annual-reports",
+    "collection": "publications",
     "title": "Utanförskap, våld och kärlek till orten",
     "issued": "2018",
     "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/utanforskap-vald-och-karlek-till-orten/",
@@ -117,8 +342,98 @@
     ]
   },
   {
+    "id": "barnombudsmannen:publications:en-skrift-om-barnkonventionen",
+    "collection": "publications",
+    "title": "En skrift om barnkonventionen",
+    "issued": "2018",
+    "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/en-skrift-om-barnkonventionen/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/publikationer/barnkonventionen_2023.pdf"
+      }
+    ]
+  },
+  {
+    "id": "barnombudsmannen:publications:overlaggning-om-nyanlanda-och-asylsokande-barns-psykiska-ohalsa",
+    "collection": "publications",
+    "title": "Överläggning om nyanlända och asylsökande barns psykiska ohälsa",
+    "issued": "2018",
+    "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/overlaggning-om-nyanlanda-och-asylsokande-barns-psykiska-ohalsa/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/publikationer/overlaggning-om-nyanlanda-och-asylsokande-barns-psykiska-ohalsa-21-november-2017-rekommendationer.pdf"
+      }
+    ]
+  },
+  {
+    "id": "barnombudsmannen:publications:barns-och-ungas-erfarenheter-av-valdsbejakande-islamistisk-extremism",
+    "collection": "publications",
+    "title": "Barns och ungas erfarenheter av våldsbejakande islamistisk extremism",
+    "issued": "2018",
+    "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/barns-och-ungas-erfarenheter-av-valdsbejakande-islamistisk-extremism/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/publikationer/barns-och-ungas-erfarenheter-av-valdsbejakande-islamistisk-extremism.pdf"
+      },
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/publikationer/sammanfattning-barns-och-ungas-erfarenheter-av-valdsbejakande-islamistisk-extremism.pdf"
+      },
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/publikationer/children-and-young-peoples-experiences-of-violent-islamist-extremism.pdf"
+      }
+    ]
+  },
+  {
+    "id": "barnombudsmannen:publications:fns-barnrattskommite-allmanna-kommentarer-12-och-14",
+    "collection": "publications",
+    "title": "FN:s barnrättskommitté allmänna kommentarer 12 och 14",
+    "issued": "2018",
+    "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/fns-barnrattskommite-allmanna-kommentarer-12-och-14/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/publikationer/allmana-kommentarer-12-och-14.pdf"
+      }
+    ]
+  },
+  {
+    "id": "barnombudsmannen:publications:ensamkommande-barn-som-forsvinner",
+    "collection": "publications",
+    "title": "Ensamkommande barn som försvinner",
+    "issued": "2017",
+    "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/ensamkommande-barn-som-forsvinner/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/publikationer/rapport_ensamkommande_barn_som_forsvinner_2017.pdf"
+      }
+    ]
+  },
+  {
+    "id": "barnombudsmannen:publications:nyanlanda-barns-halsa",
+    "collection": "publications",
+    "title": "Nyanlända barns hälsa",
+    "issued": "2017",
+    "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/nyanlanda-barns-halsa/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/publikationer/rapport-nyanlanda-barns-halsa.pdf"
+      }
+    ]
+  },
+  {
+    "id": "barnombudsmannen:publications:konsskillnader-i-skolresultat-och-psykisk-ohalsa",
+    "collection": "publications",
+    "title": "Könsskillnader i skolresultat och psykisk ohälsa",
+    "issued": "2017",
+    "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/konsskillnader-i-skolresultat-och-psykisk-ohalsa/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/publikationer/konsskillnader-i-skolresultat-och-psykisk-ohalsa.pdf"
+      }
+    ]
+  },
+  {
     "id": "barnombudsmannen:annual-reports:2017",
-    "collection": "annual-reports",
+    "collection": "publications",
     "title": "”Vi lämnade allting och kom hit” – Röster från barn och unga på flykt",
     "issued": "2017",
     "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/vi-lamnade-allting-och-kom-hit--roster-fran-barn-och-unga-pa-flykt/",
@@ -129,8 +444,56 @@
     ]
   },
   {
+    "id": "barnombudsmannen:publications:inget-rum-for-trygghet--barn-och-unga-om-vrakningar-och-hemloshet",
+    "collection": "publications",
+    "title": "Inget rum för trygghet – barn och unga om vräkningar och hemlöshet",
+    "issued": "2016",
+    "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/inget-rum-for-trygghet--barn-och-unga-om-vrakningar-och-hemloshet/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/publikationer/inget_rum_for_trygghet_2016_final.pdf"
+      }
+    ]
+  },
+  {
+    "id": "barnombudsmannen:publications:sa-kan-revisionen-granska-efterlevnaden-av-barnkonventionen",
+    "collection": "publications",
+    "title": "Så kan revisionen granska efterlevnaden av barnkonventionen",
+    "issued": "2016",
+    "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/sa-kan-revisionen-granska-efterlevnaden-av-barnkonventionen/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/publikationer/sn-kan-revisionen-granska-efterlevnaden-av-barnkonventionen.pdf"
+      }
+    ]
+  },
+  {
+    "id": "barnombudsmannen:publications:barns-roster-om-jamstalldhet",
+    "collection": "publications",
+    "title": "Barns röster om jämställdhet",
+    "issued": "2016",
+    "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/barns-roster-om-jamstalldhet/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/publikationer/barns_roster_om_jamstalldhet_2016.pdf"
+      }
+    ]
+  },
+  {
+    "id": "barnombudsmannen:publications:safety-and-fundamental-rights-at-stake-for-children-on-the-move",
+    "collection": "publications",
+    "title": "Safety and fundamental rights at stake for children on the move",
+    "issued": "2016",
+    "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/safety-and-fundamental-rights-at-stake-for-children-on-the-move/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/publikationer/safety-and-fundamental-rights-at-stake-for-children-on-the-move.pdf"
+      }
+    ]
+  },
+  {
     "id": "barnombudsmannen:annual-reports:2016",
-    "collection": "annual-reports",
+    "collection": "publications",
     "title": "Respekt",
     "issued": "2016",
     "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/respekt/",
@@ -141,8 +504,143 @@
     ]
   },
   {
+    "id": "barnombudsmannen:publications:barns-och-ungas-klagomojligheter",
+    "collection": "publications",
+    "title": "Barns och ungas klagomöjligheter",
+    "issued": "2016",
+    "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/barns-och-ungas-klagomojligheter/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/publikationer/barns-och-ungas-klagomojligheter.pdf"
+      }
+    ]
+  },
+  {
+    "id": "barnombudsmannen:publications:affischer-om-barnkonventionen-pa-arabiska-dari-engelska-somaliska-och-tigrinska",
+    "collection": "publications",
+    "title": "Affischer om barnkonventionen på arabiska, dari, engelska, somaliska och tigrinska",
+    "issued": "2016",
+    "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/affischer-om-barnkonventionen-pa-arabiska-dari-engelska-somaliska-och-tigrinska/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/publikationer/bk_affisch_ineko_alla_sprak.pdf"
+      },
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/publikationer/252323_bk_affisch_ineko_arabiska_textkonturer.pdf"
+      },
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/publikationer/252323_bk_affisch_ineko_dari_textkonturer.pdf"
+      },
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/publikationer/252323_bk_affisch_ineko_engelska.pdf"
+      },
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/publikationer/252323_bk_affisch_ineko_somaliska.pdf"
+      },
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/publikationer/252323_bk_affisch_ineko_tigrinska_textkonturer.pdf"
+      }
+    ]
+  },
+  {
+    "id": "barnombudsmannen:publications:barnkonventionen---en-lattlast-skrift-om-konventionen-om-barnets-rattigheter-pa-tigrinska-och-svenska",
+    "collection": "publications",
+    "title": "Barnkonventionen - En lättläst skrift om konventionen om barnets rättigheter på tigrinska och svenska",
+    "issued": "2016",
+    "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/barnkonventionen---en-lattlast-skrift-om-konventionen-om-barnets-rattigheter-pa-tigrinska-och-svenska/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/publikationer/barnkonventionen-pa-tigrinska.pdf"
+      }
+    ]
+  },
+  {
+    "id": "barnombudsmannen:publications:barnkonventionen---en-lattlast-skrift-om-konventionen-om-barnets-rattigheter-pa-somaliska-och-svenska",
+    "collection": "publications",
+    "title": "Barnkonventionen - En lättläst skrift om konventionen om barnets rättigheter på somaliska och svenska",
+    "issued": "2016",
+    "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/barnkonventionen---en-lattlast-skrift-om-konventionen-om-barnets-rattigheter-pa-somaliska-och-svenska/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/publikationer/barnkonventionen-pa-somaliska.pdf"
+      }
+    ]
+  },
+  {
+    "id": "barnombudsmannen:publications:barnkonventionen---en-lattlast-skrift-om-konventionen-om-barnets-rattigheter-pa-engelska",
+    "collection": "publications",
+    "title": "Barnkonventionen - En lättläst skrift om konventionen om barnets rättigheter på engelska",
+    "issued": "2016",
+    "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/barnkonventionen---en-lattlast-skrift-om-konventionen-om-barnets-rattigheter-pa-engelska/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/publikationer/un-convention-of-the-child_eng_2025.pdf"
+      }
+    ]
+  },
+  {
+    "id": "barnombudsmannen:publications:barnkonventionen---en-lattlast-skrift-om-konventionen-om-barnets-rattigheter-pa-dari-och-svenska",
+    "collection": "publications",
+    "title": "Barnkonventionen - En lättläst skrift om konventionen om barnets rättigheter på dari och svenska",
+    "issued": "2016",
+    "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/barnkonventionen---en-lattlast-skrift-om-konventionen-om-barnets-rattigheter-pa-dari-och-svenska/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/publikationer/barnkonventionen-pa-dari.pdf"
+      }
+    ]
+  },
+  {
+    "id": "barnombudsmannen:publications:barnkonventionen---en-lattlast-skrift-om-konventionen-om-barnets-rattigheter-pa-arabiska-och-svenska",
+    "collection": "publications",
+    "title": "Barnkonventionen - En lättläst skrift om konventionen om barnets rättigheter på arabiska och svenska",
+    "issued": "2016",
+    "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/barnkonventionen---en-lattlast-skrift-om-konventionen-om-barnets-rattigheter-pa-arabiska-och-svenska/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/publikationer/barnkonventionen-pa-arabiska.pdf"
+      }
+    ]
+  },
+  {
+    "id": "barnombudsmannen:publications:revison-ur-ett-barnratts--och-ungdomsperspektiv",
+    "collection": "publications",
+    "title": "Revison ur ett barnrätts- och ungdomsperspektiv",
+    "issued": "2016",
+    "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/revison-ur-ett-barnratts--och-ungdomsperspektiv/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/publikationer/revision-ur-ett-barnratts--och-ungdomsperspektiv_web.pdf"
+      }
+    ]
+  },
+  {
+    "id": "barnombudsmannen:publications:barn-pa-flykt---barns-och-ungas-roster-om-mottagandet-av-ensamkommande",
+    "collection": "publications",
+    "title": "Barn på flykt - Barns och ungas röster om mottagandet av ensamkommande",
+    "issued": "2016",
+    "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/barn-pa-flykt---barns-och-ungas-roster-om-mottagandet-av-ensamkommande/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/publikationer/barn_pa_flykt_webb.pdf"
+      }
+    ]
+  },
+  {
+    "id": "barnombudsmannen:publications:man-ar-inte-sina-handlingar---ungas-roster-om-att-medverka-i-sociala-insatsgrupper",
+    "collection": "publications",
+    "title": "Man är inte sina handlingar - Ungas röster om att medverka i sociala insatsgrupper",
+    "issued": "2015",
+    "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/man-ar-inte-sina-handlingar---ungas-roster-om-att-medverka-i-sociala-insatsgrupper/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/publikationer/man-ar-inte-sina-handlingar---ungas-roster-om-att-medverka-i-sociala-insatsgrupper.pdf"
+      }
+    ]
+  },
+  {
     "id": "barnombudsmannen:annual-reports:2015",
-    "collection": "annual-reports",
+    "collection": "publications",
     "title": "Välkommen till verkligheten",
     "issued": "2015",
     "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/valkommen-till-verkligheten/",
@@ -153,8 +651,152 @@
     ]
   },
   {
+    "id": "barnombudsmannen:publications:barnkonventionen---en-lattlast-skrift-om-konventionen-om-barnets-rattigheter-20-exemplar",
+    "collection": "publications",
+    "title": "Barnkonventionen - En lättläst skrift om konventionen om barnets rättigheter",
+    "issued": "2015",
+    "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/barnkonventionen---en-lattlast-skrift-om-konventionen-om-barnets-rattigheter-20-exemplar/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/publikationer/barnkonv_lattlast2019_webb.pdf"
+      }
+    ]
+  },
+  {
+    "id": "barnombudsmannen:publications:vaga-fraga---roster-fran-barn-i-familjehem",
+    "collection": "publications",
+    "title": "Våga fråga - röster från barn i familjehem",
+    "issued": "2015",
+    "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/vaga-fraga---roster-fran-barn-i-familjehem/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/publikationer/vaga-fraga---roster-fran-barn-i-familjehem2.pdf"
+      }
+    ]
+  },
+  {
+    "id": "barnombudsmannen:publications:affisch-om-barnkonventionen-pa-svenska",
+    "collection": "publications",
+    "title": "Affisch om barnkonventionen på svenska",
+    "issued": "2015",
+    "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/affisch-om-barnkonventionen-pa-svenska/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/publikationer/bk_affisch2016korr12018_svenska.pdf"
+      }
+    ]
+  },
+  {
+    "id": "barnombudsmannen:publications:affisch-om-barnkonventionen-pa-finska",
+    "collection": "publications",
+    "title": "Affisch om barnkonventionen på finska",
+    "issued": "2015",
+    "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/affisch-om-barnkonventionen-pa-finska/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/publikationer/affisch-bk-finska.pdf"
+      }
+    ]
+  },
+  {
+    "id": "barnombudsmannen:publications:affisch-om-barnkonventionen-pa-meankieli",
+    "collection": "publications",
+    "title": "Affisch om barnkonventionen på meänkieli",
+    "issued": "2015",
+    "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/affisch-om-barnkonventionen-pa-meankieli/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/publikationer/affisch-bk-meankieli.pdf"
+      }
+    ]
+  },
+  {
+    "id": "barnombudsmannen:publications:affisch-om-barnkonventionen-pa-romani-arli",
+    "collection": "publications",
+    "title": "Affisch om barnkonventionen på romani arli",
+    "issued": "2015",
+    "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/affisch-om-barnkonventionen-pa-romani-arli/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/publikationer/affisch-bk-arli.pdf"
+      }
+    ]
+  },
+  {
+    "id": "barnombudsmannen:publications:affisch-om-barnkonventionen-pa-romani-kelderas",
+    "collection": "publications",
+    "title": "Affisch om barnkonventionen på romani kelderas",
+    "issued": "2015",
+    "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/affisch-om-barnkonventionen-pa-romani-kelderas/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/publikationer/affisch-bk-kelderas.pdf"
+      }
+    ]
+  },
+  {
+    "id": "barnombudsmannen:publications:affisch-om-barnkonventionen-pa-lulesamiska",
+    "collection": "publications",
+    "title": "Affisch om barnkonventionen på lulesamiska",
+    "issued": "2015",
+    "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/affisch-om-barnkonventionen-pa-lulesamiska/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/publikationer/affisch-bk-lulesamiska.pdf"
+      }
+    ]
+  },
+  {
+    "id": "barnombudsmannen:publications:affisch-om-barnkonventionen-pa-sydsamiska",
+    "collection": "publications",
+    "title": "Affisch om barnkonventionen på sydsamiska",
+    "issued": "2015",
+    "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/affisch-om-barnkonventionen-pa-sydsamiska/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/publikationer/affisch-bk-sydsamiska.pdf"
+      }
+    ]
+  },
+  {
+    "id": "barnombudsmannen:publications:affisch-om-barnkonventionen-pa-nordsamiska",
+    "collection": "publications",
+    "title": "Affisch om barnkonventionen på nordsamiska",
+    "issued": "2015",
+    "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/affisch-om-barnkonventionen-pa-nordsamiska/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/publikationer/affisch-bk-nordsamiska.pdf"
+      }
+    ]
+  },
+  {
+    "id": "barnombudsmannen:publications:dina-rattigheter---informationsfolder-for-barn-och-ungdomar-som-bor-pa-ungdomshem",
+    "collection": "publications",
+    "title": "Dina rättigheter - Informationsfolder för barn och ungdomar som bor på ungdomshem",
+    "issued": "2015",
+    "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/dina-rattigheter---informationsfolder-for-barn-och-ungdomar-som-bor-pa-ungdomshem/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/publikationer/dina-rattigheter.pdf"
+      }
+    ]
+  },
+  {
+    "id": "barnombudsmannen:publications:barns-expertrad-till-kommuner-landsting-och-myndigheter---pejling-och-dialog-2012-2014",
+    "collection": "publications",
+    "title": "Barns expertråd till kommuner, landsting och myndigheter - Pejling och dialog 2012-2014",
+    "issued": "2014",
+    "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/barns-expertrad-till-kommuner-landsting-och-myndigheter---pejling-och-dialog-2012-2014/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/publikationer/pejling_och_dialog.pdf"
+      }
+    ]
+  },
+  {
     "id": "barnombudsmannen:annual-reports:2014",
-    "collection": "annual-reports",
+    "collection": "publications",
     "title": "Bryt tystnaden",
     "issued": "2014",
     "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/bryt-tystnaden/",
@@ -165,8 +807,23 @@
     ]
   },
   {
+    "id": "barnombudsmannen:publications:barnombudsmannens-tillaggsrapport-till-barnrattskommitten",
+    "collection": "publications",
+    "title": "Barnombudsmannens tilläggsrapport till barnrättskommittén",
+    "issued": "2014",
+    "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/barnombudsmannens-tillaggsrapport-till-barnrattskommitten/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/publikationer/tillaggsrapport-till-barnrattskommitten-2014-svenska.pdf"
+      },
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/publikationer/tillaggsrapport-till-barnrattskommitten-2014-engelska.pdf"
+      }
+    ]
+  },
+  {
     "id": "barnombudsmannen:annual-reports:2013",
-    "collection": "annual-reports",
+    "collection": "publications",
     "title": "Från insidan",
     "issued": "2013",
     "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/fran-insidan/",
@@ -177,8 +834,20 @@
     ]
   },
   {
+    "id": "barnombudsmannen:publications:oskyddad",
+    "collection": "publications",
+    "title": "Oskyddad",
+    "issued": "2012",
+    "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/oskyddad/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/publikationer/oskyddad2.pdf"
+      }
+    ]
+  },
+  {
     "id": "barnombudsmannen:annual-reports:2012",
-    "collection": "annual-reports",
+    "collection": "publications",
     "title": "Signaler",
     "issued": "2012",
     "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/signaler/",
@@ -189,8 +858,56 @@
     ]
   },
   {
+    "id": "barnombudsmannen:publications:tid-for-rattvisa",
+    "collection": "publications",
+    "title": "Tid för rättvisa",
+    "issued": "2012",
+    "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/tid-for-rattvisa/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/publikationer/tidforrattvisa3.pdf"
+      }
+    ]
+  },
+  {
+    "id": "barnombudsmannen:publications:hur-kan-socialnamnd-och-socialtjanst-arbeta-for-att-forbattra-villkoren-for-placerade-barn",
+    "collection": "publications",
+    "title": "Hur kan socialnämnd och socialtjänst arbeta för att förbättra villkoren för placerade barn?",
+    "issued": "2011",
+    "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/hur-kan-socialnamnd-och-socialtjanst-arbeta-for-att-forbattra-villkoren-for-placerade-barn/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/publikationer/kommundialog-sociala-barnavarden.pdf"
+      }
+    ]
+  },
+  {
+    "id": "barnombudsmannen:publications:hur-kommuner-kan-vanda-utvecklingen-med-att-allt-fler-barn-berors-av-vrakning",
+    "collection": "publications",
+    "title": "Hur kommuner kan vända utvecklingen med att allt fler barn berörs av vräkning",
+    "issued": "2011",
+    "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/hur-kommuner-kan-vanda-utvecklingen-med-att-allt-fler-barn-berors-av-vrakning/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/publikationer/kommunrapportvrakning2.pdf"
+      }
+    ]
+  },
+  {
+    "id": "barnombudsmannen:publications:socialnamndens-ansvar-for-barn-i-samhallsvard",
+    "collection": "publications",
+    "title": "Socialnämndens ansvar för barn i samhällsvård",
+    "issued": "2011",
+    "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/socialnamndens-ansvar-for-barn-i-samhallsvard/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/publikationer/rapport-socialnamndernas-ansvar.pdf"
+      }
+    ]
+  },
+  {
     "id": "barnombudsmannen:annual-reports:2011",
-    "collection": "annual-reports",
+    "collection": "publications",
     "title": "Bakom fasaden - Barn och ungdomar i den sociala barnavården berättar",
     "issued": "2011",
     "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/bakom-fasaden---barn-och-ungdomar-i-den-sociala-barnavarden-berattar/",
@@ -201,14 +918,300 @@
     ]
   },
   {
+    "id": "barnombudsmannen:publications:sa-har-gor-du-for-att-vuxna-ska-lyssna-pa-dig",
+    "collection": "publications",
+    "title": "Så här gör du för att vuxna ska lyssna på dig",
+    "issued": "2011",
+    "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/sa-har-gor-du-for-att-vuxna-ska-lyssna-pa-dig/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/publikationer/sa-har-gor-du-for-att-vuxna-ska-lyssna-pa-dig.pdf"
+      }
+    ]
+  },
+  {
+    "id": "barnombudsmannen:publications:sa-har-forbattrar-kommunerna-mottagandet-av-ensamkommande-asylsokande-barn",
+    "collection": "publications",
+    "title": "Så här förbättrar kommunerna mottagandet av ensamkommande asylsökande barn",
+    "issued": "2010",
+    "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/sa-har-forbattrar-kommunerna-mottagandet-av-ensamkommande-asylsokande-barn/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/publikationer/kommundialog-ensamkommande-barn.pdf"
+      }
+    ]
+  },
+  {
+    "id": "barnombudsmannen:publications:hur-motverkar-vi-krankande-behandling-i-skolan",
+    "collection": "publications",
+    "title": "Hur motverkar vi kränkande behandling i skolan?",
+    "issued": "2010",
+    "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/hur-motverkar-vi-krankande-behandling-i-skolan/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/publikationer/kommundialog-krankande-behandling-i-skolan.pdf"
+      }
+    ]
+  },
+  {
+    "id": "barnombudsmannen:publications:tandvarden-och-barn-som-far-illa",
+    "collection": "publications",
+    "title": "Tandvården och barn som far illa",
+    "issued": "2010",
+    "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/tandvarden-och-barn-som-far-illa/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/publikationer/tandvarden-och-barn-som-far-illa.pdf"
+      }
+    ]
+  },
+  {
     "id": "barnombudsmannen:annual-reports:2010",
-    "collection": "annual-reports",
+    "collection": "publications",
     "title": "I.m sorry - Röster från särskilda ungdomshem",
     "issued": "2010",
     "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/i.m-sorry---roster-fran-sarskilda-ungdomshem/",
     "resources": [
       {
         "url": "https://www.barnombudsmannen.se/globalassets/dokument/publikationer/arsrapport-2010-imsorry.pdf"
+      }
+    ]
+  },
+  {
+    "id": "barnombudsmannen:publications:jag-vill-saja-nagot---rod-folder",
+    "collection": "publications",
+    "title": "Jag vill säja något! - Röd folder",
+    "issued": "2009",
+    "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/jag-vill-saja-nagot---rod-folder/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/publikationer/jvsn_rod_2009.pdf"
+      }
+    ]
+  },
+  {
+    "id": "barnombudsmannen:publications:jag-vill-saja-nagot---gron-folder",
+    "collection": "publications",
+    "title": "Jag vill säja något! - Grön folder",
+    "issued": "2009",
+    "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/jag-vill-saja-nagot---gron-folder/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/publikationer/jvsn_gron_2009.pdf"
+      }
+    ]
+  },
+  {
+    "id": "barnombudsmannen:publications:samtala-med-barn-och-unga-2004",
+    "collection": "publications",
+    "title": "Samtala med barn och unga",
+    "issued": "2004",
+    "context_url": "https://www.barnombudsmannen.se/stallningstaganden/publikationer/samtala-med-barn-och-unga-2004/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/publikationer/samtala_med_barn2004_rev.pdf"
+      }
+    ]
+  },
+  {
+    "id": "barnombudsmannen:assignments:eb42975d50c0758ffc13fadb8344df8387319c848fae3e850def6ff253ae0dfa",
+    "collection": "assignments",
+    "title": "Delredovisning: De goda krafterna finns där, men de syns inte lika mycket som de här onda",
+    "context_url": "https://www.barnombudsmannen.se/om-oss/regeringsuppdrag/uppdrag-att-kartlagga-barns-och-ungas-uppvaxtvillkor-i-omraden-dar-utanforskapet-ar-stort/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/publikationer/de-goda-krafterna-finns-dar-men-de-syns-inte-lika-mycket-som-de-har-onda_barnombudsmannen_2026.pdf"
+      }
+    ]
+  },
+  {
+    "id": "barnombudsmannen:assignments:37ad14c53a37658b8b746ac04eb9866c3a3b8db330c8497d770d66cd509a660f",
+    "collection": "assignments",
+    "title": "Slutredovisning 2026 RU statistik",
+    "context_url": "https://www.barnombudsmannen.se/om-oss/regeringsuppdrag/samla-kunskap-och-sammanstalla-statistik-om-barns-och-ungas-levnadsvillkor/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/om-oss/sarskilda-regeringsuppdrag/bo-2025-0091-42-slutredovisning-2026-ru-statistik-232316_1_1.pdf"
+      },
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/om-oss/sarskilda-regeringsuppdrag/bo-2025-0091-42-bilaga-1---samtal-med-barn-och-unga-oktober-2025-232317_1_1.pdf"
+      },
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/om-oss/sarskilda-regeringsuppdrag/bo-2025-0091-42-bilaga-2---forstudie-infor-barnbarometern-2026-232318_1_1.pdf"
+      }
+    ]
+  },
+  {
+    "id": "barnombudsmannen:assignments:a7ddafd7809951bd393bf95d4044e8ce74471a03573b98b1f7d7ce8665108ac4",
+    "collection": "assignments",
+    "title": "Delredovisning 2025 RU statistik",
+    "context_url": "https://www.barnombudsmannen.se/om-oss/regeringsuppdrag/samla-kunskap-och-sammanstalla-statistik-om-barns-och-ungas-levnadsvillkor/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/om-oss/sarskilda-regeringsuppdrag/delredovisning-2025-ru-statistik.pdf"
+      },
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/om-oss/sarskilda-regeringsuppdrag/bilaga_resultat-enkat-till-barn-och-unga-pa-lasta-institutioner.pdf"
+      }
+    ]
+  },
+  {
+    "id": "barnombudsmannen:assignments:d03f9bedeca8cc53afb3feaf9a76697bc2bc00dc9df0911a4c40354371ed74fd",
+    "collection": "assignments",
+    "title": "Delredovisning utvärdera metodstöd RU",
+    "context_url": "https://www.barnombudsmannen.se/om-oss/regeringsuppdrag/utvardera-analysera-och-sprida-metodstod-i-praktisk-tillampning-av-barnkonventionen/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/om-oss/sarskilda-regeringsuppdrag/utvardera-analysera-och-sprida-metodstod-i-praktisk-tillampning-av-barnkonventionen/delredovisning-utvardera-metodstod-ru.pdf"
+      },
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/om-oss/sarskilda-regeringsuppdrag/utvardera-analysera-och-sprida-metodstod-i-praktisk-tillampning-av-barnkonventionen/bilaga-1.-lista-myndigheter.pdf"
+      },
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/om-oss/sarskilda-regeringsuppdrag/utvardera-analysera-och-sprida-metodstod-i-praktisk-tillampning-av-barnkonventionen/bilaga-2.-sammanstallning-av-enkatsvar.pdf"
+      }
+    ]
+  },
+  {
+    "id": "barnombudsmannen:assignments:e03edd969826148072a69a8df61d80459554c5d73a3bc23493953e76161299bb",
+    "collection": "assignments",
+    "title": "BO2025-0063 Barnombudsmannens delredovisning av Lanzarotekommittén.pdf",
+    "context_url": "https://www.barnombudsmannen.se/om-oss/regeringsuppdrag/sveriges-representant-i-lanzarotekommitten/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/om-oss/sarskilda-regeringsuppdrag/bo2025-0063-barnombudsmannens-delredovisning-av-lanzarotekommitten.pdf"
+      }
+    ]
+  },
+  {
+    "id": "barnombudsmannen:assignments:c1bb8d8c977aef10edd248dd37f938979ff133f6a5b5817c5d4f829a6653320e",
+    "collection": "assignments",
+    "title": "Redovisning resultat utvecklingsprogram jämställdhetsintegrering",
+    "context_url": "https://www.barnombudsmannen.se/om-oss/regeringsuppdrag/redovisa-resultat-inom-ramen-for-regeringens-utvecklingsprogram-for-jamstalldhetsintegrering-i-statliga-myndigheter/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/om-oss/sarskilda-regeringsuppdrag/bo-2025-0115-redovisning-resultat-utvecklingsprogram-jamstalldhetsintegrering.pdf"
+      }
+    ]
+  },
+  {
+    "id": "barnombudsmannen:assignments:c23c304ee7de4c36dde0d9c55793c256d32143d158e44fc19f27d0a38afb9b05",
+    "collection": "assignments",
+    "title": "Redovisning till regeringen_ Samverka med Uppsala universitet",
+    "context_url": "https://www.barnombudsmannen.se/om-oss/regeringsuppdrag/samverka-med-uppsala-universitet/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/sarskilda-regeringsuppdrag/~-bo-2024-0080-8-redovisning-till-regeringen-2025-232473_1_1-002.pdf"
+      }
+    ]
+  },
+  {
+    "id": "barnombudsmannen:assignments:7f73d0e9ab0afb363df9419e7f21ec210f05ccc1f38847ac0d360041bc065901",
+    "collection": "assignments",
+    "title": "Delredovisning av Barnombudsmannens uppdrag avseende rättspraxis, 2025",
+    "context_url": "https://www.barnombudsmannen.se/om-oss/regeringsuppdrag/samla-rattspraxis/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/om-oss/sarskilda-regeringsuppdrag/rattspraxis/delredovisning-utvardering-av-barnombudsmannens-uppdrag-avseende-rattspraxis.pdf"
+      }
+    ]
+  },
+  {
+    "id": "barnombudsmannen:assignments:e103734d57f1ef70f03dc031eb671db7a7c4205bae4a228fe243a16731b0b344",
+    "collection": "assignments",
+    "title": "Stödja statliga myndigheter med tillämpning av barnets rättigheter i sina verksamheter",
+    "context_url": "https://www.barnombudsmannen.se/om-oss/regeringsuppdrag/stodja-statliga-myndigheter/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/contentassets/ebe72dfdd8014be48768e83a5c671827/utvardering-barnombudsmannen_bip.pdf"
+      }
+    ]
+  },
+  {
+    "id": "barnombudsmannen:assignments:1eebb5199c7a2a627ca382403014f83f7bc1d4ca397fc2823836e0779f2ff6cf",
+    "collection": "assignments",
+    "title": "Konsekvenser för barn och unga med anledning av covid-19-pandemin",
+    "context_url": "https://www.barnombudsmannen.se/om-oss/regeringsuppdrag/konsekvenser-for-barn-och-unga-med-anledning-av-covid-19-pandemin/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/contentassets/f18752e6828b4d5aa20cbd20d2b79405/barnombudsmannens-rapport---covid-19-pandemins-konsekvenser-for-barn-slutredovisning-av-regeringsuppdrag_.pdf"
+      }
+    ]
+  },
+  {
+    "id": "barnombudsmannen:assignments:feeaab5f1eee4056eec1b2053b53cdec82c86fcb89858e9611857e6840781051",
+    "collection": "assignments",
+    "title": "Delrapport 1: Kartläggning av forskning om pornografins inverkan på barn och unga",
+    "context_url": "https://www.barnombudsmannen.se/om-oss/regeringsuppdrag/kartlaggning-av-kunskap-om-pornografins-inverkan-pa-barn/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/contentassets/dd7627085ed647909e547708d91bcbe7/delrapport-1-kartlaggning-av-forskning-om-pornografins-inverkan-pa-barn-och-unga.pdf"
+      }
+    ]
+  },
+  {
+    "id": "barnombudsmannen:assignments:78439bfdb6b269bccff6144dce28c529c75138712349fcf31ba66016c3657fb7",
+    "collection": "assignments",
+    "title": "Delrapport 2: Inventering av metoder och arbetssätt",
+    "context_url": "https://www.barnombudsmannen.se/om-oss/regeringsuppdrag/kartlaggning-av-kunskap-om-pornografins-inverkan-pa-barn/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/contentassets/dd7627085ed647909e547708d91bcbe7/delrapport-2-inventering-av-metoder-och-arbetssatt.pdf"
+      }
+    ]
+  },
+  {
+    "id": "barnombudsmannen:assignments:5415f6c699f269ebce8b4907233cd84080c8b18e4e0f05f65bbaab76bf3c3ef5",
+    "collection": "assignments",
+    "title": "Delrapport 3: Insamlade erfarenheter från offentliga och ideella aktörer samt barn och unga",
+    "context_url": "https://www.barnombudsmannen.se/om-oss/regeringsuppdrag/kartlaggning-av-kunskap-om-pornografins-inverkan-pa-barn/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/contentassets/dd7627085ed647909e547708d91bcbe7/delrapport-3-insamlade-erfarenheter-fran-offentliga-och-ideella-aktorer-samt-barn-och-unga.pdf"
+      }
+    ]
+  },
+  {
+    "id": "barnombudsmannen:assignments:959fb28308d9074c5f12718f9366dbd5f0dfe4bac6150c6d61c216858e13eb48",
+    "collection": "assignments",
+    "title": "Inhämta erfarenheter som rör könsidentitet och intersexvariationer",
+    "context_url": "https://www.barnombudsmannen.se/om-oss/regeringsuppdrag/inhamta-erfarenheter-som-ror-konsidentitet-och-intersexvariationer/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/contentassets/2f693f7844a04d70ad3ec4e015950914/2106trans_intersex_sammanstallning.pdf"
+      }
+    ]
+  },
+  {
+    "id": "barnombudsmannen:assignments:d0e7ae7f17559a508e1ecaee3688d3fb7ae0092d4572b239276dc15401f1f017",
+    "collection": "assignments",
+    "title": "Barns röster från förskolan",
+    "context_url": "https://www.barnombudsmannen.se/om-oss/regeringsuppdrag/barns-roster-fran-forskolan-undersokning-for-vara-yngsta-barn/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/sarskilda-regeringsuppdrag/barns-roster-fran-forskolan.pdf"
+      }
+    ]
+  },
+  {
+    "id": "barnombudsmannen:assignments:ec521bdf02b544a912d8f448d5bd25c75017d981a8c70b773e39beb62675886b",
+    "collection": "assignments",
+    "title": "Barns röster från förskolan - affisch",
+    "context_url": "https://www.barnombudsmannen.se/om-oss/regeringsuppdrag/barns-roster-fran-forskolan-undersokning-for-vara-yngsta-barn/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/sarskilda-regeringsuppdrag/affisch.pdf"
+      }
+    ]
+  },
+  {
+    "id": "barnombudsmannen:assignments:365936cb0a4f2f1ed846cf959fd3df868681e66b350db39fedd57df7d0dbd7ea",
+    "collection": "assignments",
+    "title": "Safety and fundamental rights at stake for children on the move Rapport framtagen tillsammans med det europeiska nätverket för barnombudsmän (ENOC).",
+    "context_url": "https://www.barnombudsmannen.se/om-oss/regeringsuppdrag/barnombudsmannen-granskar-rattigheter-for-barn-pa-flykt/",
+    "resources": [
+      {
+        "url": "https://www.barnombudsmannen.se/globalassets/dokument/om-oss/sarskilda-regeringsuppdrag/safety-and-fundamental-rights-at-stake-for-children-on-the-move.pdf"
       }
     ]
   },
