@@ -1033,7 +1033,7 @@ dev = [
 [[package]]
 name = "swegovpub-dl"
 version = "0.1.0"
-source = { git = "https://github.com/Statskontoretdatalabb/swegovpub-dl.git?branch=main#ca22425fbe814fa3995fb5d5581a0063dc8001fa" }
+source = { git = "https://github.com/Statskontoretdatalabb/swegovpub-dl.git?branch=main#970f7f5af19aa6de17c75638bfb35db7cb8883b6" }
 dependencies = [
     { name = "scrapy" },
     { name = "w3lib" },
