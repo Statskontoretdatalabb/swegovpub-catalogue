@@ -1,0 +1,134 @@
+[
+  {
+    "id": "arn:annual-accounts:2025",
+    "collection": "annual-accounts",
+    "title": "ARN årsredovisning 2025",
+    "context_url": "https://www.arn.se/om-arn/arsredovisning/",
+    "resources": [
+      {
+        "url": "https://www.arn.se/globalassets/extern/arsredovisningar/allmanna-reklamationsnamndens-arsredovisning-2025.pdf"
+      }
+    ]
+  },
+  {
+    "id": "arn:annual-accounts:2024",
+    "collection": "annual-accounts",
+    "title": "ARN Årsredovisning 2024",
+    "context_url": "https://www.arn.se/om-arn/arsredovisning/",
+    "resources": [
+      {
+        "url": "https://www.arn.se/globalassets/extern/arsredovisningar/arsredovisning-2024.pdf"
+      }
+    ]
+  },
+  {
+    "id": "arn:annual-accounts:2023",
+    "collection": "annual-accounts",
+    "title": "ARN Årsredovisning 2023",
+    "context_url": "https://www.arn.se/om-arn/arsredovisning/",
+    "resources": [
+      {
+        "url": "https://www.arn.se/globalassets/extern/arsredovisningar/arsredovisning-2023.pdf"
+      }
+    ]
+  },
+  {
+    "id": "arn:annual-accounts:2022",
+    "collection": "annual-accounts",
+    "title": "ARN Årsredovisning 2022",
+    "context_url": "https://www.arn.se/om-arn/arsredovisning/",
+    "resources": [
+      {
+        "url": "https://www.arn.se/globalassets/extern/arsredovisningar/allmanna-reklamationsnamndens-arsredovisning-2022.pdf"
+      }
+    ]
+  },
+  {
+    "id": "arn:annual-accounts:2021",
+    "collection": "annual-accounts",
+    "title": "ARN Årsredovisning 2021",
+    "context_url": "https://www.arn.se/om-arn/arsredovisning/",
+    "resources": [
+      {
+        "url": "https://www.arn.se/globalassets/extern/arsredovisningar/allmanna-reklamationsnamndens-arsredovisning-2021.pdf"
+      }
+    ]
+  },
+  {
+    "id": "arn:annual-accounts:2020",
+    "collection": "annual-accounts",
+    "title": "ARN Årsredovisning 2020",
+    "context_url": "https://www.arn.se/om-arn/arsredovisning/",
+    "resources": [
+      {
+        "url": "https://www.arn.se/globalassets/extern/arsredovisningar/arn-arsredovisning-2020.pdf"
+      }
+    ]
+  },
+  {
+    "id": "arn:annual-accounts:2019",
+    "collection": "annual-accounts",
+    "title": "ARN Årsredovisning 2019",
+    "context_url": "https://www.arn.se/om-arn/arsredovisning/",
+    "resources": [
+      {
+        "url": "https://www.arn.se/globalassets/extern/arsredovisningar/arn-arsredovisning-2019.pdf"
+      }
+    ]
+  },
+  {
+    "id": "arn:annual-accounts:2018",
+    "collection": "annual-accounts",
+    "title": "ARN Årsredovisning 2018",
+    "context_url": "https://www.arn.se/om-arn/arsredovisning/",
+    "resources": [
+      {
+        "url": "https://www.arn.se/globalassets/extern/arsredovisningar/arn-arsredovisning-2018.pdf"
+      }
+    ]
+  },
+  {
+    "id": "arn:annual-accounts:2017",
+    "collection": "annual-accounts",
+    "title": "ARN Årsredovisning 2017",
+    "context_url": "https://www.arn.se/om-arn/arsredovisning/",
+    "resources": [
+      {
+        "url": "https://www.arn.se/globalassets/extern/arsredovisningar/arn-arsredovisning-2017.pdf"
+      }
+    ]
+  },
+  {
+    "id": "arn:annual-accounts:2016",
+    "collection": "annual-accounts",
+    "title": "ARN Årsredovisning 2016",
+    "context_url": "https://www.arn.se/om-arn/arsredovisning/",
+    "resources": [
+      {
+        "url": "https://www.arn.se/globalassets/extern/arsredovisningar/allmanna_reklamationsnamndens_arsredovisning_2016.pdf"
+      }
+    ]
+  },
+  {
+    "id": "arn:annual-accounts:2015",
+    "collection": "annual-accounts",
+    "title": "ARN Årsredovisning 2015",
+    "context_url": "https://www.arn.se/om-arn/arsredovisning/",
+    "resources": [
+      {
+        "url": "https://www.arn.se/globalassets/extern/arsredovisningar/allmanna-reklamationsnamndens-arsredovisning-2015.pdf"
+      }
+    ]
+  },
+  {
+    "id": "arn:annual-accounts:2014",
+    "collection": "annual-accounts",
+    "title": "ARN Årsredovisning 2014",
+    "context_url": "https://www.arn.se/om-arn/arsredovisning/",
+    "resources": [
+      {
+        "url": "https://www.arn.se/globalassets/extern/arsredovisningar/allmanna-reklamationsnamndens-arsredovising-2014.pdf"
+      }
+    ]
+  }
+]

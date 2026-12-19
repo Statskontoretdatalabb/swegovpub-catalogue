@@ -1,0 +1,2796 @@
+[
+  {
+    "id": "iaf:reports:2026:08",
+    "collection": "reports",
+    "title": "Arbetsförmedlingens arbete med geografisk och yrkesmässigt sökområde",
+    "identifier": "2026:08",
+    "issued": "2026-12-15",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2026/arbetsformedlingens-arbete-med-geografisk-och-yrkesmassigt-sokomrade/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2025-2026/2026-8-arbetsformedlingens-arbete-med-geografiskt-och-yrkesmassigt-sokomrade.pdf"
+      },
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2025-2026/kortrapport---arbetsformedlingens-arbete-med-geografiskt-och-yrkesmassigt-sokomrade.pdf"
+      },
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2025-2026/tabellbilaga-till-rapport-2026-8-arbetsformedlingens-arbete-med-geografiskt-och-yrkesmassigt-sokomrade.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2026:07",
+    "collection": "reports",
+    "title": "Återkallelser från jobbgarantin för ungdomar",
+    "identifier": "2026:07",
+    "issued": "2026-10-28",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2026/aterkallelser-fran-jobbgarantin-for-ungdomar/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2025-2026/2026-7-aterkallelser-fran-jobbgarantin-for-ungdomar.pdf"
+      },
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2025-2026/tabellbilaga-till-rapport-2026-7-aterkallelser-fran-jobbgarantin-for-ungdomar.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2026:06",
+    "collection": "reports",
+    "title": "Fortsatt kartläggning av arbetslöshetskassornas robusthet",
+    "identifier": "2026:06",
+    "issued": "2026-09-30",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2026/fortsatt-kartlaggning-av-arbetsloshetskassornas-robusthet/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2025-2026/2026-6-fortsatt-kartlaggning-av-arbetsloshetskassornas-robusthet.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2026:05",
+    "collection": "reports",
+    "title": "Felaktiga utbetalningar i arbetslöshetsförsäkringen 2025",
+    "identifier": "2026:05",
+    "issued": "2026-09-22",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2026/felaktiga-utbetalningar-i-arbetsloshetsforsakringen-2025/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2025-2026/2026-5-felaktiga-utbetalningar-i-arbetsloshetsforsakringen-2025.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2026:04",
+    "collection": "reports",
+    "title": "Arbetslöshetskassornas ekonomi 2025",
+    "identifier": "2026:04",
+    "issued": "2026-08-31",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2026/arbetsloshetskassornas-ekonomi-2025/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2025-2026/2026-4-arbetsloshetskassornas-ekonomi-2025.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2026:03",
+    "collection": "reports",
+    "title": "Omprövningar inom arbetslöshetsförsäkringen",
+    "identifier": "2026:03",
+    "issued": "2026-06-24",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2026/omprovningar-inom-arbetsloshetsforsakringen/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2025-2026/2026-3-omprovningar-inom-arbetsloshetsforsakringen.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2026:02",
+    "collection": "reports",
+    "title": "Arbetslöshetskassornas kontrollarbete 2025",
+    "identifier": "2026:02",
+    "issued": "2026-04-01",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2026/arbetsloshetskassornas-kontrollarbete-2025/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2025-2026/2026-2-arbetsloshetskassornas-kontrollarbete-2025.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2026:01",
+    "collection": "reports",
+    "title": "Arbetslöshetskassornas utredningar och beslut",
+    "identifier": "2026:01",
+    "issued": "2026-03-04",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2026/arbetsloshetskassornas-utredningar-och-beslut/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2025-2026/2026-1-arbetsloshetskassornas-utredningar-och-beslut.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2025:13",
+    "collection": "reports",
+    "title": "Arbetsförmedlingens arbete med platsanvisningar",
+    "identifier": "2025:13",
+    "issued": "2025-12-18",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2025/arbetsformedlingens-arbete-med-platsanvisningar/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2025-2026/2025-13-arbetsformedlingens-arbete-med-platsanvisningar-och-platsforslag.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2025:12",
+    "collection": "reports",
+    "title": "Är handlingsplanerna aktuella och vilka insatser och aktiviteter innehåller de?",
+    "identifier": "2025:12",
+    "issued": "2025-12-18",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2025/ar-handlingsplanerna-aktuella-och-vilka-insatser-och-aktiviteter-innehaller-de/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2025-2026/2025-12-ar-handlingsplanerna-aktuella-och-vilka-insatser-och-aktiviteter-innehaller-de.pdf"
+      },
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2025-2026/metodbilaga-till-rapport-2025-12-ar-handlingsplanerna-aktuella-och-vilka-insatser-och-aktiviteter-innehaller-de.pdf"
+      },
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2025-2026/tabellbilaga-till-rapport-2025-12-ar-handlingsplanerna-aktuella-och-vilka-insatser-och-aktiviteter-innehaller-de.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2025:11",
+    "collection": "reports",
+    "title": "A-kassornas jämställdhetsarbete",
+    "identifier": "2025:11",
+    "issued": "2025-12-04",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2025/a-kassornas-jamstalldhetsarbete/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2025-2026/2025-11-a-kassornas-jamstalldhetsarbete.pdf"
+      },
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2025-2026/kortrapport---a-kassornas-jamstalldhetsarbete.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2025:10",
+    "collection": "reports",
+    "title": "Arbetslöshetskassornas ekonomi 2024",
+    "identifier": "2025:10",
+    "issued": "2025-09-03",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2025/arbetsloshetskassornas-ekonomi-2024/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2025-2026/2025-10-arbetsloshetskassornas-ekonomi-2024.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2025:09",
+    "collection": "reports",
+    "title": "Arbetslöshetskassornas förberedelser inför ny försäkring",
+    "identifier": "2025:09",
+    "issued": "2025-06-09",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2025/arbetsloshetskassornas-forberedelser-infor-ny-forsakring/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2025-2026/2025_9_abetsloshetskassornas-forberedelser-infor-en-ny-arbetsloshetsforsakring.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2025:08",
+    "collection": "reports",
+    "title": "Granskning av Hotell- och restauranganställdas arbetslöshetskassa",
+    "identifier": "2025:08",
+    "issued": "2025-05-27",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2025/granskning-av-hotell--och-restauranganstalldas-arbetsloshetskassa/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2025-2026/2025-8-granskning-av-hotell--och-restauranganstalldas-arbetsloshetskassa.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2025:07",
+    "collection": "reports",
+    "title": "Orsaker till minskad sanktionsgrad hos arbetslöshetskassorna",
+    "identifier": "2025:07",
+    "issued": "2025-04-16",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2025/orsaker-till-minskad-sanktionsgrad-hos-arbetsloshetskassorna/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2025-2026/2025-7-orsaker-till-minskad-sanktionsgrad-hos-arbetsloshetskassorna.pdf"
+      },
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2025-2026/metodbilaga-till-rapport-2025-7-orsaker-till-minskad-sanktionsgrad-hos-arbetsloshetskassorna.pdf"
+      },
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2025-2026/tabellbilaga-till-rapport-2025-7-orsaker-till-minskad-sanktionsgrad-hos-arbetsloshetskassorna-.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2025:06",
+    "collection": "reports",
+    "title": "Försäkringskassans verkställande av Arbetsförmedlingens avstängningsbeslut",
+    "identifier": "2025:06",
+    "issued": "2025-04-03",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2025/forsakringskassans-verkstallande-av-arbetsformedlingens-avstangningsbeslut/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2025-2026/2025-6-forsakringskassans-verkstallande-av-arbetsformedlingens-avstangningsbeslut.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2025:05",
+    "collection": "reports",
+    "title": "Analys av arbetslöshetskassornas kontrollarbete och upptäckta felaktiga utbetalningar",
+    "identifier": "2025:05",
+    "issued": "2025-03-31",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2025/analys-av-arbetsloshetskassornas-kontrollarbete-och-upptackta-felaktiga-utbetalningar/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2025-2026/2025-5-analys-av-arbetsloshetskassornas-kontrollarbete-och-upptackta-felaktiga-utbetalningar.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2025:04",
+    "collection": "reports",
+    "title": "IAF:s granskningar av arbetslöshetskassorna 2019–2023",
+    "identifier": "2025:04",
+    "issued": "2025-03-11",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2025/iafs-granskningar-av-arbetsloshetskassorna-20192023/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2025-2026/iaf_s-granskningar-av-arbetsloshetskassorna-2019-20232.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2025:03",
+    "collection": "reports",
+    "title": "Gömda fel – Mörkertal för felaktiga utbetalningar från arbetslöshetsförsäkringen",
+    "identifier": "2025:03",
+    "issued": "2025-02-25",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2025/gomda-fel--morkertal-for-felaktiga-utbetalningar-fran-arbetsloshetsforsakringen/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2025-2026/2025-3-gomda-fel.pdf"
+      },
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2025-2026/metodbilaga-till-rapport-2025-3-gomda-fel.pdf"
+      },
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2025-2026/tabellbilaga-till-rapport-2025-3-gomda-fel.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2025:02",
+    "collection": "reports",
+    "title": "Orsaker till olika sanktionsgrader hos a-kassorna",
+    "identifier": "2025:02",
+    "issued": "2025-01-29",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2025/orsaker-till-olika-sanktionsgrader-hos-a-kassorna/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2025-2026/2025-2-orsaker-till-olika-sanktionsgrader-hos-a-kassorna.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2025:01",
+    "collection": "reports",
+    "title": "Arbetsförmedlingens kontroll inom etableringsersättningen",
+    "identifier": "2025:01",
+    "issued": "2025-01-14",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2025/arbetsformedlingens-kontroll-inom-etableringsersattningen/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2025-2026/2025-1-arbetsformedlingens-kontroll-inom-etableringsersattningen.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2024:12",
+    "collection": "reports",
+    "title": "Arbetsförmedlingens kontroll av arbetssökande hos leverantörer",
+    "identifier": "2024:12",
+    "issued": "2024-12-13",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2024/arbetsformedlingens-kontroll-av-arbetssokande-hos-leverantorer/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2023-2024/2024-12-arbetsformedlingens-kontroll-av-arbetssokande-hos-leverantorer.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2024:11",
+    "collection": "reports",
+    "title": "Arbetslöshetskassornas syn på utvecklingen och införandet av Våra sidor",
+    "identifier": "2024:11",
+    "issued": "2024-11-06",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2024/arbetsloshetskassornas-syn-pa-utvecklingen-och-inforandet-av-vara-sidor/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2023-2024/2024-11-arbetsloshetskassornas-syn-pa-utvecklingen-och-inforandet-av-vara-sidor.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2024:10",
+    "collection": "reports",
+    "title": "Arbetslöshetsförsäkringens täckningsgrad 2005-2024",
+    "identifier": "2024:10",
+    "issued": "2024-09-25",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2024/arbetsloshetsforsakringens-tackningsgrad-2005-2024/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2023-2024/2024-10-arbetsloshetsforsakringens-tackningsgrad-2005---2024.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2024:09",
+    "collection": "reports",
+    "title": "Registrerar a-kassorna uppgifter korrekt i sina system?",
+    "identifier": "2024:09",
+    "issued": "2024-09-18",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2024/registrerar-a-kassorna-uppgifter-korrekt-i-sina-system/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2023-2024/2024_9_registrerar-akassorna-uppgifter-korrekt-i-sina-system.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2024:08",
+    "collection": "reports",
+    "title": "Arbetslöshetskassornas ekonomi 2023",
+    "identifier": "2024:08",
+    "issued": "2024-08-14",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2024/arbetsloshetskassornas-ekonomi-2023/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2023-2024/2024-8-arbetsloshetskassornas-ekonomi-20232.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2024:07",
+    "collection": "reports",
+    "title": "Inställningen till bidragsbrott och kontroller i arbetslöshetsförsäkringen",
+    "identifier": "2024:07",
+    "issued": "2024-06-04",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2024/installningen-till-bidragsbrott-och-kontroller-i-arbetsloshetsforsakringen/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2023-2024/2024-7-installningen-till-bidragsbrott-och-kontroller-i-arbetsloshetsforsakringen.pdf"
+      },
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2023-2024/metodbilaga-till-rapport-2024-7-installningen-till-bidragsbrott-och-kontroller-i-arbetsloshetsforsakringen.pdf"
+      },
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2023-2024/tabellbilaga-till-rapport-2024-7-installningen-till-bidragsbrott-och-kontroller-i-arbetsloshetsforsakringen.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2024:06",
+    "collection": "reports",
+    "title": "Bidragsbrott inom arbetslöshetsförsäkringen",
+    "identifier": "2024:06",
+    "issued": "2024-04-10",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2024/bidragsbrott-inom-arbetsloshetsforsakringen/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2023-2024/2024-6-bidragsbrott-inom-arbetsloshetsforsakringen.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2024:05",
+    "collection": "reports",
+    "title": "Kontrollfunktionen i en tid av förändring på Arbetsförmedlingen",
+    "identifier": "2024:05",
+    "issued": "2024-03-26",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2024/kontrollfunktionen-i-en-tid-av-forandring-pa-arbetsformedlingen/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2023-2024/2024-5-kontrollfunktionen-i-en-tid-av-forandring-pa-arbetsformedlingen.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2024:04",
+    "collection": "reports",
+    "title": "Analys av arbetslöshetskassornas kontrollarbete",
+    "identifier": "2024:04",
+    "issued": "2024-03-21",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2024/analys-av-arbetsloshetskassornas-kontrollarbete/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2023-2024/2024-4-analys-av-arbetsloshetskassornas-kontrollarbete.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2024:03",
+    "collection": "reports",
+    "title": "Upptäckta felaktiga utbetalningar från arbetslöshetskassorna 2021–2023",
+    "identifier": "2024:03",
+    "issued": "2024-03-21",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2024/upptackta-felaktiga-utbetalningar-fran-arbetsloshetskassorna-20212023/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2023-2024/2024-3-upptackta-felaktiga-utbetalningar-fran-arbetsloshetskassorna-20212023.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2024:02",
+    "collection": "reports",
+    "title": "A-kassorna och Kronofogden",
+    "identifier": "2024:02",
+    "issued": "2024-03-19",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2024/a-kassorna-och-kronofogden/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2023-2024/2024-2-a-kassorna-och-kronofogden.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2024:01",
+    "collection": "reports",
+    "title": "Arbetsförmedlingens återkallanden av anvisningar till program",
+    "identifier": "2024:01",
+    "issued": "2024-01-31",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2024/arbetsformedlingens-aterkallanden-av-anvisningar-till-program/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2023-2024/2024-1-arbetsformedlingens-aterkallanden-av-anvisningar-till-program.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2023:16",
+    "collection": "reports",
+    "title": "Arbetsförmedlingens systemutvecklingsprocess för kontrollen av arbetssökande",
+    "identifier": "2023:16",
+    "issued": "2023-12-19",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2023/arbetsformedlingens-systemutvecklingsprocess-for-kontrollen-av-arbetssokande/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2023-2024/2023-16-arbetsformedlingens-systemutvecklingsprocess-for-kontrollen-av-arbetssokande.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2023:15",
+    "collection": "reports",
+    "title": "A-kassorna ur ett jämställdhetsperspektiv",
+    "identifier": "2023:15",
+    "issued": "2023-12-14",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2023/a-kassorna-ur-ett-jamstalldhetsperspektiv/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2023-2024/2023-15-a-kassorna-ur-ett-jamstalldhetsperspektiv.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2023:14",
+    "collection": "reports",
+    "title": "Arbetslöshetskassornas arbete med intern styrning och kontroll",
+    "identifier": "2023:14",
+    "issued": "2023-11-29",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2023/arbetsloshetskassornas-arbete-med-intern-styrning-och-kontroll/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2023-2024/2023-14-arbetsloshetskassornas-arbete-med-intern-styrning-och-kontroll.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2023:13",
+    "collection": "reports",
+    "title": "Arbetsförmedlingens hantering av avvikelserapporter vid enheterna Granskning och kontroll",
+    "identifier": "2023:13",
+    "issued": "2023-10-04",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2023/arbetsformedlingens-hantering-av-avvikelserapporter-vid-enheterna-granskning-och-kontroll/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2023-2024/2023-13-arbetsformedlingens-hantering-av-avvikelserapporter-vid-enheterna-granskning-och-kontroll.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2023:12",
+    "collection": "reports",
+    "title": "Arbetsförmedlarens roll i kontrollen av arbetssökande",
+    "identifier": "2023:12",
+    "issued": "2023-09-21",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2023/arbetsformedlarens-roll-i-kontrollen-av-arbetssokande/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2023-2024/2023-12-arbetsformedlarens-roll-i-kontrollen-av-arbetssokande.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2023:11",
+    "collection": "reports",
+    "title": "Arbetslöshetskassornas ekonomi 2022",
+    "identifier": "2023:11",
+    "issued": "2023-08-29",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2023/arbetsloshetskassornas-ekonomi-2022/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2023-2024/2023-11-arbetsloshetskassornas-ekonomi-2022.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2023:10",
+    "collection": "reports",
+    "title": "Likabehandling i kontrollfunktionen",
+    "identifier": "2023:10",
+    "issued": "2023-06-15",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2023/likabehandling-i-kontrollfunktionen/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2023-2024/2023-10-likabehandling-i-kontrollfunktionen.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2023:09",
+    "collection": "reports",
+    "title": "Underrättelser, sanktioner och verkställanden 2022",
+    "identifier": "2023:09",
+    "issued": "2023-06-14",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2023/underrattelser-sanktioner-och-verkstallanden-2022/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2023-2024/2023-9-underrattelser-sanktioner-och-verkstallanden-2022-reviderad-2023-09-22.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2023:08",
+    "collection": "reports",
+    "title": "Orsaker till och effekter av långa handläggningstider för underrättelser",
+    "identifier": "2023:08",
+    "issued": "2023-06-13",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2023/orsaker-till-och-effekter-av-langa-handlaggningstider-for-underrattelser/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2023-2024/2023-8-orsaker-till-och-effekter-av-langa-handlaggningstider-for-underrattelser.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2023:07",
+    "collection": "reports",
+    "title": "Arbetslöshetskassornas robusthet för samhällsstörningar, kris och höjd beredskap",
+    "identifier": "2023:07",
+    "issued": "2023-05-31",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2023/arbetsloshetskassornas-robusthet-for-samhallsstorningar-kris-och-hojd-beredskap/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2023-2024/2023-7-arbetsloshetskassornas-robusthet-for-samhallsstorningar-kris-och-hojd-beredskap.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2023:05",
+    "collection": "reports",
+    "title": "Granskning av Pappersindustriarbetarnas arbetslöshetskassa",
+    "identifier": "2023:05",
+    "issued": "2023-05-17",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2023/granskning-av-pappersindustriarbetarnas-arbetsloshetskassa/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2023-2024/2023-5-granskning-av-pappersindustriarbetarnas-arbetsloshetskassa.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2023:06",
+    "collection": "reports",
+    "title": "Granskning av Arbetslöshetskassan Vision",
+    "identifier": "2023:06",
+    "issued": "2023-05-17",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2023/granskning-av-arbetsloshetskassan-vision/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2023-2024/2023-6-granskning-av-arbetsloshetskassan-vision.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2023:04",
+    "collection": "reports",
+    "title": "Anmäld som arbetssökande hos Arbetsförmedlingen?",
+    "identifier": "2023:04",
+    "issued": "2023-04-03",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2023/anmald-som-arbetssokande-hos-arbetsformedlingen/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2023-2024/2023-4-anmald-som-arbetssokande-hos-arbetsformedlingen.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2023:03",
+    "collection": "reports",
+    "title": "Felaktiga utbetalningar från arbetslöshetskassorna 2020–2022",
+    "identifier": "2023:03",
+    "issued": "2023-03-31",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2023/felaktiga-utbetalningar-fran-arbetsloshetskassorna-20202022/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2023-2024/2023-3-upptackta-felaktiga-utbetalningar-fran-arbetsloshetskassorna-20202022.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2023:02",
+    "collection": "reports",
+    "title": "Hur arbetar Arbetsförmedlingen med geografiskt och yrkesmässigt sökområde?",
+    "identifier": "2023:02",
+    "issued": "2023-03-10",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2023/hur-arbetar-arbetsformedlingen-med-geografiskt-och-yrkesmassigt-sokomrade/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2023-2024/2023-2-hur-arbetar-arbetsformedlingen-med-geografiskt-och-yrkesmassigt-sokomrade.pdf"
+      },
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2023-2024/statistikens-framstallning---bilaga-till-rapport-2023-2-hur-arbetar-arbetsformedlingen-med-geografiskt-och-yrkesmassigt-sokomrade.pdf"
+      },
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2023-2024/kvalitetsdeklaration---bilaga-till-rapport-2023-2-hur-arbetar-arbetsformedlingen-med-geografiskt-och-yrkesmassigt-sokomrade.pdf.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2023:01",
+    "collection": "reports",
+    "title": "Fördelning av bidrag för att stärka kontrollarbetet och motverka felaktiga utbetalningar och fusk inom arbetslöshetsförsäkringen",
+    "identifier": "2023:01",
+    "issued": "2023-01-11",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2023/fordelning-av-bidrag-for-att-starka-kontrollarbetet-och-motverka-felaktiga-utbetalningar-och-fusk-inom-arbetsloshetsforsakringen/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2023-2024/2023-1-fordelning-av-bidrag-for-att-starka-kontrollarbetet-och-motverka-felaktiga-utbetalningar-och-fusk-inom-arbetsloshetsforsakringen.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2022:14",
+    "collection": "reports",
+    "title": "Försäkringskassans avstängningsutredningar",
+    "identifier": "2022:14",
+    "issued": "2022-12-14",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2022/forsakringskassans-avstangningsutredningar/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2021-2022/2022-14-forsakringskassans-avstangningsutredningar.pdf"
+      },
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2021-2022/samtliga-resultat-av-arendegranskningen---bilaga-till-rapport-2022-14.pdf"
+      },
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2021-2022/statistikens-framstallning---bilaga-till-rapport-2022-14.pdf"
+      },
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2021-2022/kvalitetsdeklaration---bilaga-till-rapport-2022-14.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2022:13",
+    "collection": "reports",
+    "title": "Felaktiga utbetalningar i arbetslöshetsförsäkringen 2021",
+    "identifier": "2022:13",
+    "issued": "2022-11-30",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2022/felaktiga-utbetalningar-i-arbetsloshetsforsakringen-2021/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2021-2022/2022-13-felaktiga-utbetalningar-i-arbetsloshetsforsakringen-2021.pdf"
+      },
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2021-2022/statistikens-framstallning-bilaga-till-rapport-2022-13.pdf"
+      },
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2021-2022/kvalitetsdeklaration-bilaga-till-rapport-2022-13.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2022:12",
+    "collection": "reports",
+    "title": "Arbetslöshetskassornas återkrav av arbetslöshetsersättning",
+    "identifier": "2022:12",
+    "issued": "2022-11-01",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2022/arbetsloshetskassornas-aterkrav-av-arbetsloshetsersattning/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2021-2022/2022-12-arbetsloshetskassornas-aterkrav-av-arbetsloshetsersattning.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2022:11",
+    "collection": "reports",
+    "title": "Analys av arbetslöshetskassornas kontrollarbete",
+    "identifier": "2022:11",
+    "issued": "2022-10-14",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2022/analys-av-arbetsloshetskassornas-kontrollarbete2/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2021-2022/2022-11-analys-av-arbetsloshetskassornas-kontrollarbete.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2022:10",
+    "collection": "reports",
+    "title": "Arbetsförmedlingens arbete med handlingsplaner och aktivitetsrapporter 2021 och 2022",
+    "identifier": "2022:10",
+    "issued": "2022-10-05",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2022/arbetsformedlingens-arbete-med-handlingsplaner-och-aktivitetsrapporter-2021-och-2022/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2021-2022/2022-10-arbetsformedlingens-arbete-med-handlingsplaner-och-aktivitetsrapporter-2021-och-2022.pdf"
+      },
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2021-2022/kvalitetsdeklaration-bilaga-till-rapport-2022-10.pdf"
+      },
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2021-2022/samtliga-resultat-av-arendegranskningen-bilaga-till-rapport-2022-10.pdf"
+      },
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2021-2022/statistikens-framstallning-bilaga-till-rapport-2022-10.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2022:09",
+    "collection": "reports",
+    "title": "Granskning av Akademikernas arbetslöshetskassa",
+    "identifier": "2022:09",
+    "issued": "2022-09-14",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2022/granskning-av-akademikernas-arbetsloshetskassa/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2021-2022/2022-9-granskning-av-akademikernas-arbetsloshetskassa.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2022:08",
+    "collection": "reports",
+    "title": "Arbetslöshetskassornas ekonomi 2021",
+    "identifier": "2022:08",
+    "issued": "2022-08-22",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2022/arbetsloshetskassornas-ekonomi-2021/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2021-2022/2022-8-arbetsloshetskassornas-ekonomi-2021.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2022:07",
+    "collection": "reports",
+    "title": "Underrättelser, sanktioner och verkställanden 2021",
+    "identifier": "2022:07",
+    "issued": "2022-06-07",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2022/underrattelser-sanktioner-och-verkstallanden-2021/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2021-2022/2022-7-underrattelser-sanktioner-och-verkstallanden-2021-reviderad-2023-09-22.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2022:06",
+    "collection": "reports",
+    "title": "Granskning av Småföretagarnas arbetslöshetskassa",
+    "identifier": "2022:06",
+    "issued": "2022-05-24",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2022/granskning-av-smaforetagarnas-arbetsloshetskassa/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2021-2022/2022-6-granskning-av-smaforetagarnas-arbetsloshetskassa.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2022:05",
+    "collection": "reports",
+    "title": "Kontrollarbetets utveckling i en Arbetsförmedling i förändring",
+    "identifier": "2022:05",
+    "issued": "2022-04-12",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2022/kontrollarbetets-utveckling-i-en-arbetsformedling-i-forandring/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2021-2022/2022-5-kontrollarbetets-utveckling-i-en-arbetsformedling-i-forandring.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2022:04",
+    "collection": "reports",
+    "title": "Felaktiga utbetalningar från arbetslöshetskassorna 2021 och 2020",
+    "identifier": "2022:04",
+    "issued": "2022-03-28",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2022/felaktiga-utbetalningar-fran-arbetsloshetskassorna-2021-och-2020/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2021-2022/2022-4-felaktiga-utbetalningar-fran-arbetsloshetskassorna-2021-och-2020.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2022:03",
+    "collection": "reports",
+    "title": "Analys av arbetslöshetskassornas kontrollarbete",
+    "identifier": "2022:03",
+    "issued": "2022-03-23",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2022/analys-av-arbetsloshetskassornas-kontrollarbete/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2021-2022/2022-3-analys-av-arbetsloshetskassornas-kontrollarbete.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2022:02",
+    "collection": "reports",
+    "title": "Konsekvenser av de tillfälliga regeländringarna i arbetslöshetsförsäkringen",
+    "identifier": "2022:02",
+    "issued": "2022-02-02",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2022/konsekvenser-av-de-tillfalliga-regelandringarna-i-arbetsloshetsforsakringen/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2021-2022/2022-2-konsekvenser-av-de-tillfalliga-regelandringarna-i-arbetsloshetsforsakringen.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2022:01",
+    "collection": "reports",
+    "title": "Fördelning av bidrag för att stärka kontrollarbetet och motverka felaktiga utbetalningar och fusk inom arbetslöshetsförsäkringen 2022",
+    "identifier": "2022:01",
+    "issued": "2022-01-14",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2022/fordelning-av-bidrag-for-att-starka-kontrollarbetet-och-motverka-felaktiga-utbetalningar-och-fusk-inom-arbetsloshetsforsakringen-2022/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2021-2022/2022-1-fordelning-av-bidrag-for-att-starka-kontrollarbetet-och-motverka-felaktiga-utbetalningar-och-fusk-inom-arbetsloshetsforsakringen-2022.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2021:18",
+    "collection": "reports",
+    "title": "Kommunala arbetsmarknadsanställningar - Hur påverkar de arbetslöshetsförsäkringen?",
+    "identifier": "2021:18",
+    "issued": "2021-12-16",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2021/kommunala-arbetsmarknadsanstallningar---hur-paverkar-de-arbetsloshetsforsakringen/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2021-2022/2021-18-kommunala-arbetsmarknadsanstallningar.pdf"
+      },
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2021-2022/statistikens-framstallning---bilaga-till-rapport-2021-18.pdf"
+      },
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2021-2022/kvalitetsdeklaration---bilaga-till-rapport-2021-18.pdf"
+      },
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2021-2022/samtliga-resultat-av-enkatundersokningen---bilaga-till-rapport-2021-18.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2021:17",
+    "collection": "reports",
+    "title": "Deltidsbegränsningen i arbetslöshetsförsäkringen",
+    "identifier": "2021:17",
+    "issued": "2021-12-08",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2021/deltidsbegransningen-i-arbetsloshetsforsakringen/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2021-2022/2021-17-deltidsbegransningen-i-arbetsloshetsforsakringen.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2021:16",
+    "collection": "reports",
+    "title": "Analys och utvärdering av arbetslöshetskassornas handläggningstider 2020",
+    "identifier": "2021:16",
+    "issued": "2021-11-23",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2021/analys-och-utvardering-av-arbetsloshetskassornas-handlaggningstider-2020/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2021-2022/2021-16-analys-och-utvardering-av-arbetsloshetskassornas-handlaggningstider-2020.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2021:15",
+    "collection": "reports",
+    "title": "Enheten Ersättningsprövnings handläggning och handläggningstider",
+    "identifier": "2021:15",
+    "issued": "2021-11-18",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2021/enheten-ersattningsprovnings-handlaggning-och-handlaggningstider/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2021-2022/2021-15-enheten-ersattningsprovnings-handlaggning-och-handlaggningstider.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2021:14",
+    "collection": "reports",
+    "title": "Hur många underrättelser låter Arbetsförmedlingen bli att skicka?",
+    "identifier": "2021:14",
+    "issued": "2021-11-09",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2021/hur-manga-underrattelser-later-arbetsformedlingen-bli-att-skicka/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2021-2022/2021-14-hur-manga-underrattelser-later-arbetsformedlingen-bli-att-skicka.pdf"
+      },
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2021-2022/statistikens-framstallning---bilaga-till-rapport-2021-14.pdf"
+      },
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2021-2022/kvalitetsdeklaration---bilaga-till-rapport-2021-14.pdf"
+      },
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2021-2022/samtliga-resultat-av-enkatundersokningen---bilaga-till-rapport-2021-14.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2021:13",
+    "collection": "reports",
+    "title": "Självserviceflödet - Har Arbetsförmedlingen skapat förutsättningar för en väl fungerande kontroll?",
+    "identifier": "2021:13",
+    "issued": "2021-10-26",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2021/sjalvserviceflodet/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2021-2022/2021_13_sjalvserviceflodet.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2021:12",
+    "collection": "reports",
+    "title": "Fungerar Arbetsförmedlingens kontroll av aktivitetsrapporter?",
+    "identifier": "2021:12",
+    "issued": "2021-10-12",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2021/fungerar-arbetsformedlingens-kontroll-av-aktivitetsrapporter/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2021-2022/2021-12-fungerar-arbetsformedlingens-kontroll-av-aktivitetsrapporter.pdf"
+      },
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2021-2022/statistikens-framstallning---bilaga-till-rapport-2021-12.pdf"
+      },
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2021-2022/kvalitetsdeklaration--bilaga-till-rapport-2021-12.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2021:11",
+    "collection": "reports",
+    "title": "Övergången mellan arbetslöshetsersättning och aktivitetsstöd",
+    "identifier": "2021:11",
+    "issued": "2021-09-30",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2021/overgangen-mellan-arbetsloshetsersattning-och-aktivitetsstod/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2021-2022/2021-11-overgangen-mellan-arbetsloshetsersattning-och-aktivitetsstod.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2021:09",
+    "collection": "reports",
+    "title": "Identifierade risker för felaktiga utbetalningar och bidragsbrott inom arbetslöshetsförsäkringen",
+    "identifier": "2021:09",
+    "issued": "2021-09-24",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2021/identifierade-risker-for-felaktiga-utbetalningar-och-bidragsbrott-inom-arbetsloshetsforsakringen/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2021-2022/2021-9-identifierade-risker-for-felaktiga-utbetalningar-och-bidragsbrott-inom-arbetsloshetsforsakringen2.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2021:10",
+    "collection": "reports",
+    "title": "Handlingsplan för att motverka felaktiga utbetalningar",
+    "identifier": "2021:10",
+    "issued": "2021-09-24",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2021/handlingsplan-for-att-motverka-felaktiga-utbetalningar/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2021-2022/2021-10-handlingsplan-for-att-motverka-felaktiga-utbetalningar.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2021:08",
+    "collection": "reports",
+    "title": "Arbetslöshetskassornas årsredovisning och ekonomi 2020",
+    "identifier": "2021:08",
+    "issued": "2021-09-20",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2021/arbetsloshetskassornas-arsredovisning-och-ekonomi-2020/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2021-2022/arbetsloshetskassornas-arsredovisningar-och-ekonomi-2020.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2021:07",
+    "collection": "reports",
+    "title": "Arbetsförmedlingens arbete med arbetssökandes handlingsplaner och aktivitetsrapporter 2020 och 2021",
+    "identifier": "2021:07",
+    "issued": "2021-09-07",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2021/arbetsformedlingens-arbete-med-arbetssokandes-handlingsplaner-och-aktivitetsrapporter-2020-och-2021/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2021-2022/2021-7-arbetsformedlingens-arbete-med-handlingsplaner-och-aktivitetsrapporter-2020-och-2021.pdf"
+      },
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2021-2022/kvalitetsdeklaration---bilaga-till-rapport-2021-7-arbetsformedlingens-arbete-med-handlingsplaner-och-aktivitetsrapporter-2020-och-2021.pdf"
+      },
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2021-2022/samtliga-resultat-av-arendegranskningen---bilaga-till-rapport-2021-7-arbetsformedlingens-arbete-med-handlingsplaner-och-aktivitetsrapporter-2020-och-2021.pdf"
+      },
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2021-2022/statistikens-framstallning---bilaga-till-rapport-2021-7-arbetsformedlingens-arbete-med-handlingsplaner-och-aktivitetsrapporter-2020-och-2021.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2021:06",
+    "collection": "reports",
+    "title": "Fördelning av bidrag för att stärka kontrollarbetet",
+    "identifier": "2021:06",
+    "issued": "2021-08-30",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2021/fordelning-av-bidrag-for-att-starka-kontrollarbetet/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2021-2022/2021-6-fordelning-av-bidrag-for-att-starka-kontrollarbetet-och-motverka-felaktiga-utbetalningar-och-fusk-inom-arbetsloshetsforsakringen.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2021:05",
+    "collection": "reports",
+    "title": "Underrättelser, sanktioner och verkställanden 2020",
+    "identifier": "2021:05",
+    "issued": "2021-06-30",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2021/underrattelser-sanktioner-och-verkstallanden-2020/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2021-2022/2021-5-underrattelser-sanktioner-och-verkstallanden-2020.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2021:04",
+    "collection": "reports",
+    "title": "Underlag för bidrag till små arbetslöshetskassor",
+    "identifier": "2021:04",
+    "issued": "2021-06-24",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2021/underlag-for-bidrag-till-sma-arbetsloshetskassor/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2021-2022/2021-4-underlag-for-bidrag-till-sma-arbetsloshetskassor.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2021:03",
+    "collection": "reports",
+    "title": "Implementering av Kundval Rusta och matcha - Säkerställer Arbetsförmedlingen kontrollfunktionen?",
+    "identifier": "2021:03",
+    "issued": "2021-03-17",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2021/implementering-av-kundval-rusta-och-matcha/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2021-2022/2021-3-implementering-av-kundval-rusta-och-matcha.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2021:02",
+    "collection": "reports",
+    "title": "Granskning av STs arbetslöshetskassa",
+    "identifier": "2021:02",
+    "issued": "2021-02-02",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2021/granskning-av-sts-arbetsloshetskassa/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2021-2022/2021-2-granskning-av-sts-arbetsloshetskassa.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2021:01",
+    "collection": "reports",
+    "title": "Arbetslöshetskassornas samverkan",
+    "identifier": "2021:01",
+    "issued": "2021-01-25",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2021/arbetsloshetskassornas-samverkan/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2021-2022/2021-1-arbetsloshetskassornas-samverkan2.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2020:16",
+    "collection": "reports",
+    "title": "Underrättelser och sanktioner 2019",
+    "identifier": "2020:16",
+    "issued": "2020-12-16",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2020/underrattelser-och-sanktioner-2019/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2019-2020/2020-16-underrattelser-och-sanktioner-inom-arbetsloshetsforsakringen-aktivitetsstodet-och-etableringsersattningen.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2020:15",
+    "collection": "reports",
+    "title": "Arbetsförmedlingens arbete med handlingsplaner och aktivitetsrapporter 2019 och 2020",
+    "identifier": "2020:15",
+    "issued": "2020-12-16",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2020/arbetsformedlingens-arbete-med-handlingsplaner-och-aktivitetsrapporter-2019-och-2020/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2019-2020/2020-15-arbetsformedlingens-arbete-med-handlingsplaner-och-aktivitetsrapporter-2019-och-2020.pdf"
+      },
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2019-2020/bilaga-2-konfidensintervall-till-rapport-2020-15.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2020:14",
+    "collection": "reports",
+    "title": "Arbetslöshetskassornas årsredovisningar 2019",
+    "identifier": "2020:14",
+    "issued": "2020-12-10",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2020/arbetsloshetskassornas-arsredovisningar-2019/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2019-2020/2020-14-arbetsloshetskassornas-arsredovisningar-20192.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2020:13",
+    "collection": "reports",
+    "title": "Arbetslöshetskassan Alfas roll som kompletterande arbetslöshetskassa – Förutsättningar och styrning",
+    "identifier": "2020:13",
+    "issued": "2020-11-25",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2020/arbetsloshetskassan-alfas-roll-som-kompletterande-arbetsloshetskassa--forutsattningar-och-styrning/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2019-2020/2020-13-arbetsloshetskassan-alfas-roll-som-kompletterande-arbetsloshetskassa.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2020:12",
+    "collection": "reports",
+    "title": "Arbetsförmedlingens automatiska beslut om sanktioner",
+    "identifier": "2020:12",
+    "issued": "2020-06-30",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2020/arbetsformedlingens-automatiska-beslut-om-sanktioner/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2019-2020/2020-12-arbetsformedlingens-automatiska-beslut-om-sanktioner.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2020:11",
+    "collection": "reports",
+    "title": "Granskning av Arbetslöshetskassan Alfa",
+    "identifier": "2020:11",
+    "issued": "2020-06-29",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2020/granskning-av-arbetsloshetskassan-alfa/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2019-2020/2020-11-granskning-av-arbetsloshetskassan-alfa.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2020:10",
+    "collection": "reports",
+    "title": "På väg till arbete",
+    "identifier": "2020:10",
+    "issued": "2020-06-25",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2020/pa-vag-till-arbete/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2019-2020/2020-10-pa-vag-till-arbete.pdf"
+      },
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2019-2020/metodbeskrivning-till-magasinet-pa-vag-till-arbete.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2020:09",
+    "collection": "reports",
+    "title": "Bristyrken och arbetslöshet",
+    "identifier": "2020:09",
+    "issued": "2020-06-16",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2020/bristyrken-och-arbetsloshet/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2019-2020/2020-9-bristyrken-och-arbetsloshet.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2020:08",
+    "collection": "reports",
+    "title": "Arbetsförmedlingens centralisering av kontrollarbetet",
+    "identifier": "2020:08",
+    "issued": "2020-06-10",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2020/arbetsformedlingens-centralisering-av-kontrollarbetet/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2019-2020/2020-8-arbetsformedlingens-centralisering-av-kontrollarbetet.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2020:07",
+    "collection": "reports",
+    "title": "Förslag till fördelning av tillfälligt bidrag till arbetslöshetskassorna",
+    "identifier": "2020:07",
+    "issued": "2020-06-04",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2020/forslag-till-fordelning-av-tillfalligt-bidrag-till-arbetsloshetskassorna/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2019-2020/2020-7-forslag-till-fordelning-av-tillfalligt-bidrag-till-arbetsloshetskassorna.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2020:06",
+    "collection": "reports",
+    "title": "Arbetslöshetskassornas verksamhetsområden",
+    "identifier": "2020:06",
+    "issued": "2020-06-02",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2020/arbetsloshetskassornas-verksamhetsomraden/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2019-2020/2020-6-arbetsloshetskassornas-verksamhetsomraden.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2020:05",
+    "collection": "reports",
+    "title": "Granskning av Journalisternas arbetslöshetskassa",
+    "identifier": "2020:05",
+    "issued": "2020-05-26",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2020/granskning-av-journalisternas-arbetsloshetskassa/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2019-2020/2020-5-granskning-av-journalisternas-arbetsloshetskassa.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2020:04",
+    "collection": "reports",
+    "title": "Underlag för bidrag till små arbetslöshetskassor",
+    "identifier": "2020:04",
+    "issued": "2020-05-25",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2020/underlag-for-bidrag-till-arbetsloshetskassor/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2019-2020/2020-4-underlag-for-bidrag-till-arbetsloshetskassor.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2020:03",
+    "collection": "reports",
+    "title": "Den nya arbetsmarknaden - utmaningar för dagens arbetslöshetsförsäkring",
+    "identifier": "2020:03",
+    "issued": "2020-05-19",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2020/den-nya-arbetsmarknaden---utmaningar-for-dagens-arbetsloshetsforsakring/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2019-2020/2020-3-den-nya-arbetsmarknaden.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2020:02",
+    "collection": "reports",
+    "title": "Arbetslöshetskassornas avskrivning av återkrav",
+    "identifier": "2020:02",
+    "issued": "2020-04-23",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2020/arbetsloshetskassornas-avskrivning-av-aterkrav/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2019-2020/2020-2-arbetsloshetskassornas-avskrivning-av-aterkrav.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2020:01",
+    "collection": "reports",
+    "title": "Utbildningsplikten inom etableringsprogrammet",
+    "identifier": "2020:01",
+    "issued": "2020-03-18",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2020/utbildningsplikten-inom-etableringsprogrammet/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2019-2020/2020-1-utbildningsplikten-inom-etableringsprogrammet.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2019:14",
+    "collection": "reports",
+    "title": "Granskning av arbetslöshetskassornas årsredovisningar för 2018",
+    "identifier": "2019:14",
+    "issued": "2019-12-11",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2019/granskning-av-arbetsloshetskassornas-arsredovisningar-for-2018/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2019-2020/2019-14-granskning-av-arbetsloshetskassornas-arsredovisningar-for-2018.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2019:13",
+    "collection": "reports",
+    "title": "Återkallande av anvisning till arbetsmarknadspolitiska program",
+    "identifier": "2019:13",
+    "issued": "2019-11-25",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2019/aterkallande-av-anvisning-till-arbetsmarknadspolitiska-program/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2019-2020/2019-13-aterkallande-av-anvisning-till-arbetsmarknadspolitiska-program.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2019:12",
+    "collection": "reports",
+    "title": "Arbetslöshetsersättning jämsides med studier",
+    "identifier": "2019:12",
+    "issued": "2019-11-12",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2019/arbetsloshetsersattning-jamsides-med-studier/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2019-2020/2019-12-arbetsloshetsersattning-jamsides-med-studier.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2019:11",
+    "collection": "reports",
+    "title": "Arbetsförmedlingens kontroll av deltidsarbetslösas sökaktivitet",
+    "identifier": "2019:11",
+    "issued": "2019-11-05",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2019/arbetsformedlingens-kontroll-av-deltidsarbetslosas-sokaktivitet/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2019-2020/2019-11-arbetsformedlingens-kontroll-av-deltidsarbetslosas-sokaktivitet.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2019:10",
+    "collection": "reports",
+    "title": "Sanktioner inom etableringsersättningen",
+    "identifier": "2019:10",
+    "issued": "2019-09-12",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2019/sanktioner-inom-etableringsersattningen/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2019-2020/2019-10-sanktioner-inom-etableringsersattningen2.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2019:09",
+    "collection": "reports",
+    "title": "Arbetslöshetskassornas eget kapital och finansiella placeringar",
+    "identifier": "2019:09",
+    "issued": "2019-09-05",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2019/arbetsloshetskassornas-eget-kapital-och-finansiella-placeringar/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2019-2020/2019-9-arbetsloshetskassornas-eget-kapital-och-finansiella-placeringar.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2019:08",
+    "collection": "reports",
+    "title": "IAF:s granskningar av arbetslöshetsförsäkringen 2016-2018",
+    "identifier": "2019:08",
+    "issued": "2019-07-03",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2019/iafs-granskningar-av-arbetsloshetsforsakringen-2016-2018/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2019-2020/2019-8-iafs-granskningar-av-arbetsloshetsforsakringen-2016-2018.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2019:07",
+    "collection": "reports",
+    "title": "Kan sanktion tilldelas för dag då man inte sökt arbetslöshetsersättning?",
+    "identifier": "2019:07",
+    "issued": "2019-07-01",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2019/kan-sanktion-tilldelas-for-dag-da-man-inte-sokt-arbetsloshetsersattning/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2019-2020/2019-7-kan-sanktion-tilldelas-for-dag-da-man-inte-sokt-arbetsloshetsersattning.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2019:06",
+    "collection": "reports",
+    "title": "Underlag för bidrag till arbetslöshetskassor",
+    "identifier": "2019:06",
+    "issued": "2019-06-03",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2019/underlag-for-bidrag-till-arbetsloshetskassor/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2019-2020/2019-6-underlag-for-bidrag-till-arbetsloshetskassor.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2019:04",
+    "collection": "reports",
+    "title": "Granskning av Skogs- och lantbrukstjänstemännens arbetslöshetskassa",
+    "identifier": "2019:04",
+    "issued": "2019-04-15",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2019/granskning-av-skogs--och-lantbrukstjanstemannens-arbetsloshetskassa/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2019-2020/2019-4-granskning-av-skogs-och-lantbrukstjanstemannens-arbetsloshetskassa.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2019:05",
+    "collection": "reports",
+    "title": "Lika i sak – lika för alla?",
+    "identifier": "2019:05",
+    "issued": "2019-04-15",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2019/lika-i-sak---lika-for-alla/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2019-2020/2019-5-lika-i-sak-lika-for-alla.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2019:03",
+    "collection": "reports",
+    "title": "Statsbidragshanteringen inom arbetslöshetsförsäkringen",
+    "identifier": "2019:03",
+    "issued": "2019-04-12",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2019/statsbidragshanteringen-inom-arbetsloshetsforsakringen/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2019-2020/2019-3-statsbidragshanteringen-inom-arbetsloshetsforsakringen.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2019:02",
+    "collection": "reports",
+    "title": "Sammanläggning av underrättelser på arbetslöshetskassorna",
+    "identifier": "2019:02",
+    "issued": "2019-03-27",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2019/sammanlaggning-av-underrattelser-pa-arbetsloshetskassorna/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2019-2020/2019-2-sammanlaggning-av-underrattelser-pa-arbetsloshetskassorna.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2019:01",
+    "collection": "reports",
+    "title": "Felaktiga utbetalningar i arbetslöshetsförsäkringen",
+    "identifier": "2019:01",
+    "issued": "2019-03-19",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2019/felutbetalningar-i-arbetsloshetsforsakringen/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2019-2020/2019-1-felaktiga-utbetalningar-i-arbetsloshetsforsakringen.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2018:15",
+    "collection": "reports",
+    "title": "Arbetsförmedlingens kontrollarbete",
+    "identifier": "2018:15",
+    "issued": "2018-10-30",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2018/arbetsformedlingens-kontrollarbete/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2017-2018/2018-15-arbetsformedlingens-kontrollarbete.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2018:14",
+    "collection": "reports",
+    "title": "Kompletterande aktörer och Arbetsförmedlingens kontrollfunktion",
+    "identifier": "2018:14",
+    "issued": "2018-10-23",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2018/kompletterande-aktorer-och-arbetsformedlingens-kontrollfunktion/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2017-2018/2018-14-kompletterande-aktorer-och-arbetsformedlingens-kontrollarbete.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2018:13",
+    "collection": "reports",
+    "title": "Är arbetssökandes handlingsplaner uppdaterade och aktuella?",
+    "identifier": "2018:13",
+    "issued": "2018-10-16",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2018/ar-arbetssokandes-handlingsplaner-uppdaterade-och-aktuella/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2017-2018/2018-13-ar-arbetssokandes-handlingsplaner-uppdaterade-och-aktuella.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2018:12",
+    "collection": "reports",
+    "title": "Granskning av arbetslöshetskassornas årsredovisningar 2017",
+    "identifier": "2018:12",
+    "issued": "2018-10-09",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2018/granskning-av-arbetsloshetskassornas-arsredovisningar-2017/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2017-2018/2018-12-granskning-av-arbetsloshetskassornas-arsredovisningar-2017.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2018:11",
+    "collection": "reports",
+    "title": "Arbetsförmedlingens stöd till arbetssökande som inte använder digitala tjänster",
+    "identifier": "2018:11",
+    "issued": "2018-09-26",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2018/arbetsformedlingens-stod-till-arbetssokande-som-inte-anvander-digitala-tjanster/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2017-2018/2018-11-arbetsformedlingens-stod-till-arbetssokande-som-inte-anvander-digitala-tjanster.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2018:09",
+    "collection": "reports",
+    "title": "Granskning av IF Metalls arbetslöshetskassa",
+    "identifier": "2018:09",
+    "issued": "2018-06-20",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2018/granskning-av-if-metalls-arbetsloshetskassa/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2017-2018/2018-9-granskning-av-if-metallsarbetsloshetskassa.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2018:10",
+    "collection": "reports",
+    "title": "Hur många underrättelser låter arbetsförmedlarna bli att lämna?",
+    "identifier": "2018:10",
+    "issued": "2018-06-27",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2018/hur-manga-underrattelser-later-arbetsformedlarna-bli-att-lamna/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2017-2018/2018-10-hur-manga-underrattelser-later-arbetsformedlarna-bli-att-lamna.pdf"
+      },
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2017-2018/bilaga-2018-10-hur-manga-underrattelser-later-arbetsformedlarna-bli.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2018:08",
+    "collection": "reports",
+    "title": "Implementering av regeländringarna inom etableringsersättningen",
+    "identifier": "2018:08",
+    "issued": "2018-06-20",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2018/implementering-av-regelandringarna-inom-etableringsersattningen/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2017-2018/2018-8-implementering-av-regelandringarna-inom-etableringsersattningen.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2018:07",
+    "collection": "reports",
+    "title": "Arbetslöshetskassornas arbete med intern styrning och kontroll",
+    "identifier": "2018:07",
+    "issued": "2018-06-19",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2018/arbetsloshetskassornas-arbete-med-intern-styrning-och-kontroll/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2017-2018/2018-7-a-kassornas-arbete-med-intern-styrning-kontroll.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2018:06",
+    "collection": "reports",
+    "title": "Arbetslöshetskassornas styrelsearbete",
+    "identifier": "2018:06",
+    "issued": "2018-06-19",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2018/arbetsloshetskassornas-styrelsearbete/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2017-2018/2018-6-a-kassornas-styrelsearbete.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2018:05",
+    "collection": "reports",
+    "title": "Aktivitetsrapportering - till vilken nytta och för vem?",
+    "identifier": "2018:05",
+    "issued": "2018-06-12",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2018/aktivitetsrapportering---till-vilken-nytta-och-for-vem/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2017-2018/2018-5-aktivitetsrapportering-till-vilken-nytta-och-for-vem.pdf"
+      },
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2017-2018/bilaga-del-2-aktivitetsrapportering-till-vilken-nytta-och-for-vem.pdf"
+      },
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2017-2018/bilaga-del-3-aktivitetsrapportering-till-vilken-nytta-och-for-vem.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2018:04",
+    "collection": "reports",
+    "title": "Underlag för bidrag till arbetslöshetskassor",
+    "identifier": "2018:04",
+    "issued": "2018-05-21",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2018/underlag-for-bidrag-till-arbetsloshetskassor/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2017-2018/2018-4-underlag-for-bidrag-til-arbetsloshetskassor.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2018:03",
+    "collection": "reports",
+    "title": "Hantering av uteslutning och frånkännande",
+    "identifier": "2018:03",
+    "issued": "2018-05-17",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2018/hantering-av-uteslutning-och-frankannande/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2017-2018/2018-3-hantering-av-uteslutning-och-frankannande.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2018:02",
+    "collection": "reports",
+    "title": "Kopplingar mellan arbetslöshetskassor och närliggande organisation",
+    "identifier": "2018:02",
+    "issued": "2018-05-15",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2018/kopplingar-mellan-arbetsloshetskassor-och-narliggande-organisation/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2017-2018/2018-2-kopplingar-mellan-arbetsloshetskassor-och-narliggande-organisationer.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2018:01",
+    "collection": "reports",
+    "title": "Granskning av Kommunalarbetarnas arbetslöshetskassa",
+    "identifier": "2018:01",
+    "issued": "2018-04-19",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2018/granskning-av-kommunalarbetarnas-arbetsloshetskassa/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2017-2018/2018-1-granskning-av-kommunalarbetarnas-arbetsloshetskassa.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2017:16",
+    "collection": "reports",
+    "title": "Tillämpningen av regelverket för lämpligt arbete",
+    "identifier": "2017:16",
+    "issued": "2017-11-15",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2017/tillampningen-av-regelverket-for-lampligt-arbete/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2017-2018/2017-16-tillampningen-av-regelverket-for-lampligt-arbete.pdf"
+      },
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2017-2018/bilagor-2017-16-del2-granskningsmallar-intervjuguider.pdf"
+      },
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2017-2018/bilagor2017-16-del-3-skattade-andelar-konfidensintervall.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2017:15",
+    "collection": "reports",
+    "title": "Rätt registrering - logiska kontroller i ASTAT",
+    "identifier": "2017:15",
+    "issued": "2017-11-14",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2017/ratt-registrering---logiska-kontroller-i-astat/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2017-2018/2017-15-ratt-registrering-logiska-kontroller-i-astat.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2017:14",
+    "collection": "reports",
+    "title": "Granskning av arbetslöshetskassornas årsredovisningar 2016",
+    "identifier": "2017:14",
+    "issued": "2017-10-25",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2017/granskning-av-arbetsloshetskassornas-arsredovisningar-2016/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2017-2018/2017-14-granskning-av-arbetsloshetskassornas-arsredovisningar-2016.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2017:13",
+    "collection": "reports",
+    "title": "Arbetslöshetskassan Alfa - granskning av ekonomi",
+    "identifier": "2017:13",
+    "issued": "2017-10-16",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2017/arbetsloshetskassan-alfa---granskning-av-ekonomi/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2017-2018/2017-13-alfakassan-granskning-av-ekonomi.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2017:12",
+    "collection": "reports",
+    "title": "Skyddsreglerna i arbetslöshetsförsäkringen",
+    "identifier": "2017:12",
+    "issued": "2017-06-30",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2017/skyddsreglerna-i-arbetsloshetsforsakringen/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2017-2018/2017-12-skyddsreglerna-i-arbetsloshetsforsakringen.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2017:11",
+    "collection": "reports",
+    "title": "Granskning av Livsmedelsarbetarnas arbetslöshetskassa",
+    "identifier": "2017:11",
+    "issued": "2017-06-22",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2017/granskning-av-livsmedelsarbetarnas-arbetsloshetskassa/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2017-2018/2017-11-granskning-av-livsmedelsarbetarnas-arbetsloshetskassa.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2017:10",
+    "collection": "reports",
+    "title": "Underlag avseende bidrag till arbetslöshetskassor",
+    "identifier": "2017:10",
+    "issued": "2017-06-13",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2017/underlag-avseende-bidrag-till-arbetsloshetskassor/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2017-2018/2017-10-underlag-avseende-bidrag-till-arbetsloshetskassor.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2017:09",
+    "collection": "reports",
+    "title": "Rollfördelningen vid hanteringen av underrättelser",
+    "identifier": "2017:09",
+    "issued": "2017-06-09",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2017/rollfordelningen-vid-hanteringen-av-underrattelser/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2017-2018/2017-9-rollfordelningen-vid-hanteringen-av-underrattelser.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2017:08",
+    "collection": "reports",
+    "title": "Underrättelser och sanktioner inom arbetslöshetsförsäkringen och aktivitetsstödet",
+    "identifier": "2017:08",
+    "issued": "2017-06-07",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2017/underrattelser-och-sanktioner-inom-arbetsloshetsforsakringen-och-aktivitetsstodet/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2017-2018/2017-8-underrattelser-och-sanktioner-inom-arbetsloshetsforsakringen-och-aktivitetsstodet-jamforande-rapport.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2017:07",
+    "collection": "reports",
+    "title": "Underrättelser och sanktioner för personer med aktivitetsstöd",
+    "identifier": "2017:07",
+    "issued": "2017-06-07",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2017/underrattelser-och-sanktioner-for-personer-med-aktivitetsstod/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2017-2018/2017-7-underrattelser-och-sanktioner-for-personer-med-aktivitetsstod.pdf"
+      },
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2017-2018/bilaga4-lardomar-fran-tidigare-granskingar.pdf"
+      },
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2017-2018/bilaga5-intervjuunderlag.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2017:06",
+    "collection": "reports",
+    "title": "Underrättelser och sanktioner för personer med arbetslöshetsersättning",
+    "identifier": "2017:06",
+    "issued": "2017-06-07",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2017/underrattelser-och-sanktioner-for-personer-med-arbetsloshetsersattning/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2017-2018/2017-6-underrattelser-och-sanktioner-for-personer-med-arbetsloshetsersattning.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2017:05",
+    "collection": "reports",
+    "title": "Arbetsförmedlingens beslut om sanktioner för personer med aktivitetsstöd",
+    "identifier": "2017:05",
+    "issued": "2017-04-19",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2017/arbetsformedlingens-beslut-om-sanktioner-for-personer-med-aktivitetsstod/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2017-2018/2017-5-arbetsformedlingens-beslut-om-sanktioner-for-personer-med-aktivitetsstod.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2017:04",
+    "collection": "reports",
+    "title": "Översyn av bidraget till små arbetslöshetskassor",
+    "identifier": "2017:04",
+    "issued": "2017-04-04",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2017/oversyn-av-bidraget-till-sma-arbetsloshetskassor/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2017-2018/2017-4-oversyn-av-bidraget-till-sma-arbetsloshetskassor.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2017:03",
+    "collection": "reports",
+    "title": "Arbetsförmedlingens arbete med platsanvisningar",
+    "identifier": "2017:03",
+    "issued": "2017-04-04",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2017/arbetsformedlingens-arbete-med-platsanvisningar/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2017-2018/2017-3-arbetsformedlingens-arbete-med-platsanvisningar-med-fokus-pa-goteborg-halland.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2017:02",
+    "collection": "reports",
+    "title": "Översyn av branschspecifik specialreglering",
+    "identifier": "2017:02",
+    "issued": "2017-02-03",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2017/oversyn-av-branschspecifik-specialreglering/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2017-2018/2017-2-oversyn-av-branschspecifik-specialreglering.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2017:01",
+    "collection": "reports",
+    "title": "Risk för dubbel ersättning vid byte av arbetslöshetskassa",
+    "identifier": "2017:01",
+    "issued": "2017-01-23",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2017/risk-for-dubbel-ersattning-vid-byte-av-arbetsloshetskassa/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2017-2018/2017-1-risk-for-dubbel-ersattning-vid-byte-av-a-kassa2.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2017:17",
+    "collection": "reports",
+    "title": "Felaktigt utbetalad arbetslöshetsersättning",
+    "identifier": "2017:17",
+    "issued": "2017-12-19",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2017/felaktigt-utbetald-arbetsloshetsersattning/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2017-2018/2017-17-felaktigt-utbetalad-arbetsloshetsersattning.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2016:30",
+    "collection": "reports",
+    "title": "Försäkringskassans avstängningar från aktivitetsstöd",
+    "identifier": "2016:30",
+    "issued": "2016-12-13",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2016/forsakringskassans-avstangningar-fran-aktivitetsstod/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2015-2016/2016-30-forsakringskassans-avstangningar-fran-aktivitetsstod.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2016:29",
+    "collection": "reports",
+    "title": "Arbetslöshetskassornas medlemsutveckling",
+    "identifier": "2016:29",
+    "issued": "2016-12-13",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2016/arbetsloshetskassornas-medlemsutveckning/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2015-2016/2016-29-a-kassornas-medlemsutveckling.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2016:28",
+    "collection": "reports",
+    "title": "När anställningen avslutats på egen begäran - en granskning av giltiga skäl",
+    "identifier": "2016:28",
+    "issued": "2016-12-07",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2016/nar-anstallningen-avslutats-pa-egen-begaran---en-granskning-av-giltiga-skal/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2015-2016/2016-28-nar-anstallningen-avslutats-egen-begaran-granskning-av-giltiga-skal.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2016:27",
+    "collection": "reports",
+    "title": "Arbetslöshetskassornas administrationskostnader",
+    "identifier": "2016:27",
+    "issued": "2016-12-07",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2016/arbetsloshetskassornas-administrationskostnader/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2015-2016/2016-27-a-kassornas-administrationskostnader.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2016:26",
+    "collection": "reports",
+    "title": "Granskning av arbetslöshetskassornas årsredovisningar 2015",
+    "identifier": "2016:26",
+    "issued": "2016-12-06",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2016/granskning-av-arbetsloshetskassornas-arsredovisningar/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2015-2016/2016-26-granskning-av-akassornas-arsredovisningar-2015.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2016:25",
+    "collection": "reports",
+    "title": "Företag utan verksamhet",
+    "identifier": "2016:25",
+    "issued": "2016-10-21",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2016/foretag-utan-verksamhet/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2015-2016/2016-25-foretag-utan-verksamhet.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2016:24",
+    "collection": "reports",
+    "title": "Arbetslöshetskassornas bosättningsbedömningar kan förbättras",
+    "identifier": "2016:24",
+    "issued": "2016-09-08",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2016/arbetsloshetskassornas-bosattningsbedomningar-kan-forbattras/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2015-2016/2016-24-arbetsloshetskassornas-bosattningsbedomningar-kan-forbattras.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2016:23",
+    "collection": "reports",
+    "title": "Sanktioner inom aktivitetsstödet och arbetslöshetsförsäkringen",
+    "identifier": "2016:23",
+    "issued": "2016-08-08",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2016/sanktioner-inom-aktivitetsstodet-och-arbetsloshetsforsakringen/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2015-2016/2016-23-sanktioner-inom-aktivitetsstodet-och-arbetsloshetsforsakringen.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2016:22",
+    "collection": "reports",
+    "title": "Omprövning av utträde vid bristande betalning",
+    "identifier": "2016:22",
+    "issued": "2016-07-04",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2016/omprovning-av-uttrade-vid-bristande-betalning/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2015-2016/2016-22-omprovning-av-uttrade-vid-bristande-betalning.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2016:21",
+    "collection": "reports",
+    "title": "Arbetslöshetskassornas hantering av överklaganden",
+    "identifier": "2016:21",
+    "issued": "2016-06-29",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2016/arbetsloshetskassornas-hantering-av-overklaganden/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2015-2016/2016-21-a-kassornas-hantering-av-overklaganden.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2016:20",
+    "collection": "reports",
+    "title": "En enhetligare hantering av uteslutningar och frånkännanden",
+    "identifier": "2016:20",
+    "issued": "2016-06-22",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2016/en-enhetligare-hantering-av-uteslutningar-och-frankannanden/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2015-2016/2016-20-en-enhetligare-hantering-av-uteslutningar-och-frankannanden.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2016:19",
+    "collection": "reports",
+    "title": "Hur arbetar Arbetsförmedlingen med underrättelser om ifrågasatt ersättningsrätt?",
+    "identifier": "2016:19",
+    "issued": "2016-06-17",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2016/hur-arbetar-arbetsformedlingen-med-underrattelser-om-ifragasatt-ersattningsratt/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2015-2016/2016-19-hur-arbetar-af-med-underrattelser-om-ifragasatt-ersattningsratt.pdf"
+      },
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2015-2016/bilaga6-till-2016-19-hur-arbetar-af-med-underrattelser-om-ifragasatt-ersattningsratt.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2016:18",
+    "collection": "reports",
+    "title": "Kontrollen av arbetssökande varierar mellan Arbetsförmedlingens kontor",
+    "identifier": "2016:18",
+    "issued": "2016-06-15",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2016/hur-skiljer-sig-arbetsformedlingens-kontor-at-i-tillampningen-av-kontrollfunktionen/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2015-2016/2016-18-hur-skiljer-sig-arbetsformedlingens-kontor-at-i-tillampningen-av-kontrollfunktionen.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2016:17",
+    "collection": "reports",
+    "title": "Använder a-kassorna Försäkringskassans e-tjänst när ansökningar måste kompletteras?",
+    "identifier": "2016:17",
+    "issued": "2016-05-27",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2016/anvander-a-kassorna-forsakringskassans-e-tjanst-nar-ansokningar-maste-kompletteras/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2015-2016/2016-17-uppfoljning-lefionline.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2016:16",
+    "collection": "reports",
+    "title": "Underlag avseende bidrag till arbetslöshetskassor",
+    "identifier": "2016:16",
+    "issued": "2016-05-24",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2016/underlag-avseende-bidrag-till-arbetsloshetskassor/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2015-2016/2016-16-underlag-avseende-bidrag-till-arbetsloshetskassor.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2016:15",
+    "collection": "reports",
+    "title": "Arbetslöshetskassorna hanterar ärenden om arbetslöshetsersättning under tid med studier olika",
+    "identifier": "2016:15",
+    "issued": "2016-05-19",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2016/arbetsloshetsersattning-under-tid-med-studier/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2015-2016/2016-15-arbetsloshetsersattning-under-tid-med-studier.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2016:14",
+    "collection": "reports",
+    "title": "Arbetsförmedlingens handläggning vid uteblivet besök eller kontakt",
+    "identifier": "2016:14",
+    "issued": "2016-05-11",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2016/arbetsformedlingens-handlaggning-vid-uteblivet-besok-eller-kontakt/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2015-2016/2016-14-arbetsformedlingens-handlaggning-vid-uteblivet-besok-kontakt.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2016:13",
+    "collection": "reports",
+    "title": "Aktivitetsrapporter som saknar aktiviteter",
+    "identifier": "2016:13",
+    "issued": "2016-05-04",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2016/arbetsformedlingens-handlaggning-av-aktivitetsrapporter-utan-aktiviteter/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2015-2016/2016-13-Arbetsformedlingens-handlaggning-av-aktivitetsrapporter-utan-aktiviteter.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2016:12",
+    "collection": "reports",
+    "title": "Arbetslöshetskassornas eget kapital fortsatt stort",
+    "identifier": "2016:12",
+    "issued": "2016-04-28",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2016/arbetsloshetskassornas-eget-kapital/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2015-2016/2016-12-arbetsloshetskassornas-eget-kapital.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2016:11",
+    "collection": "reports",
+    "title": "Granskning av beslut efter inkomna underrättelser vid Transportarbetarnas arbetslöshetskassa",
+    "identifier": "2016:11",
+    "issued": "2016-04-20",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2016/granskning-av-beslut-efter-inkomna-underrattelser-vid-transportarbetarnas-arbetsloshetskassa/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2015-2016/201611-granskning-av-beslut-efter-inkomna-underrattelser-vid-transportarbetarnas-arbetsloshetskassa"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2016:10",
+    "collection": "reports",
+    "title": "Granskning av beslut efter inkomna underrättelser vid Arbetslöshetskassan Vision",
+    "identifier": "2016:10",
+    "issued": "2016-04-18",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2016/granskning-av-beslut-efter-inkomna-underrattelser-vid-arbetsloshetskassan-vision/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2015-2016/201610-granskning-av-beslut-efter-inkomna-underrattelser-vid-arbetsloshetskassan-vision"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2016:09",
+    "collection": "reports",
+    "title": "Granskning av beslut efter inkomna underrättelser vid Lärarnas arbetslöshetskassa",
+    "identifier": "2016:09",
+    "issued": "2016-04-18",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2016/granskning-av-beslut-efter-inkomna-underrattelser-vid-lararnas-arbetsloshetskassa/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2015-2016/20169-granskning-av-beslut-efter-inkomna-underrattelser-vid-lararnas-arbetsloshetskassa"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2016:08",
+    "collection": "reports",
+    "title": "Granskning av beslut efter inkomna underrättelser vid GS arbetslöshetskassa",
+    "identifier": "2016:08",
+    "issued": "2016-04-18",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2016/granskning-av-beslut-efter-inkomna-underrattelser-vid-gs-arbetsloshetskassa/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2015-2016/20168-granskning-av-beslut-efter-inkomna-underrattelser-vid-gs-a-kassa"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2016:07",
+    "collection": "reports",
+    "title": "Granskning av beslut efter inkomna underrättelser vid Arbetslöshetskassan för service och kommunikation",
+    "identifier": "2016:07",
+    "issued": "2016-04-15",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2016/granskning-av-beslut-efter-inkomna-underrattelser-vid-arbetsloshetskassan-for-service-och-kommunikation/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2015-2016/20167-granskning-av-beslut-efter-inkomna-underrattelser-vid-arbetsloshetskassan-for-service-och-kommunikation"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2016:06",
+    "collection": "reports",
+    "title": "Granskning av beslut efter inkomna underrättelser vid Fastighets arbetslöshetskassa",
+    "identifier": "2016:06",
+    "issued": "2016-04-15",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2016/granskning-av-beslut-efter-inkomna-underrattelser-vid-fastighets-arbetsloshetskassa/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2015-2016/2016-6-granskning-av-beslut-efter-inkomna-underrattelser-vid-fastighets-arbetsloshetskassa.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2016:05",
+    "collection": "reports",
+    "title": "Vilse i gränslandet",
+    "identifier": "2016:05",
+    "issued": "2016-03-10",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2016/vilse-i-granslandet/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2015-2016/20165-vilse-i-granslandet"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2016:04",
+    "collection": "reports",
+    "title": "Arbetsförmedlingens tillämpning av regelverket när sökande misskött sitt arbetssökande",
+    "identifier": "2016:04",
+    "issued": "2016-03-03",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2016/arbetsformedlingens-tillampning-av-regelverket-nar-sokande-misskott-sitt-arbetssokande/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2015-2016/20164-arbetsformedlingens-tillampning-av-regelverket-nar-sokande-misskott-sitt-arbetssokande.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2016:03",
+    "collection": "reports",
+    "title": "Uppdragstagare i arbetslöshetsförsäkringen",
+    "identifier": "2016:03",
+    "issued": "2016-02-25",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2016/uppdragstagare-i-arbetsloshetsforsakringen/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2015-2016/2016-3-uppdragstagare-i-arbetsloshetsforsakringen.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2016:02",
+    "collection": "reports",
+    "title": "Implementering av de nya sanktionsreglerna för personer med aktivitetsstöd",
+    "identifier": "2016:02",
+    "issued": "2016-01-28",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2016/implementering-av-de-nya-sanktionsreglerna-for-personer-med-aktivitetsstod/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2015-2016/2016-2-implementering-nya-sanktionsreglerna-aktivitetsstod.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2016:01",
+    "collection": "reports",
+    "title": "Tid från arbetslöshet till utbetalning",
+    "identifier": "2016:01",
+    "issued": "2016-01-21",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2016/tid-fran-arbetsloshet-till-utbetalning/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2015-2016/2016-1-tid-fran-arbetsloshet-till-utbetalning.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2015:32",
+    "collection": "reports",
+    "title": "Ekonomigranskning 2015",
+    "identifier": "2015:32",
+    "issued": "2015-12-16",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2015/ekonomigranskning-2015/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2015-2016/2015-32-ekonomigranskning-2015.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2015:31",
+    "collection": "reports",
+    "title": "Uppbörden av finansieringsavgift -arbetslöshetskassornas medlemsuppgifter",
+    "identifier": "2015:31",
+    "issued": "2015-12-16",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2015/uppborden-av-finansieringsavgift--arbetsloshetskassornas-medlemsuppgifter/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2015-2016/2015-31-uppborden-av-finansieringsavgift.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2015:30",
+    "collection": "reports",
+    "title": "Granskning av beslut efter inkomna underrättelser vid Unionens arbetslöshetskassa",
+    "identifier": "2015:30",
+    "issued": "2015-12-16",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2015/granskning-av-beslut-efter-inkomna-underrattelser-vid-unionens-arbetsloshetskassa/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2015-2016/2015-30-granskning-av-beslut-efter-inkomna-underrattelser-vid-unionens-arbetsloshetskassa.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2015:29",
+    "collection": "reports",
+    "title": "Granskning av beslut efter inkomna underrättelser vid Akademikernas erkända arbetslöshetskassa",
+    "identifier": "2015:29",
+    "issued": "2015-12-16",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2015/granskning-av-beslut-efter-inkomna-underrattelser-vid-akademikernas-erkanda-arbetsloshetskassa/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2015-2016/2015-29-granskning-av-beslut-efter-inkomna-underrattelser-vid-akademikernas-erkanda-arbetsloshetskassa.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2015:28",
+    "collection": "reports",
+    "title": "Arbetsförmedlingens uppföljning av aktivitetsrapporter som bedömts ej ok",
+    "identifier": "2015:28",
+    "issued": "2015-12-11",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2015/arbetsformedlingens-uppfoljning-av-aktivitetsrapporter-som-bedomts-ej-ok/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2015-2016/2015-28-arbetsformedlingens-uppfoljning-av-aktivitetsrapporter-som-bedomts-ej-ok.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2015:27",
+    "collection": "reports",
+    "title": "Granskning av beslut efter inkomna underrättelser vid Arbetslöshetskassan IF Metall",
+    "identifier": "2015:27",
+    "issued": "2015-11-25",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2015/granskning-av-beslut-efter-inkomna-underrattelser-vid-arbetsloshetskassan-if-metall/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2015-2016/2015-27-granskning-av-beslut-efter-inkomna-underrattelser-vid-arbetsloshetskassan-if-metall.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2015:26",
+    "collection": "reports",
+    "title": "Granskning av beslut efter inkomna underrättelser vid Handelsanställdas arbetslöshetskassa",
+    "identifier": "2015:26",
+    "issued": "2015-11-25",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2015/granskning-av-beslut-efter-inkomna-underrattelser-vid-handelsanstalldas-arbetsloshetskassa/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2015-2016/2015-26-granskning-av-beslut-efter-inkomna-underrattelser-vid-handelsanstalldas-arbetsloshetskassa.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2015:25",
+    "collection": "reports",
+    "title": "Granskning av beslut efter inkomna underrättelser vid Livsmedelsarbetarnas arbetslöshetskassa",
+    "identifier": "2015:25",
+    "issued": "2015-11-25",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2015/granskning-av-beslut-efter-inkomna-underrattelser-vid-livsmedelsarbetarnas-arbetsloshetskassa/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2015-2016/2015-25-granskning-av-beslut-efter-inkomna-underrattelser-vid-livsmedelsarbetarnas-arbetsloshetskassa.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2015:24",
+    "collection": "reports",
+    "title": "Granskning av beslut efter inkomna underrättelser vid Hotell- och restauranganställdas arbetslöshetskassa",
+    "identifier": "2015:24",
+    "issued": "2015-11-25",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2015/granskning-av-beslut-efter-inkomna-underrattelser-vid-hotell--och-restauranganstalldas-arbetsloshetskassa/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2015-2016/2015-24-granskning-av-beslut-efter-inkomna-underrattelser-vid-hotell--och-restauranganstalldas-arbetsloshetskassa.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2015:23",
+    "collection": "reports",
+    "title": "Granskning av beslut efter underrättelser vid Byggnadsarbetarnas arbetslöshetskassa",
+    "identifier": "2015:23",
+    "issued": "2015-10-28",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2015/granskning-av-beslut-efter-underrattelser-vid-byggnadsarbetarnas-arbetsloshetskassa/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2015-2016/2015-23-granskning-av-beslut-efter-inkomna-underrattelser-vid-byggnads-a-kassa.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2015:22",
+    "collection": "reports",
+    "title": "Arbetsförmedlingens uppföljning av anvisningar till arbete",
+    "identifier": "2015:22",
+    "issued": "2015-08-27",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2015/arbetsformedlingens-uppfoljning-av-anvisningar-till-arbete/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2015-2016/2015-22-arbetsformedlingens-uppfoljning-av-anvisningar-till-arbete.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2015:21",
+    "collection": "reports",
+    "title": "Arbetslöshetskassornas hantering av återkrav mot ersättningstagare",
+    "identifier": "2015:21",
+    "issued": "2015-08-18",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2015/arbetsloshetskassornas-hantering-av-aterkrav-mot-ersattningstagare/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2015-2016/2015-21-a-kassornas-hantering-av-aterkrav-mot-ersattningstagare.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2015:20",
+    "collection": "reports",
+    "title": "Arbetslöshetskassornas sanktioner 2014 och första kvartalet 2015",
+    "identifier": "2015:20",
+    "issued": "2015-08-07",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2015/arbetsloshetskassornas-sanktioner-2014-och-forsta-kvartalet-2015/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2015-2016/2015-20-arbetsloshetskassornas-sanktioner-2014-och-kvartal-1-2015.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2015:19",
+    "collection": "reports",
+    "title": "Arbetslöshetskassornas beslut om näringsverksamhet som bisyssla",
+    "identifier": "2015:19",
+    "issued": "2015-06-24",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2015/arbetsloshetskassornas-beslut-om-naringsverksamhet-som-bisyssla/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2015-2016/2015-19-akassornas-beslut-om-naringsverksamhet-som-bisyssla.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2015:16",
+    "collection": "reports",
+    "title": "Arbetsförmedlingens underrättelser om ifrågasatt ersättningsrätt, 2014 och första kvartalet 2015",
+    "identifier": "2015:16",
+    "issued": "2015-06-23",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2015/arbetsformedlingens-underrattelser-om-ifragasatt-ersattningsratt-2014-och-forsta-kvartalet-2015/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2015-2016/2015-16-afs-underrattelser2014-mars-2015.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2015:17",
+    "collection": "reports",
+    "title": "Återbetalning av statsbidrag",
+    "identifier": "2015:17",
+    "issued": "2015-06-23",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2015/aterbetalning-av-statsbidrag/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2015-2016/2015-17aterbetalning-av-statsbidrag.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2015:18",
+    "collection": "reports",
+    "title": "Granskning av beslut efter inkomna underrättelser vid Småföretagarnas arbetslöshetskassa",
+    "identifier": "2015:18",
+    "issued": "2015-06-23",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2015/granskning-av-beslut-efter-inkomna-underrattelser-vid-smaforetagarnas-arbetsloshetskassa/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2015-2016/2015-18-granskning-av-beslut-efter-inkomna-underrattelser-vid-smaforetagarnas-arbetsloshetskassa.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2015:15",
+    "collection": "reports",
+    "title": "Underlag avseende bidrag till arbetslöshetskassor",
+    "identifier": "2015:15",
+    "issued": "2015-06-03",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2015/underlag-avseende-bidrag-till-arbetsloshetskassor/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2015-2016/2015-15-underlag-avseende-bidrag-till-a-kassor.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2015:14",
+    "collection": "reports",
+    "title": "Arbetssökande med svensk arbetslöshetsersättning inom Europa 2011–2014",
+    "identifier": "2015:14",
+    "issued": "2015-05-26",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2015/arbetssokande-med-svensk-arbetsloshetsersattning-inom-europa-20112014/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2015-2016/2015-14-arbetssokande-med-svensk-a-kassa-inom-europa.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2015:13",
+    "collection": "reports",
+    "title": "Arbetslöshetskassornas hantering av omprövning av utträde vid bristande betalning av medlemsavgiften",
+    "identifier": "2015:13",
+    "issued": "2015-05-26",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2015/arbetsloshetskassornas-hantering-av-omprovning-av-uttrade-vid-bristande-betalning-av-medlemsavgiften/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2015-2016/2015-13-akassa-uttrade-bristande-betalning.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2015:12",
+    "collection": "reports",
+    "title": "Granskning av beslut efter inkomna underrättelser vid Kommunalarbetarnas arbetslöshetskassa",
+    "identifier": "2015:12",
+    "issued": "2015-04-29",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2015/granskning-av-beslut-efter-inkomna-underrattelser-vid-kommunalarbetarnas-arbetsloshetskassa/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2015-2016/2015-12-granskning-av-beslut-efter-inkomna-underrattelser-vid-kommunalarbetarnas-arbetsloshetskassa.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2015:11",
+    "collection": "reports",
+    "title": "Granskning av beslut efter inkomna underrättelser vid Arbetslöshetskassan Alfa",
+    "identifier": "2015:11",
+    "issued": "2015-04-29",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2015/granskning-av-beslut-efter-inkomna-underrattelser-vid-arbetsloshetskassan-alfa/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2015-2016/2015-11-granskning-av-beslut-efter-inkomna-underrattelser-vid-arbetsloshetskassan-alfa.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2015:10",
+    "collection": "reports",
+    "title": "Arbetslöshetskassornas avslagsbeslut till följd av ofullständigt underlag vid förstagångsprövningar",
+    "identifier": "2015:10",
+    "issued": "2015-04-29",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2015/arbetsloshetskassornas-avslagsbeslut-till-foljd-av-ofullstandigt-underlag-vid-forstagangsprovningar/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2015-2016/2015-10-arbetsloshetskassornas-avslagsbeslut-forstagangsprovningar-.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2015:09",
+    "collection": "reports",
+    "title": "Arbetslöshetskassornas eget kapital",
+    "identifier": "2015:09",
+    "issued": "2015-04-14",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2015/arbetsloshetskassornas-eget-kapital/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2015-2016/2015-9-a-kassornas-eget-kapital.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2015:08",
+    "collection": "reports",
+    "title": "Arbetsförmedlingens skäl för att inte underrätta arbetslöshetskassan när aktivitetsrapport saknas",
+    "identifier": "2015:08",
+    "issued": "2015-04-01",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2015/arbetsformedlingens-skal-for-att-inte-underratta-arbetsloshetskassan-nar-aktivitetsrapport-saknas/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2015-2016/2015-8-afs-skal-inte-underratta-a-kassan-aktivitetsrapport-saknas.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2015:06",
+    "collection": "reports",
+    "title": "Förstagångsprövade företagarärenden vid Unionens arbetslöshetskassa",
+    "identifier": "2015:06",
+    "issued": "2015-03-11",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2015/forstagangsprovade-foretagararenden-vid-unionens-arbetsloshetskassa/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2015-2016/2015-6-granskning-unionen.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2015:05",
+    "collection": "reports",
+    "title": "Förstagångsprövade företagarärenden vid Akademikernas erkända arbetslöshetskassa",
+    "identifier": "2015:05",
+    "issued": "2015-03-11",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2015/forstagangsprovade-foretagararenden-vid-akademikernas-erkanda-arbetsloshetskassa/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2015-2016/2015-5-Forstagangsprovade-foretagararenden-vid-Akademikernas-erkanda-arbetsloshetskassa.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2015:04",
+    "collection": "reports",
+    "title": "Arbetsförmedlingens återkallande av anvisning till arbetsmarknadspolitiska program",
+    "identifier": "2015:04",
+    "issued": "2015-03-06",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2015/arbetsformedlingens-aterkallande-av-anvisning-till-arbetsmarknadspolitiska-program/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2015-2016/2015-4-afs-aterkallande-av-anvisning-till-arbetsmarknadspolitiska-program.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2015:03",
+    "collection": "reports",
+    "title": "Arbetslöshetskassornas hantering av arbetslöshetsersättning under uppsägningstid",
+    "identifier": "2015:03",
+    "issued": "2015-03-06",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2015/arbetsloshetskassornas-hantering-av-arbetsloshetsersattning-under-uppsagningstid/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2015-2016/2015-3-a-kassornas-hantering-av-arbetsloshetsersattning-under-uppsagningstid.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2015:02",
+    "collection": "reports",
+    "title": "Arbetslöshetskassornas hantering av ärenden om uteslutning och frånkännande",
+    "identifier": "2015:02",
+    "issued": "2015-03-06",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2015/arbetsloshetskassornas-hantering-av-arenden-om-uteslutning-och-frankannande/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2015-2016/2015-2-a-kassornas-hantering-av-arenden-om-uteslutning-och-frankannande.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2015:01",
+    "collection": "reports",
+    "title": "Vem missköter sitt arbetssökande?",
+    "identifier": "2015:01",
+    "issued": "2015-03-03",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2015/vem-misskoter-sitt-arbetssokande/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2015-2016/2015-1-vem-misskoter-sitt-arbetssokande.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2015:07",
+    "collection": "reports",
+    "title": "Förstagångsprövade företagarärenden vid Sveriges entreprenörers arbetslöshetskassa",
+    "identifier": "2015:07",
+    "issued": "2015-03-11",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2015/forstagangsprovade-foretagararenden-vid-sveriges-entreprenorers-arbetsloshetskassa/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2015-2016/2015-7-granskning-sv-entreprenorer.pdf"
+      }
+    ]
+  }
+]

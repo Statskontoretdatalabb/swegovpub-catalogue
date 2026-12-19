@@ -1,0 +1,281 @@
+[
+  {
+    "id": "fra:publications:18.766e440918f572e7335147",
+    "collection": "publications",
+    "title": "Cybersäkerhet i Sverige 2024",
+    "context_url": "https://www.fra.se/nyheter/publikationer.4.55af049f184e92956c42da2.html",
+    "resources": [
+      {
+        "url": "https://www.fra.se/download/18.766e440918f572e7335147/1738227658874/cybersakerhet-i-sverige-2024.pdf"
+      }
+    ]
+  },
+  {
+    "id": "fra:publications:18.48bef1f8184f6f888031cb",
+    "collection": "publications",
+    "title": "Cybersäkerhet i Sverige 2022 - Del 1: Hot, metoder, brister och beroenden",
+    "context_url": "https://www.fra.se/nyheter/publikationer.4.55af049f184e92956c42da2.html",
+    "resources": [
+      {
+        "url": "https://www.fra.se/download/18.48bef1f8184f6f888031cb/1673517570877/NCSC_Rapport_1_Cybersakerhet_i_Sverige_2022-hot_metoder_brister_och_beroenden.pdf"
+      }
+    ]
+  },
+  {
+    "id": "fra:publications:18.48bef1f8184f6f888031d3",
+    "collection": "publications",
+    "title": "Cybersäkerhet i Sverige 2022 - Del 2: Rekommenderade säkerhetsåtgärder",
+    "context_url": "https://www.fra.se/nyheter/publikationer.4.55af049f184e92956c42da2.html",
+    "resources": [
+      {
+        "url": "https://www.fra.se/download/18.48bef1f8184f6f888031d3/1673517595873/NCSC_Rapport_2_Cybersakerhet_i_Sverige_2022_Rekommenderade_sakerhetsatgarder.pdf"
+      }
+    ]
+  },
+  {
+    "id": "fra:publications:18.55af049f184e92956c42e26",
+    "collection": "publications",
+    "title": "Cybersäkerhet i Sverige - Hot, metoder, brister och beroenden",
+    "context_url": "https://www.fra.se/nyheter/publikationer.4.55af049f184e92956c42da2.html",
+    "resources": [
+      {
+        "url": "https://www.fra.se/download/18.55af049f184e92956c42e26/1658314664932/Rapport_Cybersakerhet_HotMetoderBrister.pdf"
+      }
+    ]
+  },
+  {
+    "id": "fra:publications:18.55af049f184e92956c42e1d",
+    "collection": "publications",
+    "title": "Cybersäkerhet i Sverige - Rekommenderade säkerhetsåtgärder",
+    "context_url": "https://www.fra.se/nyheter/publikationer.4.55af049f184e92956c42da2.html",
+    "resources": [
+      {
+        "url": "https://www.fra.se/download/18.55af049f184e92956c42e1d/1665153127009/Rapport_Cybersakerhet_RekommenderadeAtgarder.pdf"
+      }
+    ]
+  },
+  {
+    "id": "fra:publications:18.55af049f184e92956c43f20",
+    "collection": "publications",
+    "title": "FRA:s historia i korthet",
+    "context_url": "https://www.fra.se/nyheter/publikationer.4.55af049f184e92956c42da2.html",
+    "resources": [
+      {
+        "url": "https://www.fra.se/download/18.55af049f184e92956c43f20/1658314605605/FRAs-historia-i-korthet.pdf"
+      }
+    ]
+  },
+  {
+    "id": "fra:publications:18.55af049f184e92956c43f23",
+    "collection": "publications",
+    "title": "A Brief History of the FRA",
+    "context_url": "https://www.fra.se/nyheter/publikationer.4.55af049f184e92956c42da2.html",
+    "resources": [
+      {
+        "url": "https://www.fra.se/download/18.55af049f184e92956c43f23/1658314605441/FRA-brief-history-web.pdf"
+      }
+    ]
+  },
+  {
+    "id": "fra:publications:18.55af049f184e92956c443a0",
+    "collection": "publications",
+    "title": "Åtgärdsförslag Angrepp via tjänsteleverantörer",
+    "context_url": "https://www.fra.se/nyheter/publikationer.4.55af049f184e92956c42da2.html",
+    "resources": [
+      {
+        "url": "https://www.fra.se/download/18.55af049f184e92956c443a0/1658314631186/Atgardsforslag-Angrepp-mot-tjansteleverantorer.pdf"
+      }
+    ]
+  },
+  {
+    "id": "fra:annual-reports:2025",
+    "collection": "annual-reports",
+    "title": "Årsrapport för 2025",
+    "context_url": "https://www.fra.se/nyheter/arsrapporter.4.55af049f184e92956c42a87.html",
+    "resources": [
+      {
+        "url": "https://www.fra.se/download/18.6b4b0ae819565f845bb222/1777452192532/FRA_arsrapport_2025_uppslag.pdf"
+      },
+      {
+        "url": "https://www.fra.se/download/18.6b4b0ae819565f845bb271/1777452388550/FRA_arsrapport_2025_anpassad.pdf"
+      }
+    ]
+  },
+  {
+    "id": "fra:annual-reports:2024",
+    "collection": "annual-reports",
+    "title": "Årsrapport för 2024",
+    "context_url": "https://www.fra.se/nyheter/arsrapporter.4.55af049f184e92956c42a87.html",
+    "resources": [
+      {
+        "url": "https://www.fra.se/download/18.766e440918f572e7335195/1740753605133/FRA_arsrapport_2024_uppslag.pdf"
+      }
+    ]
+  },
+  {
+    "id": "fra:annual-reports:2023",
+    "collection": "annual-reports",
+    "title": "Årsrapport för 2023",
+    "context_url": "https://www.fra.se/nyheter/arsrapporter.4.55af049f184e92956c42a87.html",
+    "resources": [
+      {
+        "url": "https://www.fra.se/download/18.27dd4df418cca16de4a2c0/1762422614955/FRA_arsrapport_2023_uppslag.pdf"
+      },
+      {
+        "url": "https://www.fra.se/download/18.27dd4df418cca16de4a317/1709732668213/FRA_arsrapport_2023_Anpassad.pdf"
+      }
+    ]
+  },
+  {
+    "id": "fra:annual-reports:2022",
+    "collection": "annual-reports",
+    "title": "Årsrapport för 2022",
+    "context_url": "https://www.fra.se/nyheter/arsrapporter.4.55af049f184e92956c42a87.html",
+    "resources": [
+      {
+        "url": "https://www.fra.se/download/18.54ed4de8186313dc35672/1762422594621/FRA-arsrapport-2022-Uppslag.pdf"
+      },
+      {
+        "url": "https://www.fra.se/download/18.54ed4de8186313dc3566d/1678969166868/FRA-arsrapport-2022_TGA_Enkel.pdf"
+      }
+    ]
+  },
+  {
+    "id": "fra:annual-reports:2021",
+    "collection": "annual-reports",
+    "title": "Årsrapport för 2021",
+    "context_url": "https://www.fra.se/nyheter/arsrapporter.4.55af049f184e92956c42a87.html",
+    "resources": [
+      {
+        "url": "https://www.fra.se/download/18.55af049f184e92956c43a7a/1762422579896/FRAarsrapport_2021_uppslag.pdf"
+      },
+      {
+        "url": "https://www.fra.se/download/18.55af049f184e92956c43b14/1667395526856/FRA-arsrapport-TGA-2021.pdf"
+      }
+    ]
+  },
+  {
+    "id": "fra:annual-reports:2020",
+    "collection": "annual-reports",
+    "title": "Årsrapport för 2020",
+    "context_url": "https://www.fra.se/nyheter/arsrapporter.4.55af049f184e92956c42a87.html",
+    "resources": [
+      {
+        "url": "https://www.fra.se/download/18.55af049f184e92956c44145/1616596288185/FRA-arsrapport_uppslag.pdf"
+      },
+      {
+        "url": "https://www.fra.se/download/18.55af049f184e92956c44144/1616596287947/FRA-arsrapport_TGA.pdf"
+      }
+    ]
+  },
+  {
+    "id": "fra:annual-reports:2019",
+    "collection": "annual-reports",
+    "title": "Årsrapport för 2019",
+    "context_url": "https://www.fra.se/nyheter/arsrapporter.4.55af049f184e92956c42a87.html",
+    "resources": [
+      {
+        "url": "https://www.fra.se/download/18.55af049f184e92956c43fd8/1657282477056/FRA-arsrapport-2019.pdf"
+      }
+    ]
+  },
+  {
+    "id": "fra:annual-reports:2018",
+    "collection": "annual-reports",
+    "title": "Årsrapport för 2018",
+    "context_url": "https://www.fra.se/nyheter/arsrapporter.4.55af049f184e92956c42a87.html",
+    "resources": [
+      {
+        "url": "https://www.fra.se/download/18.55af049f184e92956c445ba/1657282476827/FRA-arsrapport-2018.pdf"
+      }
+    ]
+  },
+  {
+    "id": "fra:annual-reports:2017",
+    "collection": "annual-reports",
+    "title": "Årsrapport för 2017",
+    "context_url": "https://www.fra.se/nyheter/arsrapporter.4.55af049f184e92956c42a87.html",
+    "resources": [
+      {
+        "url": "https://www.fra.se/download/18.55af049f184e92956c4439e/1657282476675/FRA-arsrapport-2017-lowres.pdf"
+      }
+    ]
+  },
+  {
+    "id": "fra:annual-reports:2016",
+    "collection": "annual-reports",
+    "title": "Årsrapport för 2016",
+    "context_url": "https://www.fra.se/nyheter/arsrapporter.4.55af049f184e92956c42a87.html",
+    "resources": [
+      {
+        "url": "https://www.fra.se/download/18.55af049f184e92956c443a3/1657282476557/FRA-arsrapport-2016.pdf"
+      }
+    ]
+  },
+  {
+    "id": "fra:annual-reports:2015",
+    "collection": "annual-reports",
+    "title": "Årsrapport för 2015",
+    "context_url": "https://www.fra.se/nyheter/arsrapporter.4.55af049f184e92956c42a87.html",
+    "resources": [
+      {
+        "url": "https://www.fra.se/download/18.55af049f184e92956c443a2/1657282476425/FRA-arsrapport-2015.pdf"
+      }
+    ]
+  },
+  {
+    "id": "fra:annual-reports:2014",
+    "collection": "annual-reports",
+    "title": "Årsrapport för 2014",
+    "context_url": "https://www.fra.se/nyheter/arsrapporter.4.55af049f184e92956c42a87.html",
+    "resources": [
+      {
+        "url": "https://www.fra.se/download/18.55af049f184e92956c443a1/1657282476358/FRA-arsrapport-2014.pdf"
+      }
+    ]
+  },
+  {
+    "id": "fra:annual-reports:2013",
+    "collection": "annual-reports",
+    "title": "Årsrapport för 2013",
+    "context_url": "https://www.fra.se/nyheter/arsrapporter.4.55af049f184e92956c42a87.html",
+    "resources": [
+      {
+        "url": "https://www.fra.se/download/18.55af049f184e92956c440c5/1657282476279/FRA-arsrapport-2013.pdf"
+      }
+    ]
+  },
+  {
+    "id": "fra:annual-reports:2012",
+    "collection": "annual-reports",
+    "title": "Årsrapport för 2012",
+    "context_url": "https://www.fra.se/nyheter/arsrapporter.4.55af049f184e92956c42a87.html",
+    "resources": [
+      {
+        "url": "https://www.fra.se/download/18.55af049f184e92956c448aa/1657282476087/FRA-arsrapport-2012.pdf"
+      }
+    ]
+  },
+  {
+    "id": "fra:annual-reports:2011",
+    "collection": "annual-reports",
+    "title": "Årsrapport för 2011",
+    "context_url": "https://www.fra.se/nyheter/arsrapporter.4.55af049f184e92956c42a87.html",
+    "resources": [
+      {
+        "url": "https://www.fra.se/download/18.55af049f184e92956c440c4/1657282476040/FRA-arsrapport-2011.pdf"
+      }
+    ]
+  },
+  {
+    "id": "fra:annual-reports:2010",
+    "collection": "annual-reports",
+    "title": "Årsrapport för 2010",
+    "context_url": "https://www.fra.se/nyheter/arsrapporter.4.55af049f184e92956c42a87.html",
+    "resources": [
+      {
+        "url": "https://www.fra.se/download/18.55af049f184e92956c440c3/1657282475503/FRA-arsrapport-2010.pdf"
+      }
+    ]
+  }
+]

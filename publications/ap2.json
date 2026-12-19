@@ -1,0 +1,838 @@
+[
+  {
+    "id": "ap2:reports:1056976f5140a133ebacd731cd9dd61241c0131ba35432f5206f0fa8f12d49ef",
+    "collection": "reports",
+    "title": "Halvårsrapport 2026",
+    "context_url": "https://ap2.se/nyheter-rapporter/rapporter/",
+    "resources": [
+      {
+        "url": "https://ap2.se/wp-content/uploads/2026/09/Halvarsrapport-2026.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ap2:reports:6b1c410edc78df497440dcf4600e7e31738991d41b5a56872668f027027ed9d2",
+    "collection": "reports",
+    "title": "Kvinnoindex 2026",
+    "context_url": "https://ap2.se/nyheter-rapporter/rapporter/",
+    "resources": [
+      {
+        "url": "https://ap2.se/wp-content/uploads/2026/09/Kvinnoindex-2026.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ap2:reports:65f7571a47056fcd0bdf53f1833e3fb51fe957eb4c894b68414e61f1c52c27d0",
+    "collection": "reports",
+    "title": "Årsredovisning 2025",
+    "context_url": "https://ap2.se/nyheter-rapporter/rapporter/",
+    "resources": [
+      {
+        "url": "https://ap2.se/wp-content/uploads/2026/02/AP2-Arsredovisning-2025.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ap2:reports:c5c2180a604675f0636fb4fac92594925a0c597a92408e42e25aaa90735c5d25",
+    "collection": "reports",
+    "title": "Halvårsrapport 2025",
+    "context_url": "https://ap2.se/nyheter-rapporter/rapporter/",
+    "resources": [
+      {
+        "url": "https://ap2.se/wp-content/uploads/2025/08/Halvarsrapport-2025.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ap2:reports:08f18003ad5081867b34cb1941c5ba9de065358231321f841f31a53b26f1140c",
+    "collection": "reports",
+    "title": "Hållbarhetsrapport 2025",
+    "context_url": "https://ap2.se/nyheter-rapporter/rapporter/",
+    "resources": [
+      {
+        "url": "https://ap2.se/wp-content/uploads/2026/04/Hallbarhetsrapport-2025.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ap2:reports:ee58bdca206e0dcc6c0caeae17bfbbbedac83e2c9316fd994d380ac4eb30b430",
+    "collection": "reports",
+    "title": "Kvinnoindex 2025",
+    "context_url": "https://ap2.se/nyheter-rapporter/rapporter/",
+    "resources": [
+      {
+        "url": "https://ap2.se/wp-content/uploads/2025/06/Kvinnoindex-2025.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ap2:reports:a0610aa4cf2e311d18ecdee651fa04468607980c5f3d6cb052efa7753744f553",
+    "collection": "reports",
+    "title": "AP6 årsredovisning 2025",
+    "context_url": "https://ap2.se/nyheter-rapporter/rapporter/",
+    "resources": [
+      {
+        "url": "https://ap2.se/wp-content/uploads/2026/10/AP6_Arsedovisning_2025.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ap2:reports:de12a135be7b8a07dcaeed1b26e7b957f3530323201b9a6c6cb2ccf57ada21fd",
+    "collection": "reports",
+    "title": "Årsredovisning 2024",
+    "context_url": "https://ap2.se/nyheter-rapporter/rapporter/",
+    "resources": [
+      {
+        "url": "https://ap2.se/wp-content/uploads/2025/02/Arsredovisning-2024.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ap2:reports:6a767c8062bfb64c6280430936ba068424f67041f55f94e4439b1089e6b6a822",
+    "collection": "reports",
+    "title": "Halvårsrapport 2024",
+    "context_url": "https://ap2.se/nyheter-rapporter/rapporter/",
+    "resources": [
+      {
+        "url": "https://ap2.se/wp-content/uploads/2024/08/Halvarsrapport-2024.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ap2:reports:2fb03177d113a622ac31d75ca9eaffb0b6845a02dc15e20ff246d2381c4dc44e",
+    "collection": "reports",
+    "title": "Hållbarhetsrapport 2024",
+    "context_url": "https://ap2.se/nyheter-rapporter/rapporter/",
+    "resources": [
+      {
+        "url": "https://ap2.se/wp-content/uploads/2025/03/Hallbarhetsrapport-2024.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ap2:reports:2cff3888ff41362b1d5e149cdb6670d874223bcc51e2f30d25d3134b759ac1f0",
+    "collection": "reports",
+    "title": "Klimat- och naturrapport 2024",
+    "context_url": "https://ap2.se/nyheter-rapporter/rapporter/",
+    "resources": [
+      {
+        "url": "https://ap2.se/wp-content/uploads/2025/07/TCFD-och-TNFD-rapport-2024.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ap2:reports:3c92d3d043cd0831dc2c9d1d0138c1822c636c1f4b1b510fb198c1b90ad2a2db",
+    "collection": "reports",
+    "title": "AP6 årsredovisning 2024",
+    "context_url": "https://ap2.se/nyheter-rapporter/rapporter/",
+    "resources": [
+      {
+        "url": "https://ap2.se/wp-content/uploads/2026/10/AP6_AR_2024_liten.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ap2:reports:a92160b5853b0fd06704f33cc737f2b4f1bf1ba767dc4a800b0529ae0b52e7b3",
+    "collection": "reports",
+    "title": "Revisorernas yttrande för AP2 2025",
+    "context_url": "https://ap2.se/nyheter-rapporter/rapporter/",
+    "resources": [
+      {
+        "url": "https://ap2.se/wp-content/uploads/2026/02/Revisorsyttrande-AP2-AR25.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ap2:reports:5f90ce793eb2b92c47ad2602a20620c536121819f15ffeb0cb295a56065d3405",
+    "collection": "reports",
+    "title": "Revisorernas yttrande för AP6 2025",
+    "context_url": "https://ap2.se/nyheter-rapporter/rapporter/",
+    "resources": [
+      {
+        "url": "https://ap2.se/wp-content/uploads/2026/10/Revisorsyttrande-AP6-AR25.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ap2:reports:7c290201d58df1de2e228786e36414b9ada9f69648d0669534f3772749bbe17e",
+    "collection": "reports",
+    "title": "Årsredovisning 2023",
+    "context_url": "https://ap2.se/nyheter-rapporter/rapporter/",
+    "resources": [
+      {
+        "url": "https://ap2.se/wp-content/uploads/2024/02/Arsredovisning-2023.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ap2:reports:57a023dabf3f895dffe5a455d3be9c45948072db5142a3960ffe03f7b967dd01",
+    "collection": "reports",
+    "title": "Halvårsrapport 2023",
+    "context_url": "https://ap2.se/nyheter-rapporter/rapporter/",
+    "resources": [
+      {
+        "url": "https://ap2.se/wp-content/uploads/2023/08/Halvarsrapport-2023.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ap2:reports:bef500dcb0f4de7b3d5ba1de00a485e9e57ced9eab51a5d8e3e031161a90a47a",
+    "collection": "reports",
+    "title": "Hållbarhetsrapport 2023",
+    "context_url": "https://ap2.se/nyheter-rapporter/rapporter/",
+    "resources": [
+      {
+        "url": "https://ap2.se/wp-content/uploads/2024/04/Hallbarhetsrapport-2023.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ap2:reports:4bfa00b5021adbead618e51c1099e08db6808c32dd8581b3f57f3478754dbf7e",
+    "collection": "reports",
+    "title": "Klimat- och naturrapport 2023",
+    "context_url": "https://ap2.se/nyheter-rapporter/rapporter/",
+    "resources": [
+      {
+        "url": "https://ap2.se/wp-content/uploads/2024/04/TCFD-och-TNFD-rapport-2023.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ap2:reports:35eba454971bef06d8050fae1b6662c0a993a4230befc490bb390c8f6cd8ae15",
+    "collection": "reports",
+    "title": "AP6 årsredovisning 2023",
+    "context_url": "https://ap2.se/nyheter-rapporter/rapporter/",
+    "resources": [
+      {
+        "url": "https://ap2.se/wp-content/uploads/2026/10/AP6_AR_2023_.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ap2:reports:f9f65638c2594f2b9764d28ee6a37316e5270d4915620b683cb6f397af6b9728",
+    "collection": "reports",
+    "title": "Årsredovisning 2022",
+    "context_url": "https://ap2.se/nyheter-rapporter/rapporter/",
+    "resources": [
+      {
+        "url": "https://ap2.se/wp-content/uploads/2023/09/Arsredovisning-2022.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ap2:reports:d21f068285bc95e29a5f3deef892065a2e5f4e28102746162b52701f62a13eee",
+    "collection": "reports",
+    "title": "Halvårsrapport 2022",
+    "context_url": "https://ap2.se/nyheter-rapporter/rapporter/",
+    "resources": [
+      {
+        "url": "https://ap2.se/wp-content/uploads/2022/08/Halvarsrapport-2022.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ap2:reports:c9e8b846b478ee89018a67099c617608bcdca6ac7e362e57cf7208637d2c38f9",
+    "collection": "reports",
+    "title": "Hållbarhetsrapport 2022",
+    "context_url": "https://ap2.se/nyheter-rapporter/rapporter/",
+    "resources": [
+      {
+        "url": "https://ap2.se/wp-content/uploads/2023/02/Hallbarhetsrapport-2022.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ap2:reports:57ba6e0f08c8fdbda4ccb4b33a58821b8f40e42f6e4f1e1a66a0db7ad88e850c",
+    "collection": "reports",
+    "title": "AP6 årsredovisning 2022",
+    "context_url": "https://ap2.se/nyheter-rapporter/rapporter/",
+    "resources": [
+      {
+        "url": "https://ap2.se/wp-content/uploads/2026/10/AP6_AR_2022.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ap2:reports:94e3a28bbf1d530a695a5477086bce32f2c0bdc9949f14bd71b91ef6601b7af0",
+    "collection": "reports",
+    "title": "Årsredovisning 2021",
+    "context_url": "https://ap2.se/nyheter-rapporter/rapporter/",
+    "resources": [
+      {
+        "url": "https://ap2.se/wp-content/uploads/2023/02/Arsredovisning-2021.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ap2:reports:d9681920e74ab1e6c6c7fbb86bb98bc8f13428dc71a625376e822eaab8f678cc",
+    "collection": "reports",
+    "title": "Halvårsrapport 2021",
+    "context_url": "https://ap2.se/nyheter-rapporter/rapporter/",
+    "resources": [
+      {
+        "url": "https://ap2.se/wp-content/uploads/2021/08/Halvarsrapport-2021.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ap2:reports:92f6da1dcff22a96c6a16989ef46b427b4f2edb8dd867719d7201995817939a5",
+    "collection": "reports",
+    "title": "AP6 årsredovising 2021",
+    "context_url": "https://ap2.se/nyheter-rapporter/rapporter/",
+    "resources": [
+      {
+        "url": "https://ap2.se/wp-content/uploads/2026/10/AP6_AR_2021.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ap2:reports:0f49c89467c9b37f2ec485ffcf0979b34bd6bd64a6ef639926032b563e50d6ec",
+    "collection": "reports",
+    "title": "Årsredovisning 2020",
+    "context_url": "https://ap2.se/nyheter-rapporter/rapporter/",
+    "resources": [
+      {
+        "url": "https://ap2.se/wp-content/uploads/2021/03/arsredovisning-2020.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ap2:reports:95506b03e38e02312bc2ddd03e5f4d3172628ca4ff3d4e71d6993de320b56d7f",
+    "collection": "reports",
+    "title": "Halvårsrapport 2020",
+    "context_url": "https://ap2.se/nyheter-rapporter/rapporter/",
+    "resources": [
+      {
+        "url": "https://ap2.se/wp-content/uploads/2021/03/halvarsrapport-2020.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ap2:reports:445211fbeed58b7e53a9317c6a3407eecd178c4962f7da089b654db2801ef585",
+    "collection": "reports",
+    "title": "AP6 årsredovisning 2020",
+    "context_url": "https://ap2.se/nyheter-rapporter/rapporter/",
+    "resources": [
+      {
+        "url": "https://ap2.se/wp-content/uploads/2026/10/AP6_AR_2020.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ap2:reports:0f0515007da2b42b72da089c0afa0aae06c6304332c466d8cb497a8819a07724",
+    "collection": "reports",
+    "title": "Årsredovisning 2019",
+    "context_url": "https://ap2.se/nyheter-rapporter/rapporter/",
+    "resources": [
+      {
+        "url": "https://ap2.se/wp-content/uploads/2021/03/arsredovisning-2019.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ap2:reports:a7e15129bc0f432d7fdec9a91b3641a19922feca80edd64bd5121774ff723265",
+    "collection": "reports",
+    "title": "Halvårsrapport 2019",
+    "context_url": "https://ap2.se/nyheter-rapporter/rapporter/",
+    "resources": [
+      {
+        "url": "https://ap2.se/wp-content/uploads/2021/03/halvarsrapport-2019.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ap2:reports:fd4b809793bcc95001521f1d41ee69c71a44c2fa1d52d0cb6f15002592e724f5",
+    "collection": "reports",
+    "title": "AP6 årsredovisning 2019",
+    "context_url": "https://ap2.se/nyheter-rapporter/rapporter/",
+    "resources": [
+      {
+        "url": "https://ap2.se/wp-content/uploads/2026/10/AP6_AR_2019.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ap2:reports:0af96f66fde703bb786c507bce74fd772493e2aa6048e208527eb5b7db15804e",
+    "collection": "reports",
+    "title": "Årsredovisning och hållbarhetsrapport 2018",
+    "context_url": "https://ap2.se/nyheter-rapporter/rapporter/",
+    "resources": [
+      {
+        "url": "https://ap2.se/wp-content/uploads/2021/03/arsredovisning-och-hallbarhetsrapport-2018_se.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ap2:reports:b1820914bed50b196763467571f8530f28d2bf653f7669b64a178c99f3c0815c",
+    "collection": "reports",
+    "title": "Halvårsrapport 2018",
+    "context_url": "https://ap2.se/nyheter-rapporter/rapporter/",
+    "resources": [
+      {
+        "url": "https://ap2.se/wp-content/uploads/2021/03/halvarsrapport-2018.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ap2:reports:b20cece80e7b116c5e0d23f4e53db463764b65403af3783477510a6ad7b6632a",
+    "collection": "reports",
+    "title": "AP6 årsredovisning 2018",
+    "context_url": "https://ap2.se/nyheter-rapporter/rapporter/",
+    "resources": [
+      {
+        "url": "https://ap2.se/wp-content/uploads/2026/10/AP6_AR_2018.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ap2:reports:f712d75f5b225d7c9f6f44683210c03fb5f5571179f820fd99d48f95259a69f0",
+    "collection": "reports",
+    "title": "Årsredovisning och hållbarhetsrapport 2017",
+    "context_url": "https://ap2.se/nyheter-rapporter/rapporter/",
+    "resources": [
+      {
+        "url": "https://ap2.se/wp-content/uploads/2021/03/arsredovisning-2017.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ap2:reports:b5ba81aa4234f1be283d7278732a67c0a938d67aef438364df67dd8d542a8202",
+    "collection": "reports",
+    "title": "Halvårsrapport 2017",
+    "context_url": "https://ap2.se/nyheter-rapporter/rapporter/",
+    "resources": [
+      {
+        "url": "https://ap2.se/wp-content/uploads/2021/03/halvarsrapport-2017.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ap2:reports:16c7c6beb83ff25dcd484e809726cf05efa977eaf28cbae55b42bc3000722ae7",
+    "collection": "reports",
+    "title": "AP6 årsredovisning 2017",
+    "context_url": "https://ap2.se/nyheter-rapporter/rapporter/",
+    "resources": [
+      {
+        "url": "https://ap2.se/wp-content/uploads/2026/10/AP6_AR_2017.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ap2:reports:a194b4b46709f6d5384a4d8466bfafd4149bad70dfba611132a4374288de56df",
+    "collection": "reports",
+    "title": "Årsredovisning 2016",
+    "context_url": "https://ap2.se/nyheter-rapporter/rapporter/",
+    "resources": [
+      {
+        "url": "https://ap2.se/wp-content/uploads/2021/03/arsredovisning-2016.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ap2:reports:dcb1c044cf376642b04148697d0178c5b4fcaea494c368d74b7af4c605bdb299",
+    "collection": "reports",
+    "title": "Halvårsrapport 2016",
+    "context_url": "https://ap2.se/nyheter-rapporter/rapporter/",
+    "resources": [
+      {
+        "url": "https://ap2.se/wp-content/uploads/2021/03/halvarsrapport-2016.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ap2:reports:23c2326d71da786f6059e85e61971ae2ee666f167deedbfac189d0db0d5150d9",
+    "collection": "reports",
+    "title": "AP6 årsredovisning 2016",
+    "context_url": "https://ap2.se/nyheter-rapporter/rapporter/",
+    "resources": [
+      {
+        "url": "https://ap2.se/wp-content/uploads/2026/10/AP6_AR_2016.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ap2:reports:86c2a23761d2dea9f66aa8c34fafd227baa459f8ad8e7471e2f1d52c38e53261",
+    "collection": "reports",
+    "title": "Årsredovisning 2015",
+    "context_url": "https://ap2.se/nyheter-rapporter/rapporter/",
+    "resources": [
+      {
+        "url": "https://ap2.se/wp-content/uploads/2021/03/arsredovisning-2015.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ap2:reports:fa4f1c0c2afb95438eeecb407927a12d59b65b3e410f058aeeb0df634fe49245",
+    "collection": "reports",
+    "title": "Halvårsrapport 2015",
+    "context_url": "https://ap2.se/nyheter-rapporter/rapporter/",
+    "resources": [
+      {
+        "url": "https://ap2.se/wp-content/uploads/2021/03/halvarsrapport-2015.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ap2:reports:f6c5100713cab20d71c18e64579cdc643f776d18e4a11a5bd8091fed3a155926",
+    "collection": "reports",
+    "title": "Årsredovisning 2014",
+    "context_url": "https://ap2.se/nyheter-rapporter/rapporter/",
+    "resources": [
+      {
+        "url": "https://ap2.se/wp-content/uploads/2021/03/arsredovisning-2014.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ap2:reports:6bf71eed4085d0916f4da5ef15134212f43a9813149c38612116c799e8c45a7f",
+    "collection": "reports",
+    "title": "Halvårsrapport 2014",
+    "context_url": "https://ap2.se/nyheter-rapporter/rapporter/",
+    "resources": [
+      {
+        "url": "https://ap2.se/wp-content/uploads/2021/03/halvarsrapport-2014.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ap2:reports:3a517daaba360a0d5116d48b3e06a90a71618df644cbf9f72f59d7b326e1aa48",
+    "collection": "reports",
+    "title": "Årsredovisning 2013",
+    "context_url": "https://ap2.se/nyheter-rapporter/rapporter/",
+    "resources": [
+      {
+        "url": "https://ap2.se/wp-content/uploads/2021/03/arsredovisning-2013.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ap2:reports:72bfe3acc2e5630073c2c55807e6ee3b250af2c9135522b9baf413f5dd637c65",
+    "collection": "reports",
+    "title": "Halvårsrapport 2013",
+    "context_url": "https://ap2.se/nyheter-rapporter/rapporter/",
+    "resources": [
+      {
+        "url": "https://ap2.se/wp-content/uploads/2021/03/halvarsrapport-2013.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ap2:reports:ef6aa8283618ce5d4b39827a27e2d92ffd6fce4401efa45e29ecd7dadfbab619",
+    "collection": "reports",
+    "title": "Årsredovisning 2012",
+    "context_url": "https://ap2.se/nyheter-rapporter/rapporter/",
+    "resources": [
+      {
+        "url": "https://ap2.se/wp-content/uploads/2021/03/arsredovisning-2012.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ap2:reports:32b4087ae3dff3e8e3538da014d73fd071b72ef3f174ccce7d5f8f656dbaee83",
+    "collection": "reports",
+    "title": "Halvårsrapport 2012",
+    "context_url": "https://ap2.se/nyheter-rapporter/rapporter/",
+    "resources": [
+      {
+        "url": "https://ap2.se/wp-content/uploads/2021/03/halvarsrapport-2012.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ap2:reports:7d23a02164528daf1404857f8416831f0c3c9ef83edb66cdc34500c29d0fc892",
+    "collection": "reports",
+    "title": "Årsredovisning 2011",
+    "context_url": "https://ap2.se/nyheter-rapporter/rapporter/",
+    "resources": [
+      {
+        "url": "https://ap2.se/wp-content/uploads/2021/03/arsredovisning-2011.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ap2:reports:ea5e4bb7be5e6ab2154d51eeb425d1d5b1184b0b4d0be4dd7563f177ae5bbd59",
+    "collection": "reports",
+    "title": "Halvårsrapport 2011",
+    "context_url": "https://ap2.se/nyheter-rapporter/rapporter/",
+    "resources": [
+      {
+        "url": "https://ap2.se/wp-content/uploads/2021/03/halvarsrapport-2011.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ap2:reports:dda387a42ad8b300a4564cbe1567c666fe62afb005f8f75916bd9f884019bd64",
+    "collection": "reports",
+    "title": "Årsredovisning 2010",
+    "context_url": "https://ap2.se/nyheter-rapporter/rapporter/",
+    "resources": [
+      {
+        "url": "https://ap2.se/wp-content/uploads/2021/03/arsredovisning-2010.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ap2:reports:a8c53b32bd1e634ae2ceadf6e71e745e7feb98f229dd6be0f53214487293d718",
+    "collection": "reports",
+    "title": "Halvårsrapport 2010",
+    "context_url": "https://ap2.se/nyheter-rapporter/rapporter/",
+    "resources": [
+      {
+        "url": "https://ap2.se/wp-content/uploads/2021/03/halvarsrapport-2010.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ap2:reports:ef4370a402694cfc98efa14d9226d5e0e6f6841666dc18f2f4596735ede21318",
+    "collection": "reports",
+    "title": "Årsredovisning 2009",
+    "context_url": "https://ap2.se/nyheter-rapporter/rapporter/",
+    "resources": [
+      {
+        "url": "https://ap2.se/wp-content/uploads/2021/03/arsredovisning-2009.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ap2:reports:dd0a40acaf8315ca4987f7a1a956a45f964b232125b4211c713306306b0c81a4",
+    "collection": "reports",
+    "title": "Halvårsrapport 2009",
+    "context_url": "https://ap2.se/nyheter-rapporter/rapporter/",
+    "resources": [
+      {
+        "url": "https://ap2.se/wp-content/uploads/2021/03/halvarsrapport-2009.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ap2:reports:c608727a25ab5ada42009a44e1cd66fa3316b72766221ea3a455922b0037044b",
+    "collection": "reports",
+    "title": "Årsredovisning del 1 2008",
+    "context_url": "https://ap2.se/nyheter-rapporter/rapporter/",
+    "resources": [
+      {
+        "url": "https://ap2.se/wp-content/uploads/2021/03/arsredovisning-2008-del1.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ap2:reports:4ea1744eb04bf207d1f76e2b0bc9e9c85a1c388e13585d7343816a17598bbc7f",
+    "collection": "reports",
+    "title": "Årsredovisning del 2 2008",
+    "context_url": "https://ap2.se/nyheter-rapporter/rapporter/",
+    "resources": [
+      {
+        "url": "https://ap2.se/wp-content/uploads/2021/03/arsredovisning-2008-del2.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ap2:reports:3a184e0b8f0cde066ae61496d1e558c7a49d1bda0d8a45eb9ab9660f7d88603b",
+    "collection": "reports",
+    "title": "Halvårsrapport 2008",
+    "context_url": "https://ap2.se/nyheter-rapporter/rapporter/",
+    "resources": [
+      {
+        "url": "https://ap2.se/wp-content/uploads/2021/03/halvarsrapport-2008.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ap2:reports:7e5daa113bb167a40e183075e8106a3f323229b15335906bfda5df864052c15a",
+    "collection": "reports",
+    "title": "Årsredovisning del 1 2007",
+    "context_url": "https://ap2.se/nyheter-rapporter/rapporter/",
+    "resources": [
+      {
+        "url": "https://ap2.se/wp-content/uploads/2021/03/arsredovisning-2007-del1.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ap2:reports:8fb535bc72a9667a0bab6951890cac219a14202fa9347a9a087698845287d3fe",
+    "collection": "reports",
+    "title": "Årsredovisning del 2 2007",
+    "context_url": "https://ap2.se/nyheter-rapporter/rapporter/",
+    "resources": [
+      {
+        "url": "https://ap2.se/wp-content/uploads/2021/03/arsredovisning-2007-del2.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ap2:reports:137dabd9c86f55d451beefa01a4ab38ef2b820ee24d40a596cf1a98cbf0e72b0",
+    "collection": "reports",
+    "title": "Halvårsrapport 2007",
+    "context_url": "https://ap2.se/nyheter-rapporter/rapporter/",
+    "resources": [
+      {
+        "url": "https://ap2.se/wp-content/uploads/2021/03/halvarsrapport-2007.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ap2:reports:bfb067390d6b3b444ce45585663afb8a3a5b399be27f0e4654baced377296d39",
+    "collection": "reports",
+    "title": "Årsredovisning del 1 2006",
+    "context_url": "https://ap2.se/nyheter-rapporter/rapporter/",
+    "resources": [
+      {
+        "url": "https://ap2.se/wp-content/uploads/2021/03/arsredovisning-2006-del1.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ap2:reports:12454d44dfd6ad771268e9543794543a27960423fe5d9a7887f4f9ca6c85d63f",
+    "collection": "reports",
+    "title": "Årsredovisning del 2 2006",
+    "context_url": "https://ap2.se/nyheter-rapporter/rapporter/",
+    "resources": [
+      {
+        "url": "https://ap2.se/wp-content/uploads/2021/03/arsredovisning-2006-del2.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ap2:reports:9cd06989699ebc206260eac024656290c40e8298d69629b613e0bb5e160afbbc",
+    "collection": "reports",
+    "title": "Halvårsrapport 2006",
+    "context_url": "https://ap2.se/nyheter-rapporter/rapporter/",
+    "resources": [
+      {
+        "url": "https://ap2.se/wp-content/uploads/2021/03/halvarsrapport-2006.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ap2:reports:ffc817a343c54e872f4fa924d3da8376533551f0e9c440f07d44c154fc01dbff",
+    "collection": "reports",
+    "title": "Årsredovisning 2005",
+    "context_url": "https://ap2.se/nyheter-rapporter/rapporter/",
+    "resources": [
+      {
+        "url": "https://ap2.se/wp-content/uploads/2021/03/arsredovisning-2005.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ap2:reports:b3ee7b23dd82909f70aade39afe2faa2ec36018d275c4f8d966858f6c2106bb4",
+    "collection": "reports",
+    "title": "Halvårsrapport 2005",
+    "context_url": "https://ap2.se/nyheter-rapporter/rapporter/",
+    "resources": [
+      {
+        "url": "https://ap2.se/wp-content/uploads/2021/03/halvarsrapport-2005.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ap2:reports:03dd6627bf00ecb52e8992ebee20959179546b7cf12f7c235a081553e8e85c76",
+    "collection": "reports",
+    "title": "Årsredovisning 2004",
+    "context_url": "https://ap2.se/nyheter-rapporter/rapporter/",
+    "resources": [
+      {
+        "url": "https://ap2.se/wp-content/uploads/2021/03/arsredovisning-2004.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ap2:reports:5d697b42e6d7a615bde106da81eddf3ea62d9a2032a3639060a6aadc3f269728",
+    "collection": "reports",
+    "title": "Halvårsrapport 2004",
+    "context_url": "https://ap2.se/nyheter-rapporter/rapporter/",
+    "resources": [
+      {
+        "url": "https://ap2.se/wp-content/uploads/2021/03/halvarsrapport-2004.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ap2:reports:0f99a5e8a6fac8308aca5b844356467d545b56da3c07c90e43b7933701506f3b",
+    "collection": "reports",
+    "title": "Bokslutskommuniké",
+    "context_url": "https://ap2.se/nyheter-rapporter/rapporter/",
+    "resources": [
+      {
+        "url": "https://ap2.se/wp-content/uploads/2021/03/bokslutskommunike-2004.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ap2:reports:20ba31ffba77638ef9e054bb4ff7dc25154ac604f7bc9b7c18c39ef067079c86",
+    "collection": "reports",
+    "title": "Årsredovisning 2003",
+    "context_url": "https://ap2.se/nyheter-rapporter/rapporter/",
+    "resources": [
+      {
+        "url": "https://ap2.se/wp-content/uploads/2021/03/arsredovisning-2003.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ap2:reports:1d52ebe3e55c2bba4dcb7c5f0e644976542b5e7bdf8d1cbff6626951c632afbc",
+    "collection": "reports",
+    "title": "Halvårsrapport 2003",
+    "context_url": "https://ap2.se/nyheter-rapporter/rapporter/",
+    "resources": [
+      {
+        "url": "https://ap2.se/wp-content/uploads/2021/03/halvarsrapport-2003.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ap2:reports:2a29195242f81c1bb6f03154243c6177b8ffd76cedcf26d1d47ad8000f2703f6",
+    "collection": "reports",
+    "title": "Bokslutskommuniké 2003",
+    "context_url": "https://ap2.se/nyheter-rapporter/rapporter/",
+    "resources": [
+      {
+        "url": "https://ap2.se/wp-content/uploads/2021/03/bokslutskommunike-2003.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ap2:reports:415da265ecf0fad344bdccbbdf9a8e0634e00809949b1e0100f5dbe9bf1636aa",
+    "collection": "reports",
+    "title": "Årsredovisning 2002",
+    "context_url": "https://ap2.se/nyheter-rapporter/rapporter/",
+    "resources": [
+      {
+        "url": "https://ap2.se/wp-content/uploads/2021/03/arsredovisning-2002.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ap2:reports:40f96b2411b44ab607b24fc236d88b4984c63bdae01068b7b4cde56c548e22f8",
+    "collection": "reports",
+    "title": "Bokslutskommuniké 2002",
+    "context_url": "https://ap2.se/nyheter-rapporter/rapporter/",
+    "resources": [
+      {
+        "url": "https://ap2.se/wp-content/uploads/2021/03/bokslutskommunike-2002.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ap2:reports:8f1854c4b2c44e9ed9aec01bde21a1577bf301c4dc60ea0ce112434550cadfc7",
+    "collection": "reports",
+    "title": "Årsredovisning 2001",
+    "context_url": "https://ap2.se/nyheter-rapporter/rapporter/",
+    "resources": [
+      {
+        "url": "https://ap2.se/wp-content/uploads/2021/03/arsredovisning-2001.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ap2:reports:a9ad3427b18cb89a64d32480feb29cb8ca27aaf00ba4467ddd661893063f1590",
+    "collection": "reports",
+    "title": "Årsredovisning 2000",
+    "context_url": "https://ap2.se/nyheter-rapporter/rapporter/",
+    "resources": [
+      {
+        "url": "https://ap2.se/wp-content/uploads/2021/03/arsredovisning-2000.pdf"
+      }
+    ]
+  }
+]
