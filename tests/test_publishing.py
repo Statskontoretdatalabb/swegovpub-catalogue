@@ -176,3 +176,46 @@ def test_migrate_legacy_catalogue_without_content_changes(tmp_path, collections)
 def test_parquet_fields_match_scraper():
     assert set(publisher.SCHEMA.names) == {f.name for f in fields(Publication)}
     assert {f.name for f in publisher.RESOURCE} == {f.name for f in fields(Resource)}
+
+
+def test_incremental_migration_and_empty_page_metadata(tmp_path, collections, monkeypatch):
+    spider = SimpleNamespace(incremental=True, supersedes=("legacy",))
+    monkeypatch.setattr(publisher, "SOURCES", {"sample": {"website": spider}})
+    path = tmp_path / "data/sample.parquet"
+    original = replace(collections["website"], collection="legacy")
+    publisher.write_parquet(path, [original])
+    calls = []
+
+    async def discover(source, collection, *, previous, empty_pages):
+        calls.append((previous, dict(empty_pages)))
+        empty_pages["https://example.org/empty"] = "1:2026-01-01"
+        return [collections["website"]]
+
+    monkeypatch.setattr(publisher, "discover", discover)
+    assert asyncio.run(publisher.publish(tmp_path, tmp_path))
+    snapshot = path.read_bytes()
+    assert asyncio.run(publisher.publish(tmp_path, tmp_path))
+    assert path.read_bytes() == snapshot
+    assert calls == [
+        ([original], {}),
+        ([collections["website"]], {"https://example.org/empty": "1:2026-01-01"}),
+    ]
+    assert "empty" not in (tmp_path / "publications/sample.json").read_text()
+
+    async def failed(source, collection, *, previous, empty_pages):
+        empty_pages.clear()
+        raise ValueError("Incomplete snapshot")
+
+    monkeypatch.setattr(publisher, "discover", failed)
+    assert not asyncio.run(publisher.publish(tmp_path, tmp_path))
+    assert path.read_bytes() == snapshot
+    publisher.write_parquet(path, [original])
+    assert not asyncio.run(publisher.publish(tmp_path, tmp_path))
+    assert publisher.read_parquet(path) == [original]
+
+
+def test_unknown_collection_does_not_migrate(collections):
+    with pytest.raises(ValueError, match="Unrecognised"):
+        asyncio.run(
+            publisher.refresh("sample", [replace(collections["website"], collection="other")], [])
+        )

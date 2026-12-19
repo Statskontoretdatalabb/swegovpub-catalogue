@@ -13,7 +13,7 @@ import pyarrow.parquet as pq
 from huggingface_hub import CommitOperationAdd, HfApi
 from swegovpub_dl import Publication, Resource, discover
 from swegovpub_dl.cli import serialize, write_snapshot
-from swegovpub_dl.sources import SOURCES
+from swegovpub_dl.sources import SOURCES, select_records
 
 logger = logging.getLogger(__name__)
 
@@ -47,7 +47,10 @@ SCHEMA = pa.schema(
 )
 
 
-def write_parquet(path: Path, records: list[Publication]) -> None:
+EMPTY_PAGES = b"swegovpub.empty_pages"
+
+
+def write_parquet(path: Path, records: list[Publication], empty_pages=None) -> None:
     rows = []
     for record in records:
         row = record.to_dict()
@@ -58,6 +61,10 @@ def write_parquet(path: Path, records: list[Publication]) -> None:
         )
         rows.append(row)
     table = pa.Table.from_pylist(rows, schema=SCHEMA)
+    if empty_pages:
+        table = table.replace_schema_metadata(
+            {EMPTY_PAGES: json.dumps(empty_pages, sort_keys=True).encode()}
+        )
     path.parent.mkdir(parents=True, exist_ok=True)
     with TemporaryDirectory(dir=path.parent) as tmp:
         candidate = Path(tmp) / path.name
@@ -95,18 +102,38 @@ def changes(old, new):
     )
 
 
-async def refresh(source, previous, summary):
+async def refresh(source, previous, summary, empty_pages=None):
     """Keep a failed collection's prior rows. Never bootstrap a partial source."""
     collections = SOURCES[source]
-    if any(r.source != source or r.collection not in collections for r in previous):
+    empty_pages = {} if empty_pages is None else empty_pages
+    migrations = {
+        old: name
+        for name, spider in collections.items()
+        for old in getattr(spider, "supersedes", ())
+    }
+    if any(
+        r.source != source or r.collection not in collections.keys() | migrations.keys()
+        for r in previous
+    ):
         raise ValueError(f"Unrecognised prior collection in {source}")
     records = []
     failed = False
     incomplete = False
-    for collection in collections:
-        old = [r for r in previous if r.collection == collection]
+    for collection, spider in collections.items():
+        old = [r for r in previous if migrations.get(r.collection, r.collection) == collection]
+        migrating = any(r.collection != collection for r in old)
         try:
-            current = await discover(source, collection)
+            if getattr(spider, "incremental", False):
+                empty = dict(empty_pages.get(collection, {}))
+                current = await discover(source, collection, previous=old, empty_pages=empty)
+                if empty:
+                    empty_pages[collection] = empty
+                else:
+                    empty_pages.pop(collection, None)
+            else:
+                current = await discover(source, collection)
+            # Summaries must count the rows retained after cross-listing rules.
+            current = select_records(source, records, current)
         except Exception as exc:
             current = old
             key = f"{source}/{collection}"
@@ -117,7 +144,7 @@ async def refresh(source, previous, summary):
             else:
                 logger.exception("Discovery failed for %s", key)
                 failed = True
-                incomplete |= not old
+                incomplete |= not old or migrating
                 status = "retained" if old else "no baseline"
         else:
             status = "ok"
@@ -171,14 +198,22 @@ async def publish(output: Path, git_dir: Path, repo: str | None = None) -> bool:
             else:
                 prior = path if path.exists() else None
             previous = read_parquet(prior) if prior else []
-            records, errors = await refresh(source, previous, summary)
+            schema = pq.read_schema(prior) if prior else None
+            metadata = (schema.metadata or {}) if prior else {}
+            previous_empty = json.loads(metadata.get(EMPTY_PAGES, b"{}"))
+            empty_pages = dict(previous_empty)
+            records, errors = await refresh(source, previous, summary, empty_pages)
             failed |= errors
             if records is None:
                 continue
             snapshot = serialize(records, pretty=True, minimal=True)
             # Upgrade a legacy partition even when its records are otherwise identical.
-            if records != previous or (prior and "schema_version" in pq.read_schema(prior).names):
-                write_parquet(path, records)
+            if (
+                records != previous
+                or empty_pages != previous_empty
+                or (prior and "schema_version" in schema.names)
+            ):
+                write_parquet(path, records, empty_pages)
                 if repo:
                     operations.append(
                         CommitOperationAdd(path_in_repo=filename, path_or_fileobj=path)
