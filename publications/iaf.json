@@ -1483,19 +1483,6 @@
     ]
   },
   {
-    "id": "iaf:reports:2019:04",
-    "collection": "reports",
-    "title": "Granskning av Skogs- och lantbrukstjänstemännens arbetslöshetskassa",
-    "identifier": "2019:04",
-    "issued": "2019-04-15",
-    "context_url": "https://www.iaf.se/granskning/rapporter/2019/granskning-av-skogs--och-lantbrukstjanstemannens-arbetsloshetskassa/",
-    "resources": [
-      {
-        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2019-2020/2019-4-granskning-av-skogs-och-lantbrukstjanstemannens-arbetsloshetskassa.pdf"
-      }
-    ]
-  },
-  {
     "id": "iaf:reports:2019:05",
     "collection": "reports",
     "title": "Lika i sak – lika för alla?",
@@ -1505,6 +1492,19 @@
     "resources": [
       {
         "url": "https://www.iaf.se/globalassets/dokument/rapporter/2019-2020/2019-5-lika-i-sak-lika-for-alla.pdf"
+      }
+    ]
+  },
+  {
+    "id": "iaf:reports:2019:04",
+    "collection": "reports",
+    "title": "Granskning av Skogs- och lantbrukstjänstemännens arbetslöshetskassa",
+    "identifier": "2019:04",
+    "issued": "2019-04-15",
+    "context_url": "https://www.iaf.se/granskning/rapporter/2019/granskning-av-skogs--och-lantbrukstjanstemannens-arbetsloshetskassa/",
+    "resources": [
+      {
+        "url": "https://www.iaf.se/globalassets/dokument/rapporter/2019-2020/2019-4-granskning-av-skogs-och-lantbrukstjanstemannens-arbetsloshetskassa.pdf"
       }
     ]
   },
