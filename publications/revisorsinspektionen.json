@@ -333,6 +333,18 @@
     ]
   },
   {
+    "id": "revisorsinspektionen:quality-reviews:7dc96bd761a2215ddcad225ba43fd39d2436bd081e0ec1d4ede17de6327ed644",
+    "collection": "quality-reviews",
+    "title": "Kvalitetskontroll – Forvis Mazars 2026",
+    "issued": "2026",
+    "context_url": "https://www.revisorsinspektionen.se/publikationer/rapporter-fran-kvalitetskontroller/",
+    "resources": [
+      {
+        "url": "https://www.revisorsinspektionen.se/globalassets/webbplatsen/publicerat/rapporter-fran-kvalitetskontroller/2026/kvalitetskontrollrapport-forvis-mazars-2026.pdf"
+      }
+    ]
+  },
+  {
     "id": "revisorsinspektionen:quality-reviews:08d32216e389109908808c2a0bd49abe815ee6234482468709a59e737a14fbd7",
     "collection": "quality-reviews",
     "title": "Kvalitetskontroll – Deloitte 2025",
